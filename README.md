@@ -14,6 +14,7 @@ Los comandos se ejecutan desde la raíz del repositorio salvo indicación expres
 
 ## Contenido
 
+- [Resultados del experimento final](#resultados-del-experimento-final)
 - [Material reproducible de entrega](#material-reproducible-de-entrega)
 - [Descarga de adaptadores 3B y 7B](#descarga-de-adaptadores-3b-y-7b)
 - [Arquitecturas y estado experimental](#arquitecturas-y-estado-experimental)
@@ -38,6 +39,22 @@ Los comandos se ejecutan desde la raíz del repositorio salvo indicación expres
 - [15.1 Qwen2.5-7B](#entrenamiento-qwen7b)
 - [15.2 Qwen2.5-3B para la comparación experimental](#entrenamiento-qwen3b)
 - [Documentación complementaria](#documentación-complementaria)
+
+## Resultados del experimento final
+
+Se evaluaron **300 órdenes con cinco repeticiones por sistema**: 4 500 intentos entre Qwen 3B–CLIPS, Qwen 7B–CLIPS y GPT directo con prompt personalizado v1.9. Los 236 controles CLIPS se analizaron por separado. El cumplimiento se determinó mediante los dictámenes semánticos finales; producir un plan o coincidir literalmente con los objetivos de referencia no basta para cumplir la tarea.
+
+| Bloque | Qwen 3B + CLIPS | Qwen 7B + CLIPS | GPT v1.9 |
+|---|---:|---:|---:|
+| Principal | 845/900 (93,89 %) | 900/900 (100,00 %) | 888/900 (98,67 %) |
+| Composición | 150/200 (75,00 %) | 140/200 (70,00 %) | 198/200 (99,00 %) |
+| Límites: tareas evaluables | 5/160 (3,12 %) | 5/160 (3,12 %) | 2/160 (1,25 %) |
+
+Cada celda expresa **tareas cumplidas / intentos evaluables**. Los errores técnicos, rechazos y aclaraciones de esas tareas permanecen en el denominador. El bloque de límites contiene 200 intentos por sistema, de los cuales 160 tienen una tarea evaluable. La ambigüedad se analiza mediante el tipo y la adecuación de la respuesta, sin sumarla al cumplimiento de planes.
+
+Qwen 7B–CLIPS obtuvo el mayor cumplimiento observado en el bloque principal; GPT, en composición. Los tres sistemas tuvieron bajo cumplimiento en las tareas evaluables de límites. GPT emitió 1 207 planes, 155 aclaraciones y 138 rechazos, sin errores técnicos; Qwen 3B y 7B registraron 205 y 130 errores técnicos, respectivamente. El costo declarado de la campaña GPT v1.9 fue **US$10,75**.
+
+La evaluación fue computacional, sin ejecución física en el robot. Las repeticiones no equivalen a nuevas órdenes independientes; la revisión asistida y el desarrollo iterativo limitan el alcance de las conclusiones. Las aclaraciones no se evaluaron como un diálogo resuelto. El [reporte de tesis](reports/reporte_tesis_20261112/Reporte_tesis.html) documenta criterios, procedencia de los dictámenes, intervalos y limitaciones. El [concentrado final](reports/concentrado_final/index.html) y el [explorador](reports/analisis_final_20261109/Resultados_experimento_final.html) permiten consultar tablas, gráficas y casos individuales.
 
 ## Material reproducible de entrega
 
@@ -70,7 +87,7 @@ Una clonación del repositorio puede carecer de campañas locales o estados de e
 
 ## Descarga de adaptadores 3B y 7B
 
-Los enlaces son proporcionados por el autor. Corresponden a los adaptadores especializados; la inferencia también requiere el modelo base indicado en la configuración.
+Los enlaces corresponden a los adaptadores especializados; la inferencia también requiere el modelo base indicado en la configuración.
 
 | Variante | Descarga | Directorio esperado | Modelo base |
 |---|---|---|---|
