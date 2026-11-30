@@ -54,6 +54,6 @@ El costo declarado de esta campaña es **US$10,75**. Las campañas anteriores co
 
 El árbol activo conserva el análisis final, los capítulos de tesis, los dictámenes, las tres campañas fuente de Qwen y controles, y la campaña GPT v1.9. Las fechas de las carpetas originales se mantienen para preservar sus referencias.
 
-Los pilotos, artículos preliminares, ensayos concluidos, programas exclusivos de campañas anteriores y diarios extensos se retiraron del árbol activo. Se pueden recuperar desde el [respaldo verificado](../../archives/limpieza_final_20261129/material_retirado_y_versiones_previas.tar.gz), siguiendo el [registro de limpieza](../../docs/Limpieza_repositorio.md#cierre-final-20261129).
+Los pilotos, artículos preliminares, ensayos concluidos, programas exclusivos de campañas anteriores y diarios extensos se retiraron del árbol activo. El respaldo histórico de limpieza es local, no forma parte de la descarga pública de HTML; su ubicación y recuperación se documentan en el [registro de limpieza](../../docs/Limpieza_repositorio.md#cierre-final-20261129).
 
 Las inferencias, dictámenes y referencias aprobadas se conservaron. La [verificación y reproducción final](../../reproducibilidad/README.md) utiliza resultados guardados y no requiere diarios completos, nuevas consultas ni cargar modelos.

@@ -67,7 +67,8 @@ def candidates():
                    'reports/figures', 'reports/training', 'reports/evaluation',
                    'reports/auditoria_cobertura_20261018',
                    ANALYSIS, 'reports/reporte_tesis_20261112', REVIEW,
-                   'reports/revision_semantica_20261111', 'reports/concentrado_final']:
+                   'reports/revision_semantica_20261111', 'reports/concentrado_final',
+                   'reports/descargas']:
         for p in source(folder).rglob('*'):
             if not p.is_file() or p.is_symlink():
                 continue
@@ -82,6 +83,7 @@ def candidates():
     names.update(['README.md', '.gitignore', 'requirements-server.txt', 'install_server.sh',
                   'server.py', 'Requisitos_programa_experimental.md',
                   'data/datasets/dataset_gpsr.jsonl', 'reports/README.md',
+                  'reports/preparar_descarga_html.py',
                   'reports/preparacion_final/cierre_configuracion_20261108/configuracion_congelada.json'])
     # Dependencias de los manifiestos históricos y del reporte: no se confunden
     # con inferencias seleccionadas; permiten comprobar su procedencia.

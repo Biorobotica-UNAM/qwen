@@ -8,6 +8,8 @@ Este README reúne el flujo completo: construcción y validación del dataset,
 entrenamiento QLoRA, evaluación, inferencia HTTP e integración con Justina.
 Los comandos se ejecutan desde la raíz del repositorio salvo indicación expresa.
 
+**Resultados visibles en GitHub:** [tablas y todas las gráficas](reports/README.md) · [descargar HTML y recursos](reports/descargas/resultados_finales_html.zip?raw=true). Descomprimir y abrir `reports/concentrado_final/index.html` para usar los filtros y consultar los HTML localmente.
+
 **Experimento final cerrado:** [concentrado](reports/concentrado_final/index.html) · [reproducir y verificar](reproducibilidad/README.md) · [limpieza y archivo](docs/Limpieza_repositorio.md).
 
 **Entrega de tesis actualizada al 29 de noviembre de 2026:** [reproducir y verificar el material](reproducibilidad/README.md) · [capítulos y tablas finales](reports/reporte_tesis_20261112/Reporte_tesis.html) · [explorador de resultados](reports/analisis_final_20261109/Resultados_experimento_final.html). La selección reúne 3 000 primeros intentos Qwen y 1 500 inferencias originales GPT con prompt personalizado v1.9. La revisión asistida está cerrada; conserva su procedencia y no se presenta como una segunda revisión humana independiente.
@@ -54,7 +56,7 @@ Cada celda expresa **tareas cumplidas / intentos evaluables**. Los errores técn
 
 Qwen 7B–CLIPS obtuvo el mayor cumplimiento observado en el bloque principal; GPT, en composición. Los tres sistemas tuvieron bajo cumplimiento en las tareas evaluables de límites. GPT emitió 1 207 planes, 155 aclaraciones y 138 rechazos, sin errores técnicos; Qwen 3B y 7B registraron 205 y 130 errores técnicos, respectivamente. El costo declarado de la campaña GPT v1.9 fue **US$10,75**.
 
-La evaluación fue computacional, sin ejecución física en el robot. Las repeticiones no equivalen a nuevas órdenes independientes; la revisión asistida y el desarrollo iterativo limitan el alcance de las conclusiones. Las aclaraciones no se evaluaron como un diálogo resuelto. El [reporte de tesis](reports/reporte_tesis_20261112/Reporte_tesis.html) documenta criterios, procedencia de los dictámenes, intervalos y limitaciones. El [concentrado final](reports/concentrado_final/index.html) y el [explorador](reports/analisis_final_20261109/Resultados_experimento_final.html) permiten consultar tablas, gráficas y casos individuales.
+La evaluación fue computacional, sin ejecución física en el robot. Las repeticiones no equivalen a nuevas órdenes independientes; la revisión asistida y el desarrollo iterativo limitan el alcance de las conclusiones. Las aclaraciones no se evaluaron como un diálogo resuelto. El [reporte de tesis](reports/reporte_tesis_20261112/Reporte_tesis.html) documenta criterios, procedencia de los dictámenes, intervalos y limitaciones. Los [resultados completos en GitHub](reports/README.md) reúnen tablas y gráficas. La [descarga de HTML y recursos](reports/descargas/resultados_finales_html.zip?raw=true) permite abrir el concentrado y el explorador con filtros en el navegador local.
 
 ## Material reproducible de entrega
 

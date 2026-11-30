@@ -78,3 +78,6 @@ archives/
 /.venv-analisis/
 /reproducibilidad/salidas/
 /reproducibilidad/entrega/
+
+# Descarga publica de los resultados HTML y sus recursos.
+!/reports/descargas/resultados_finales_html.zip
