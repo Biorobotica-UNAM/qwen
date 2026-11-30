@@ -1,0 +1,34 @@
+{
+  "date": "2026-11-26",
+  "status": "passed",
+  "campaign": "reports/promt 1.9",
+  "prompt_version": "1.9-trash-destinations",
+  "gpt_original_results": 1500,
+  "all_results": 4500,
+  "coverage_unique_order_repetitions": 1500,
+  "gpt_response_counts": {
+    "plan": 1207,
+    "clarification": 155,
+    "rejected": 138
+  },
+  "gpt_technical_errors": 0,
+  "manual_corrections": 0,
+  "provider_text_consistency_checked": 1500,
+  "figures_regenerated": 14,
+  "semantic_pending": 285,
+  "pending_plans": 225,
+  "pending_rejections": 60,
+  "tests_passed": 41,
+  "browser": {
+    "tables_rendered": true,
+    "pending_filter": 285,
+    "gpt_filter": 285,
+    "detail_dialog": true,
+    "broken_links": 0
+  },
+  "qwen_technical_metrics_unchanged": true,
+  "historical_review_csv_unchanged": true,
+  "thesis_markdown_unchanged": true,
+  "original_gpt_results_sha256": "b22103c776dd9d924f7b54a86c952d5646889c22230d3fac0e57d84306b68925",
+  "current_campaign_cost_usd": null
+}

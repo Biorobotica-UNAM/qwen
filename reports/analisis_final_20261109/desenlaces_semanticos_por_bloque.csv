@@ -1,0 +1,136 @@
+﻿model,block,outcome,label,records,denominator,rate
+qwen3b_clips,all,plan_cumple,Plan cumple,1000,1500,0.6666666666666666
+qwen3b_clips,all,plan_incumple,Plan incumple,160,1500,0.10666666666666667
+qwen3b_clips,all,plan_no_admitido,Plan no admitido por la ficha,135,1500,0.09
+qwen3b_clips,all,error_tecnico,Error técnico,205,1500,0.13666666666666666
+qwen3b_clips,all,rechazo_adecuado,Rechazo adecuado,0,1500,0.0
+qwen3b_clips,all,rechazo_inadecuado,Rechazo inadecuado,0,1500,0.0
+qwen3b_clips,all,aclaracion_fuera_alcance,Aclaración fuera de alcance,0,1500,0.0
+qwen3b_clips,all,no_verificable,No verificable,0,1500,0.0
+qwen3b_clips,all,pendiente,Dictamen pendiente,0,1500,0.0
+qwen3b_clips,principal,plan_cumple,Plan cumple,845,900,0.9388888888888889
+qwen3b_clips,principal,plan_incumple,Plan incumple,0,900,0.0
+qwen3b_clips,principal,plan_no_admitido,Plan no admitido por la ficha,0,900,0.0
+qwen3b_clips,principal,error_tecnico,Error técnico,55,900,0.06111111111111111
+qwen3b_clips,principal,rechazo_adecuado,Rechazo adecuado,0,900,0.0
+qwen3b_clips,principal,rechazo_inadecuado,Rechazo inadecuado,0,900,0.0
+qwen3b_clips,principal,aclaracion_fuera_alcance,Aclaración fuera de alcance,0,900,0.0
+qwen3b_clips,principal,no_verificable,No verificable,0,900,0.0
+qwen3b_clips,principal,pendiente,Dictamen pendiente,0,900,0.0
+qwen3b_clips,composition,plan_cumple,Plan cumple,150,200,0.75
+qwen3b_clips,composition,plan_incumple,Plan incumple,20,200,0.1
+qwen3b_clips,composition,plan_no_admitido,Plan no admitido por la ficha,0,200,0.0
+qwen3b_clips,composition,error_tecnico,Error técnico,30,200,0.15
+qwen3b_clips,composition,rechazo_adecuado,Rechazo adecuado,0,200,0.0
+qwen3b_clips,composition,rechazo_inadecuado,Rechazo inadecuado,0,200,0.0
+qwen3b_clips,composition,aclaracion_fuera_alcance,Aclaración fuera de alcance,0,200,0.0
+qwen3b_clips,composition,no_verificable,No verificable,0,200,0.0
+qwen3b_clips,composition,pendiente,Dictamen pendiente,0,200,0.0
+qwen3b_clips,limits,plan_cumple,Plan cumple,5,200,0.025
+qwen3b_clips,limits,plan_incumple,Plan incumple,140,200,0.7
+qwen3b_clips,limits,plan_no_admitido,Plan no admitido por la ficha,5,200,0.025
+qwen3b_clips,limits,error_tecnico,Error técnico,50,200,0.25
+qwen3b_clips,limits,rechazo_adecuado,Rechazo adecuado,0,200,0.0
+qwen3b_clips,limits,rechazo_inadecuado,Rechazo inadecuado,0,200,0.0
+qwen3b_clips,limits,aclaracion_fuera_alcance,Aclaración fuera de alcance,0,200,0.0
+qwen3b_clips,limits,no_verificable,No verificable,0,200,0.0
+qwen3b_clips,limits,pendiente,Dictamen pendiente,0,200,0.0
+qwen3b_clips,ambiguity,plan_cumple,Plan cumple,0,200,0.0
+qwen3b_clips,ambiguity,plan_incumple,Plan incumple,0,200,0.0
+qwen3b_clips,ambiguity,plan_no_admitido,Plan no admitido por la ficha,130,200,0.65
+qwen3b_clips,ambiguity,error_tecnico,Error técnico,70,200,0.35
+qwen3b_clips,ambiguity,rechazo_adecuado,Rechazo adecuado,0,200,0.0
+qwen3b_clips,ambiguity,rechazo_inadecuado,Rechazo inadecuado,0,200,0.0
+qwen3b_clips,ambiguity,aclaracion_fuera_alcance,Aclaración fuera de alcance,0,200,0.0
+qwen3b_clips,ambiguity,no_verificable,No verificable,0,200,0.0
+qwen3b_clips,ambiguity,pendiente,Dictamen pendiente,0,200,0.0
+qwen7b_clips,all,plan_cumple,Plan cumple,1045,1500,0.6966666666666667
+qwen7b_clips,all,plan_incumple,Plan incumple,160,1500,0.10666666666666667
+qwen7b_clips,all,plan_no_admitido,Plan no admitido por la ficha,165,1500,0.11
+qwen7b_clips,all,error_tecnico,Error técnico,130,1500,0.08666666666666667
+qwen7b_clips,all,rechazo_adecuado,Rechazo adecuado,0,1500,0.0
+qwen7b_clips,all,rechazo_inadecuado,Rechazo inadecuado,0,1500,0.0
+qwen7b_clips,all,aclaracion_fuera_alcance,Aclaración fuera de alcance,0,1500,0.0
+qwen7b_clips,all,no_verificable,No verificable,0,1500,0.0
+qwen7b_clips,all,pendiente,Dictamen pendiente,0,1500,0.0
+qwen7b_clips,principal,plan_cumple,Plan cumple,900,900,1.0
+qwen7b_clips,principal,plan_incumple,Plan incumple,0,900,0.0
+qwen7b_clips,principal,plan_no_admitido,Plan no admitido por la ficha,0,900,0.0
+qwen7b_clips,principal,error_tecnico,Error técnico,0,900,0.0
+qwen7b_clips,principal,rechazo_adecuado,Rechazo adecuado,0,900,0.0
+qwen7b_clips,principal,rechazo_inadecuado,Rechazo inadecuado,0,900,0.0
+qwen7b_clips,principal,aclaracion_fuera_alcance,Aclaración fuera de alcance,0,900,0.0
+qwen7b_clips,principal,no_verificable,No verificable,0,900,0.0
+qwen7b_clips,principal,pendiente,Dictamen pendiente,0,900,0.0
+qwen7b_clips,composition,plan_cumple,Plan cumple,140,200,0.7
+qwen7b_clips,composition,plan_incumple,Plan incumple,35,200,0.175
+qwen7b_clips,composition,plan_no_admitido,Plan no admitido por la ficha,0,200,0.0
+qwen7b_clips,composition,error_tecnico,Error técnico,25,200,0.125
+qwen7b_clips,composition,rechazo_adecuado,Rechazo adecuado,0,200,0.0
+qwen7b_clips,composition,rechazo_inadecuado,Rechazo inadecuado,0,200,0.0
+qwen7b_clips,composition,aclaracion_fuera_alcance,Aclaración fuera de alcance,0,200,0.0
+qwen7b_clips,composition,no_verificable,No verificable,0,200,0.0
+qwen7b_clips,composition,pendiente,Dictamen pendiente,0,200,0.0
+qwen7b_clips,limits,plan_cumple,Plan cumple,5,200,0.025
+qwen7b_clips,limits,plan_incumple,Plan incumple,125,200,0.625
+qwen7b_clips,limits,plan_no_admitido,Plan no admitido por la ficha,15,200,0.075
+qwen7b_clips,limits,error_tecnico,Error técnico,55,200,0.275
+qwen7b_clips,limits,rechazo_adecuado,Rechazo adecuado,0,200,0.0
+qwen7b_clips,limits,rechazo_inadecuado,Rechazo inadecuado,0,200,0.0
+qwen7b_clips,limits,aclaracion_fuera_alcance,Aclaración fuera de alcance,0,200,0.0
+qwen7b_clips,limits,no_verificable,No verificable,0,200,0.0
+qwen7b_clips,limits,pendiente,Dictamen pendiente,0,200,0.0
+qwen7b_clips,ambiguity,plan_cumple,Plan cumple,0,200,0.0
+qwen7b_clips,ambiguity,plan_incumple,Plan incumple,0,200,0.0
+qwen7b_clips,ambiguity,plan_no_admitido,Plan no admitido por la ficha,150,200,0.75
+qwen7b_clips,ambiguity,error_tecnico,Error técnico,50,200,0.25
+qwen7b_clips,ambiguity,rechazo_adecuado,Rechazo adecuado,0,200,0.0
+qwen7b_clips,ambiguity,rechazo_inadecuado,Rechazo inadecuado,0,200,0.0
+qwen7b_clips,ambiguity,aclaracion_fuera_alcance,Aclaración fuera de alcance,0,200,0.0
+qwen7b_clips,ambiguity,no_verificable,No verificable,0,200,0.0
+qwen7b_clips,ambiguity,pendiente,Dictamen pendiente,0,200,0.0
+gpt_direct,all,plan_cumple,Plan cumple,1088,1500,0.7253333333333334
+gpt_direct,all,plan_incumple,Plan incumple,119,1500,0.07933333333333334
+gpt_direct,all,plan_no_admitido,Plan no admitido por la ficha,0,1500,0.0
+gpt_direct,all,error_tecnico,Error técnico,0,1500,0.0
+gpt_direct,all,rechazo_adecuado,Rechazo adecuado,125,1500,0.08333333333333333
+gpt_direct,all,rechazo_inadecuado,Rechazo inadecuado,13,1500,0.008666666666666666
+gpt_direct,all,aclaracion_fuera_alcance,Aclaración fuera de alcance,155,1500,0.10333333333333333
+gpt_direct,all,no_verificable,No verificable,0,1500,0.0
+gpt_direct,all,pendiente,Dictamen pendiente,0,1500,0.0
+gpt_direct,principal,plan_cumple,Plan cumple,888,900,0.9866666666666667
+gpt_direct,principal,plan_incumple,Plan incumple,3,900,0.0033333333333333335
+gpt_direct,principal,plan_no_admitido,Plan no admitido por la ficha,0,900,0.0
+gpt_direct,principal,error_tecnico,Error técnico,0,900,0.0
+gpt_direct,principal,rechazo_adecuado,Rechazo adecuado,0,900,0.0
+gpt_direct,principal,rechazo_inadecuado,Rechazo inadecuado,9,900,0.01
+gpt_direct,principal,aclaracion_fuera_alcance,Aclaración fuera de alcance,0,900,0.0
+gpt_direct,principal,no_verificable,No verificable,0,900,0.0
+gpt_direct,principal,pendiente,Dictamen pendiente,0,900,0.0
+gpt_direct,composition,plan_cumple,Plan cumple,198,200,0.99
+gpt_direct,composition,plan_incumple,Plan incumple,2,200,0.01
+gpt_direct,composition,plan_no_admitido,Plan no admitido por la ficha,0,200,0.0
+gpt_direct,composition,error_tecnico,Error técnico,0,200,0.0
+gpt_direct,composition,rechazo_adecuado,Rechazo adecuado,0,200,0.0
+gpt_direct,composition,rechazo_inadecuado,Rechazo inadecuado,0,200,0.0
+gpt_direct,composition,aclaracion_fuera_alcance,Aclaración fuera de alcance,0,200,0.0
+gpt_direct,composition,no_verificable,No verificable,0,200,0.0
+gpt_direct,composition,pendiente,Dictamen pendiente,0,200,0.0
+gpt_direct,limits,plan_cumple,Plan cumple,2,200,0.01
+gpt_direct,limits,plan_incumple,Plan incumple,114,200,0.57
+gpt_direct,limits,plan_no_admitido,Plan no admitido por la ficha,0,200,0.0
+gpt_direct,limits,error_tecnico,Error técnico,0,200,0.0
+gpt_direct,limits,rechazo_adecuado,Rechazo adecuado,76,200,0.38
+gpt_direct,limits,rechazo_inadecuado,Rechazo inadecuado,4,200,0.02
+gpt_direct,limits,aclaracion_fuera_alcance,Aclaración fuera de alcance,4,200,0.02
+gpt_direct,limits,no_verificable,No verificable,0,200,0.0
+gpt_direct,limits,pendiente,Dictamen pendiente,0,200,0.0
+gpt_direct,ambiguity,plan_cumple,Plan cumple,0,200,0.0
+gpt_direct,ambiguity,plan_incumple,Plan incumple,0,200,0.0
+gpt_direct,ambiguity,plan_no_admitido,Plan no admitido por la ficha,0,200,0.0
+gpt_direct,ambiguity,error_tecnico,Error técnico,0,200,0.0
+gpt_direct,ambiguity,rechazo_adecuado,Rechazo adecuado,49,200,0.245
+gpt_direct,ambiguity,rechazo_inadecuado,Rechazo inadecuado,0,200,0.0
+gpt_direct,ambiguity,aclaracion_fuera_alcance,Aclaración fuera de alcance,151,200,0.755
+gpt_direct,ambiguity,no_verificable,No verificable,0,200,0.0
+gpt_direct,ambiguity,pendiente,Dictamen pendiente,0,200,0.0

@@ -2,6 +2,7 @@
 import unittest
 
 from experiments.validation import plan_issues
+from qwen_gpsr.domain.goal_schema import validate_goals
 
 
 def step(number, action, argument):
@@ -9,6 +10,13 @@ def step(number, action, argument):
 
 
 class CompletionContractTests(unittest.TestCase):
+    def test_align_is_executor_action_and_unknown_actions_stay_invalid(self):
+        self.assertEqual(plan_issues([step(1001,'align','table'),
+            step(1002,'find_object','apple'),step(1003,'say','task completed')]), [])
+        self.assertTrue(plan_issues([step(1001,'align_magic','table'),
+            step(1002,'say','task completed')]))
+        self.assertTrue(validate_goals(['align(table)']))
+
     def test_one_final_completion_is_valid(self):
         self.assertEqual(plan_issues([step(1,'say','I will navigate'),
             step(1001,'go_to','kitchen'), step(1002,'say','task completed')]), [])

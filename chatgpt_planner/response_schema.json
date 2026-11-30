@@ -52,6 +52,7 @@
               "find_pose",
               "approach",
               "focus",
+              "align",
               "find_object",
               "analyze_objects",
               "analyze_person",

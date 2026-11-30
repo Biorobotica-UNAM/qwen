@@ -12,12 +12,19 @@ GPSR command -> semantic goals -> executor-compatible plan
 
 Files:
 
-- `system_prompt.md`: static English system prompt, version 1.6.
+- `system_prompt.md`: static English system prompt, version 1.9-trash-destinations.
 - `PROMPT_CHANGELOG.md`: motivos y cambios por versión; `prompt_history.json`: huellas verificables.
 - `response_schema.json`: strict JSON Schema for Structured Outputs.
 - `example_outputs.jsonl`: executable, clarification, and rejection examples.
 
 The executable response preserves two auditable artifacts: normalized semantic `goals` and CLIPS-compatible plan steps. `status/message` are a safety extension for inputs that should not be forced into a plan.
+
+The active prompt distinguishes explicit `trash bin` -> `place(X, at=trash bin)`
+from generic `trash` -> `place(X, in=trash)`, preserving each clause's destination.
+Version 1.9 passed an internal development check (8 commands × 2 repetitions):
+16 contract-valid plans with the expected placement goals. This is a scoped
+check, excluded from the thesis results, which use the frozen v1.8 prompt. The versioned v1.9 copy is in
+`prompts/system_prompt_v1_9_trash_destinations.md`.
 
 Version 1.6 specifies ordered substring checks for placement surfaces, including
 `storage_rack -> shelf` and `table -> table`. Waving-person goals retain

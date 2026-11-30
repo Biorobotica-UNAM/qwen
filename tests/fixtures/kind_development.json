@@ -1,0 +1,14 @@
+[
+  {"id":"KIND-001","group":"object","goals":["find(Water, kind=object)"],"kinds":["object"],"required":[["find_object","Water_1"]],"forbidden_actions":["find_person"]},
+  {"id":"KIND-002","group":"object","goals":["find(Anna, kind=object)"],"kinds":["object"],"required":[["find_object","Anna_1"]],"forbidden_actions":["find_person"]},
+  {"id":"KIND-003","group":"object","goals":["find(apple, kind=object)"],"kinds":["object"],"required":[["find_object","apple_1"]],"forbidden_actions":["find_person"]},
+  {"id":"KIND-004","group":"object","goals":["count(Water, kind=object)"],"kinds":["object"],"required":[["analyze_objects","count_Water"]],"forbidden_actions":["find_person"]},
+  {"id":"KIND-005","group":"person","goals":["find(robin, kind=person)"],"kinds":["person"],"required":[["find_person","anybody"]],"forbidden_actions":["find_object"]},
+  {"id":"KIND-006","group":"person","goals":["find(Robin, kind=person)"],"kinds":["person"],"required":[["find_person","anybody"]],"forbidden_actions":["find_object"]},
+  {"id":"KIND-007","group":"person","goals":["find(person, kind=person, gesture=waving)"],"kinds":["person"],"required":[["find_pose","waving_1"]],"forbidden_actions":["find_object"]},
+  {"id":"KIND-008","group":"person","goals":["count(people, kind=person)"],"kinds":["person"],"required":[["analyze_objects","count_person"]],"forbidden_actions":["find_object"]},
+  {"id":"KIND-009","group":"context","goals":["go(kitchen)","find(Water, kind=object)","take(Water)","deliver(Water, to=me)"],"kinds":["location","object","object","object"],"required":[["find_object","Water_1"],["take","Water_1"],["give","Water_1"]],"forbidden_actions":["find_person"]},
+  {"id":"KIND-010","group":"context","goals":["go(kitchen)","find(apple, kind=object)","take(apple)","find(robin, kind=person)","deliver(apple, to=robin)"],"kinds":["location","object","object","person","object"],"required":[["find_object","apple_1"],["find_person","anybody"],["give","apple_1"]],"forbidden_actions":[]},
+  {"id":"KIND-011","group":"context","goals":["go(kitchen)","find(robin, kind=person)","guide(robin, to=office)"],"kinds":["location","person","person"],"required":[["find_person","anybody"],["go_to","office"]],"forbidden_actions":["find_object"]},
+  {"id":"KIND-012","group":"context","goals":["go(kitchen)","find(robin, kind=person)","follow(robin, to=office)"],"kinds":["location","person","person"],"required":[["find_person","anybody"],["say","instruct_follow_to_office"]],"forbidden_actions":["find_object"]}
+]

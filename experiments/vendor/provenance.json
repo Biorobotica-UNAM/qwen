@@ -6,9 +6,14 @@
     "GoalParser",
     "ClipsGoalFactBuilder"
   ],
-  "adapter_source_sha256": "9e7a6bf26e2df9d159a74eb2f2544ed3da29dbaae513f0204dff985b2067ec6c",
-  "adapter_sha256": "dbd54e06d8544b92246b2aa8833cc2242d82320ac74832c68db7b76b4f30021f",
+  "adapter_source_sha256": "2c51f00ec359fd1cc1f279ba54305b0d407ccb884767d46aeeb2d095ffdd814f",
+  "adapter_sha256": "6fda131ba74b5a8b5ee5bc70a589449074ccce8d8f11b789d6d0b4ac0108a92a",
   "rules_source": "clips_rules/goals_planning.clp",
-  "rules_sha256": "dcbb00056c9c42dbf75a229d40b6ce8ec70259f03fe3b12a913af71a4bbada74",
-  "method": "Class source preserved verbatim; only imports and ROS transport removed."
+  "rules_sha256": "dbc8e2cdab195a06206fc59236801818aa65bd79e4bcce72db9f4525b967329f",
+  "method": "Class source preserved verbatim; only imports and ROS transport removed.",
+  "kind_fix": {
+    "date": "2026-11-06",
+    "description": "Explicit find/count kind takes precedence; CLIPS person heuristics only for unknown kind. Applied identically to Justina.",
+    "evidence": "reports/preparacion_final/INFORME.md#correccion-de-kind"
+  }
 }

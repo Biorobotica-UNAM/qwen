@@ -1,0 +1,7 @@
+﻿location,literally_listed_in_prompt,catalog_sections,approved_orders,scheduled_attempts,plans,clarifications,rejections,technical_failures,location_motive_nonplans
+desk,True,Locations,35,175,175,0,0,0,0
+bookshelf,True,Locations,21,105,105,0,0,0,0
+pantry,True,Locations,6,30,30,0,0,0,0
+kitchen table,True,Locations,16,80,80,0,0,0,0
+bedside table,False,,4,20,20,0,0,0,0
+sink,True,Locations,1,5,5,0,0,0,0

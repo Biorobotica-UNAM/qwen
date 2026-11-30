@@ -1,0 +1,20 @@
+{
+  "applied_at": "2026-11-11T12:01:10.578245+00:00",
+  "source_sha256": "8987e061d695fed53d127774869ea476bb07bab879503d2c436e11015f35eb16",
+  "counts": {
+    "aclaraciones_adecuacion_pendiente": {
+      "groups": 53,
+      "records": 150
+    },
+    "errores_tecnicos": {
+      "groups": 53,
+      "records": 335
+    },
+    "aclaraciones_clase_no_admitida": {
+      "groups": 2,
+      "records": 5
+    }
+  },
+  "human_review": false,
+  "note": "Aclaraciones admitidas no se declaran fallos por ausencia de plan. No se alteran métricas ni salidas fuente."
+}

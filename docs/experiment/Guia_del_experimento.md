@@ -2,13 +2,14 @@
 
 # Guía del experimento y del borrador del capítulo 6
 
-Actualización — 4 de noviembre de 2026. El piloto consolidado comprende
+Actualización de estado — 8 de noviembre de 2026. El piloto consolidado comprende
 60 órdenes, 28 intenciones, cinco repeticiones y tres condiciones: 900 primeros
-intentos. La prueba final independiente sigue propuesta, sin ejecución acreditada.
+intentos. Las 300 fichas finales están aprobadas; aún no se ejecutó la campaña final.
+El estado operativo vigente está en el [informe de preparación](../Limpieza_repositorio.md#cierre-final-20261129).
 
 ## Estado vigente y fuentes
 
-El [informe consolidado del 24 de octubre](../../reports/comparativo_escenario_20261024/INFORME.md)
+El [informe consolidado del 24 de octubre](../Limpieza_repositorio.md#cierre-final-20261129)
 es la fuente del piloto con cinco repeticiones y la decisión del escenario DEV-052.
 Conserva la procedencia de los dictámenes: la revisión del asistente no equivale
 a aprobación humana. Las excepciones DEV-050/051 no se convierten en cumplimiento
@@ -16,8 +17,8 @@ estricto ni se trasladan automáticamente al conjunto final.
 
 El [protocolo final de tesis](Protocolo_experimento_final_tesis.md) es la descripción
 vigente de la propuesta: 300 órdenes independientes de desarrollo, cinco
-repeticiones y tres condiciones, 4,500 ejecuciones principales. Sus cuotas,
-referencias y configuraciones requieren cierre antes de ejecutar.
+repeticiones y tres condiciones, 4,500 ejecuciones principales. Sus datos y cuotas están aprobados en `data/final_v1_20261108/`; las
+configuraciones requieren ensayo operativo y congelación antes de ejecutar.
 
 Las secciones históricas siguientes documentan la primera pasada y las decisiones
 de desarrollo. Sus cifras de 180 ejecuciones corresponden a R1, no al total actual.
@@ -26,13 +27,13 @@ Los procedimientos del piloto ya ejecutado se conservan para trazabilidad.
 ## Repeticiones adicionales — realizadas
 
 R2–R5 añaden 720 ensayos a los 180 de R1. La
-[preparación del 23 de octubre](../../reports/repeticiones_20261023/LEEME.md)
+[preparación del 23 de octubre](../Limpieza_repositorio.md#cierre-final-20261129)
 conserva los comandos y la correspondencia de repeticiones; su estado «preparadas»
 es histórico. El informe consolidado citado arriba acredita su incorporación.
 
 ## Revisión del investigador — 22 de octubre de 2026
 
-El [nuevo reporte](../../reports/comparativo_revision_investigador_20261022/index.html)
+El [nuevo reporte](../Limpieza_repositorio.md#cierre-final-20261129)
 aplica los supuestos declarados de persona única para destinatarios nombrados y
 la aceptación de protocolos de seguimiento/memoria. Conserva los errores independientes
 de objeto y focus. DEV-050 y DEV-051 se registran como excepciones aceptadas,
@@ -44,10 +45,10 @@ por atributo, no cuenta; `red_shirt` no es argumento admitido.
 
 ## Interpretación por bloques aprobados — 21 de octubre de 2026
 
-El [reporte estratificado](../../reports/comparativo_bloques_20261021/index.html)
-y su [informe](../../reports/comparativo_bloques_20261021/INFORME.md) aplican la
+El [reporte estratificado](../Limpieza_repositorio.md#cierre-final-20261129)
+y su [informe](../Limpieza_repositorio.md#cierre-final-20261129) aplican la
 clasificación aprobada a los 180 primeros intentos existentes. La
-[revisión por caso](../../reports/comparativo_bloques_20261021/REVISION_POR_CASO.md)
+[revisión por caso](../Limpieza_repositorio.md#cierre-final-20261129)
 separa cumplimiento, incumplimiento, no verificable y no aplicable. Los dictámenes
 siguen siendo propuestas del asistente; aprobar la clasificación no los aprueba.
 DEV-050 y DEV-051 permanecen dentro del bloque G, con limitaciones de planificación.
@@ -66,9 +67,9 @@ aprobadas e inventario de fuentes del cliente; ambos Qwen usan las mismas reglas
 - GPT: 53 planes de contrato válido, tres aclaraciones y cuatro rechazos; 52/54 coincidencias literales de objetivos.
 - Estos valores no equivalen a cumplimiento semántico. GPT presenta un cierre anticipado de focus en DEV-024 y omite una instrucción de seguimiento en DEV-052. Persisten límites del repertorio y defectos del control.
 
-El [reporte comparativo](../../reports/comparativo_piloto60_20261017/index.html)
+El [reporte comparativo](../Limpieza_repositorio.md#cierre-final-20261129)
 contiene seis figuras PNG/SVG, matrices, comparación por caso y datos exportables.
-El [informe](../../reports/comparativo_piloto60_20261017/INFORME.md) documenta
+El [informe](../Limpieza_repositorio.md#cierre-final-20261129) documenta
 métricas, alcance y trazabilidad. Se expandieron localmente las 54 referencias
 como diagnóstico; esto no sustituye una campaña oficial de control con sus
 registros y mediciones. No se fabricaron tiempos ni recursos de ese diagnóstico.
@@ -84,7 +85,7 @@ octubre de 2026. Conserva las entradas en inglés y no cambia las referencias ni
 los resultados históricos. Esta aprobación no resuelve los dictámenes de cumplimiento
 de las salidas ni constituye aprobación de un conjunto final independiente.
 
-La [revisión de limpieza de CLIPS](../../reports/diagnostics/clips_cleanup_20261017/INFORME.md)
+La [revisión de limpieza de CLIPS](../Limpieza_repositorio.md#cierre-final-20261129)
 conserva evidencia de la corrección de ENVRNMNT8 y del crecimiento residual
 observado. Los pilotos de diez órdenes y sus errores de autenticación permanecen
 como evidencia histórica separada.

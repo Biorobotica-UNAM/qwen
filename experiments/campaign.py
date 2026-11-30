@@ -31,8 +31,8 @@ def snapshot(directory, source, name):
 
 
 def _initialize(directory, inputs, conditions, model=None, references=None,
-               repetitions=1, order_seed=42, request_timeout=60, planning_timeout=10,
-               total_timeout=75, prompt=None, response_schema=None, metadata_file=None,
+               repetitions=1, order_seed=42, request_timeout=90, planning_timeout=10,
+               total_timeout=105, prompt=None, response_schema=None, metadata_file=None,
                split='development', gpt_parameters=None, qwen_variants=None, gpt_pause_seconds=2.0):
     directory = Path(directory).resolve()
     if directory.exists():
@@ -197,7 +197,8 @@ def initialize(directory, *args, **kwargs):
     return manifest
 
 
-def load_campaign(directory):
+def load_campaign_artifacts(directory):
+    """Verify historical artifacts without authorizing execution with new code."""
     directory = Path(directory).resolve()
     if digest(directory/'manifest.json') != (directory/'manifest.sha256').read_text().strip():
         raise ValueError('El manifiesto cambió; crear una campaña con configuración nueva')
@@ -217,10 +218,20 @@ def load_campaign(directory):
         elif isinstance(value,list):
             for v in value: verify(v)
     verify(manifest)
+    packages_file = (directory/manifest['software']['packages_file']).resolve()
+    output_file = (directory/manifest['output_path']).resolve()
+    if not packages_file.is_relative_to(directory) or not output_file.is_relative_to(directory):
+        raise ValueError('Los artefactos deben estar dentro de la campaña')
+    if digest(packages_file) != manifest['software']['packages_sha256']:
+        raise ValueError('Inventario de paquetes modificado')
+    return manifest
+
+
+def load_campaign(directory):
+    directory = Path(directory).resolve()
+    manifest = load_campaign_artifacts(directory)
     if manifest['software']['source_inventory'] != source_inventory():
         raise ValueError('El código o contrato cambió; crear otra campaña')
-    if digest(directory/manifest['software']['packages_file']) != manifest['software']['packages_sha256']:
-        raise ValueError('Inventario de paquetes modificado')
     if read_json(directory/manifest['software']['packages_file']) != packages() or manifest['software']['python'] != platform.python_version():
         raise ValueError('El entorno Python cambió; crear otra campaña')
     for c in manifest['configs']:

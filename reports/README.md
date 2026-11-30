@@ -1,70 +1,39 @@
-# Reportes vigentes
+# Resultados finales del experimento GPSR
 
-Estado documental estable: **4 de noviembre de 2026**. El piloto está consolidado;
-el experimento final sigue pendiente. Esta carpeta reúne resultados vigentes,
-evidencia original y antecedentes necesarios para reproducir los dictámenes.
+Cierre del repositorio: **29 de noviembre de 2026**. Los resultados son los cerrados el 26 de noviembre: 300 órdenes, cinco repeticiones y tres sistemas, **4.500 resultados y 236 controles auxiliares**. GPT utiliza exclusivamente las inferencias originales del prompt personalizado v1.9. La revisión asistida está cerrada; se conserva su procedencia.
 
-## Lectura principal
+## Consultas principales
 
 | Material | Uso |
 |---|---|
-| [Piloto consolidado](comparativo_escenario_20261024/INFORME.md) · [reporte visual](comparativo_escenario_20261024/index.html) | Fuente principal: 60 órdenes, 28 intenciones, cinco repeticiones y tres sistemas, 900 primeros intentos |
-| [Análisis de consistencia](comparativo_escenario_20261024/ANALISIS_CONSISTENCIA.md) | Interpretación de variaciones, argumentos y redundancias |
-| [Decisión DEV-052](comparativo_escenario_20261024/decision_DEV052.json) | Condición de identidad y protocolo acordada para el escenario |
-| [Auditoría de cobertura](auditoria_cobertura_20261018/PROCEDENCIA.md) | Ámbito del generador, clasificación y aprobación |
-| [Auditoría de coincidencias v02](evaluation/auditoria_desarrollo_v02.json) | Comparación de las entradas de desarrollo con el corpus |
-| [Protocolo final](../docs/experiment/Protocolo_experimento_final_tesis.md) | Propuesta independiente, pendiente de aprobación y congelación |
+| [Concentrado final](concentrado_final/index.html) | Punto de entrada a resultados, tablas y descargas |
+| [Capítulos 6 y 7: HTML](reporte_tesis_20261112/Reporte_tesis.html) · [Markdown](reporte_tesis_20261112/Capitulos_6_y_7.md) | Documento final para tesis, con ocho figuras y costo de US$10,75 de la campaña GPT final |
+| [Explorador y gráficas](analisis_final_20261109/Resultados_experimento_final.html) · [informe](analisis_final_20261109/INFORME.md) | Detalle de cada ejecución y análisis de los tres sistemas |
+| [Verificación y reproducción](../reproducibilidad/README.md) | Recalcular métricas sin API, GPU ni nuevas inferencias |
+| [Fuentes y metodología](../docs/experiment/README.md) | Datos aprobados, contratos, actas y protocolo |
 
-## Evidencia y reproducción
+## Carpetas conservadas
 
-- `experiments/`: campañas originales, manifiestos, respuestas y diarios. Se conservan intactos, incluso los intentos preliminares. No reanudar campañas históricas con fuentes nuevas.
-- `evaluation/`, `training/`, `figures/`: auditorías, resultados de entrenamiento y figuras utilizadas en la documentación.
-- `comparativo_revision_investigador_20261022/`: sus dictámenes y decisiones son entradas directas del generador del informe consolidado.
-- `comparativo_bloques_20261021/` y `revision_cumplimiento_20261018/`: antecedentes de esos dictámenes y de su reproducción. No sustituyen al informe consolidado.
-- `comparativo_piloto60_20261017/`: primera pasada R1, citada por la guía histórica; sus 180 intentos están incluidos en los 900.
-- `repeticiones_20261023/`: vínculo entre R1 y R2–R5 y política GPT de las campañas adicionales.
-- `diagnostics/`: evidencia de diagnóstico de CLIPS. Los avisos de memoria siguen siendo una limitación documentada.
+- `analisis_final_20261109/`: métricas, CSV, 14 gráficas, explorador y pruebas del análisis final.
+- `reporte_tesis_20261112/`: texto canónico editable, HTML, figuras y verificador documental.
+- `concentrado_final/`: índice de consulta y catálogo de tablas.
+- `promt 1.9/`: las 1.500 inferencias originales GPT, sus evaluaciones y configuración congelada.
+- `experiments/`: tres campañas fuente requeridas para los Qwen y controles. Sus archivos se conservan íntegros; cualquier GPT antiguo que comparta archivo queda excluido de la selección.
+- `experimento_final_v2_20261108/`: índice de fuentes, configuración y reevaluaciones que forman parte de la trazabilidad final.
+- `revision_semantica_gpt_v19_20261126/`: dictámenes, cierre asistido y costo declarado.
+- `revision_semantica_20261111/`: dictámenes y auditorías previas que sustentan la revisión actual; las herramientas de modificación y pruebas históricas se archivaron.
+- `experimento_complementario_gpt_20261110/`: solo el archivo de resultados anterior necesario para auditar la transferencia de dictámenes; no es una cohorte final.
+- `training/`, `evaluation/`, `figures/` y `auditoria_cobertura_20261018/`: evidencia de entrenamiento, evaluación y procedencia del corpus.
+- `preparacion_final/`: únicamente la configuración a la que enlaza el acta congelada.
 
-Para reproducir el informe sin alterar la evidencia publicada, copiar primero el
-repositorio a una carpeta de trabajo. Los scripts `generar_reporte.py` y
-`completar_analisis.py` escriben en su propia carpeta. El segundo inspecciona
-además fuentes del workspace Justina externo. La reproducción de resultados
-históricos no consiste en volver a consultar modelos con el código actual.
+Los nombres de carpeta conservan las fechas originales para no romper la trazabilidad. No indican que se hayan sumado resultados anteriores a los finales. Las 1.207 salidas GPT de tipo plan incluyen 1.206 con contrato válido y una con contrato inválido; los dictámenes finales las distinguen del cumplimiento semántico.
 
-## Artículos y documentos conservados
+## Material retirado y recuperación
 
-| Carpeta | Contenido |
-|---|---|
-| [alinear_tutor_20261029](alinear_tutor_20261029/README.md) | Últimas copias locales identificadas de artículos en español e inglés, fuentes, figuras y PDF |
-| [envio_icaart_2027_20261029](envio_icaart_2027_20261029/LEEME_ENVIO.md) | Paquete preparado de revisión anónima y su procedencia; no acredita envío ni vigencia de plazos |
-| `tdp_qwen_clips_20261029/` | Sección descriptiva de Qwen–CLIPS y procedencia |
+Pilotos de octubre, artículos preliminares, ensayos de preparación, comprobaciones internas y diarios de adquisición están en el [archivo de limpieza](../archives/limpieza_final_20261129/material_retirado_y_versiones_previas.tar.gz). El [inventario](../archives/limpieza_final_20261129/inventario.json) identifica cada ruta y su SHA-256; el [registro de limpieza](../docs/Limpieza_repositorio.md) explica cómo restaurarlo en otra carpeta.
 
-Los scripts editoriales `preparar.py` y `publicar.py` son registros de operaciones
-históricas sobre carpetas externas; no son comandos del experimento final.
-El paquete estable permite consultar los documentos sin ejecutar esos scripts.
+Se conservaron los programas del sistema y sus pruebas de contratos, generación, servidor y planificación. Se retiraron los programas y pruebas exclusivos de comparaciones GPT anteriores; las regresiones útiles de objetivos, mensajes y colocación de basura se aplican a v1.9.
 
-## Archivo histórico
+Para recalcular el experimento final, usar `python3 reproducibilidad/material.py reproducir --salida <carpeta-nueva>`. Los diarios archivados no son necesarios para ese comando. Para inspeccionar una campaña antigua con herramientas históricas, restaurar primero su diario y archivos complementarios. No reanudar campañas cerradas.
 
-Se archivaron **16 carpetas**, **1,076 archivos** (418,259,297 bytes sin comprimir),
-conservando rutas relativas y contenido verificado por SHA-256:
-
-- Archivo local: [reportes_historicos.tar.gz](../archives/estabilizacion_20261104/reportes_historicos.tar.gz).
-- [Inventario completo](../archives/estabilizacion_20261104/inventario_reportes.json).
-- [Resumen y huella del archivo](../archives/estabilizacion_20261104/resumen_reportes.json).
-
-Incluye etapas editoriales de artículos y los comparativos
-`comparativo_5_repeticiones_20261023` y `comparativo_criterios_20261023`, sustituidos
-por el consolidado del 24 de octubre. Archivar no cambia su condición histórica.
-
-Para recuperar una carpeta, desde la raíz del repositorio y comprobando antes que
-no exista el destino:
-
-```bash
-tar -xzf archives/estabilizacion_20261104/reportes_historicos.tar.gz \
-  reports/comparativo_criterios_20261023
-```
-
-`archives/` y las campañas de `reports/experiments/` están excluidos de Git.
-Conservar el respaldo local al trasladar el proyecto; un clon de Git por sí solo
-no contiene toda la evidencia. La [base estable](../docs/Estado_estable_20261104.md)
-describe el respaldo de esta entrega y los pendientes para retomar el experimento.
+El respaldo histórico de limpieza es local y está separado de la entrega reproducible final.

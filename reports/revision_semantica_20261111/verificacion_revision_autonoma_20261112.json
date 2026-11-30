@@ -1,0 +1,28 @@
+{
+  "local_date": "2026-11-12",
+  "review_groups": 162,
+  "review_records": 400,
+  "other_groups_preserved": 817,
+  "total_selected_results": 4500,
+  "csv_groups": 979,
+  "unit_tests_passed": 13,
+  "rejections": {
+    "adecuada": 126,
+    "inadecuada": 9,
+    "no_verificable": 2
+  },
+  "unverifiable_plans_retained": 263,
+  "source_and_output_hashes_verified": true,
+  "embedded_row_content_unchanged": true,
+  "links_verified": 77,
+  "human_review_claimed": false,
+  "browser": {
+    "engine": "Chrome headless",
+    "javascript_exceptions": 0,
+    "filters": "passed",
+    "assisted_detail_dialog": "passed",
+    "mobile_no_overflow": true,
+    "scientific_figures": 11
+  },
+  "review_csv_sha256": "93416887862bbc11137607b1fe6cd99d9bf9d78c91c3466f193be608d7b39da1"
+}

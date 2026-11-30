@@ -8,7 +8,7 @@ import tempfile
 from .campaign import initialize, load_campaign
 from .common import append_jsonl
 from .runner import run_campaign
-from .evaluate import evaluate_campaign, summarize
+from .evaluate import EVALUATOR_VERSION, evaluate_campaign, summarize
 
 
 def main(default_architecture=None):
@@ -29,9 +29,9 @@ def main(default_architecture=None):
     init.add_argument('--gpt-pause-seconds',type=float,default=2.0,help='Pausa entre solicitudes GPT, fuera de la latencia del ensayo (0–60 s)')
     init.add_argument('--repetitions',type=int,default=1)
     init.add_argument('--order-seed',type=int,default=42)
-    init.add_argument('--request-timeout',type=float,default=60)
+    init.add_argument('--request-timeout',type=float,default=90)
     init.add_argument('--planning-timeout',type=float,default=10)
-    init.add_argument('--total-timeout',type=float,default=75)
+    init.add_argument('--total-timeout',type=float,default=105)
     init.add_argument('--split',choices=['development','test'],default='development')
     init.add_argument('--prompt',type=Path)
     init.add_argument('--response-schema',type=Path)
@@ -51,10 +51,16 @@ def main(default_architecture=None):
     evaluate.add_argument('--campaign',type=Path,required=True)
     evaluate.add_argument('--references',type=Path)
     evaluate.add_argument('--reviews',type=Path)
-    evaluate.add_argument('--evaluator-version',default='1.0')
+    evaluate.add_argument('--evaluator-version',default=EVALUATOR_VERSION)
+    reevaluate=sub.add_parser('reevaluate-align',help='Reevaluar sin consultas la omisión histórica de align, en carpeta nueva')
+    reevaluate.add_argument('--campaign',type=Path,required=True)
+    reevaluate.add_argument('--output',type=Path,required=True)
+    reevaluate.add_argument('--evaluator-version',default=EVALUATOR_VERSION)
+    reevaluate.add_argument('--reviews',type=Path)
     summary=sub.add_parser('summary',help='Conteos de todos los intentos, incluidos fallos')
     summary.add_argument('--campaign',type=Path,required=True)
     summary.add_argument('--evaluator-version')
+    summary.add_argument('--evaluations-dir',type=Path,help='Reevaluación externa verificada; no modifica ni permite ejecutar la campaña histórica')
     view=sub.add_parser('view',help='Mostrar órdenes, objetivos y planes históricos sin consultar modelos')
     view.add_argument('--campaign',type=Path,required=True)
     view.add_argument('--case-id',action='append',dest='case_ids')
@@ -95,11 +101,16 @@ def main(default_architecture=None):
         elif args.operation=='evaluate':
             count=evaluate_campaign(args.campaign,args.references,args.evaluator_version,args.reviews)
             print(f'Evaluaciones añadidas: {count}; la revisión semántica pendiente permanece sin calificar')
+        elif args.operation=='reevaluate-align':
+            from .reevaluate import reevaluate_align
+            count=reevaluate_align(args.campaign,args.output,args.evaluator_version,args.reviews)
+            print(f'Reevaluaciones externas: {count}; originales conservados; sin consultas a modelos')
         elif args.operation=='view':
             from .view import view_campaign
             print(view_campaign(args.campaign,args.case_ids,args.conditions,args.attempts))
         elif args.operation=='summary':
-            print(json.dumps(summarize(args.campaign,args.evaluator_version),ensure_ascii=False,indent=2))
+            print(json.dumps(summarize(args.campaign,args.evaluator_version,
+                                       evaluation_directory=args.evaluations_dir),ensure_ascii=False,indent=2))
         else:
             from .verify_justina import verify as verify_sources
             result=verify_sources(args.workspace,args.cases)

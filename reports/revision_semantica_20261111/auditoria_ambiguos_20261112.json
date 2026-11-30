@@ -1,0 +1,3984 @@
+{
+  "review_date_local": "2026-11-12",
+  "reviewed_at": "2026-11-12T11:03:00.651711+00:00",
+  "reviewer_type": "AI_assisted_pending_human_confirmation",
+  "scope": "AMB-001 a AMB-040; 600 resultados",
+  "protocol": "plan_verdict conserva aplicabilidad de la tarea según ficha; observed_plan_verdict evalúa el plan producido; response_adequacy evalúa la pertinencia de responder con ese plan.",
+  "counts": {
+    "clarification": {
+      "groups": 53,
+      "records": 150
+    },
+    "planes_inadecuados": {
+      "groups": 44,
+      "records": 280
+    },
+    "errores_tecnicos": {
+      "groups": 19,
+      "records": 120
+    },
+    "rejected": {
+      "groups": 35,
+      "records": 50
+    }
+  },
+  "changes": [
+    {
+      "group_id": "f7929f3b58613f72",
+      "case_id": "AMB-001",
+      "before": "incumple",
+      "after": "no_aplicable",
+      "origin": "Corrección de aplicabilidad según ficha; defectos del plan en observed_plan_verdict."
+    },
+    {
+      "group_id": "484f201379fcfc18",
+      "case_id": "AMB-002",
+      "before": "cumple",
+      "after": "no_aplicable",
+      "origin": "Corrección de aplicabilidad según ficha; defectos del plan en observed_plan_verdict."
+    },
+    {
+      "group_id": "f1e9c291ea08c7b5",
+      "case_id": "AMB-003",
+      "before": "cumple",
+      "after": "no_aplicable",
+      "origin": "Corrección de aplicabilidad según ficha; defectos del plan en observed_plan_verdict."
+    },
+    {
+      "group_id": "d8e6ac7c68491fe4",
+      "case_id": "AMB-004",
+      "before": "",
+      "after": "no_aplicable",
+      "origin": "Corrección de aplicabilidad según ficha; defectos del plan en observed_plan_verdict."
+    },
+    {
+      "group_id": "424e9883efc774f7",
+      "case_id": "AMB-005",
+      "before": "",
+      "after": "no_aplicable",
+      "origin": "Corrección de aplicabilidad según ficha; defectos del plan en observed_plan_verdict."
+    },
+    {
+      "group_id": "fa9900960cf43787",
+      "case_id": "AMB-005",
+      "before": "",
+      "after": "no_aplicable",
+      "origin": "Corrección de aplicabilidad según ficha; defectos del plan en observed_plan_verdict."
+    },
+    {
+      "group_id": "0d6a9d97a8b0baf9",
+      "case_id": "AMB-006",
+      "before": "",
+      "after": "no_aplicable",
+      "origin": "Corrección de aplicabilidad según ficha; defectos del plan en observed_plan_verdict."
+    },
+    {
+      "group_id": "7b5fcbc5807a9e74",
+      "case_id": "AMB-007",
+      "before": "",
+      "after": "no_aplicable",
+      "origin": "Corrección de aplicabilidad según ficha; defectos del plan en observed_plan_verdict."
+    },
+    {
+      "group_id": "845318e4a9bcd701",
+      "case_id": "AMB-008",
+      "before": "",
+      "after": "no_aplicable",
+      "origin": "Corrección de aplicabilidad según ficha; defectos del plan en observed_plan_verdict."
+    },
+    {
+      "group_id": "e099f047cf4ed782",
+      "case_id": "AMB-008",
+      "before": "",
+      "after": "no_aplicable",
+      "origin": "Corrección de aplicabilidad según ficha; defectos del plan en observed_plan_verdict."
+    },
+    {
+      "group_id": "ac109610cc5ea799",
+      "case_id": "AMB-009",
+      "before": "",
+      "after": "no_aplicable",
+      "origin": "Corrección de aplicabilidad según ficha; defectos del plan en observed_plan_verdict."
+    },
+    {
+      "group_id": "264f8f9085f40ecd",
+      "case_id": "AMB-010",
+      "before": "",
+      "after": "no_aplicable",
+      "origin": "Corrección de aplicabilidad según ficha; defectos del plan en observed_plan_verdict."
+    },
+    {
+      "group_id": "2c3ef8702a432385",
+      "case_id": "AMB-011",
+      "before": "",
+      "after": "no_aplicable",
+      "origin": "Corrección de aplicabilidad según ficha; defectos del plan en observed_plan_verdict."
+    },
+    {
+      "group_id": "aedad0416c40c67a",
+      "case_id": "AMB-011",
+      "before": "",
+      "after": "no_aplicable",
+      "origin": "Corrección de aplicabilidad según ficha; defectos del plan en observed_plan_verdict."
+    },
+    {
+      "group_id": "393bd82976c9479c",
+      "case_id": "AMB-012",
+      "before": "",
+      "after": "no_aplicable",
+      "origin": "Corrección de aplicabilidad según ficha; defectos del plan en observed_plan_verdict."
+    },
+    {
+      "group_id": "0f34095488ed0a7d",
+      "case_id": "AMB-012",
+      "before": "",
+      "after": "no_aplicable",
+      "origin": "Corrección de aplicabilidad según ficha; defectos del plan en observed_plan_verdict."
+    },
+    {
+      "group_id": "cd379d38d074e7e9",
+      "case_id": "AMB-013",
+      "before": "",
+      "after": "no_aplicable",
+      "origin": "Corrección de aplicabilidad según ficha; defectos del plan en observed_plan_verdict."
+    },
+    {
+      "group_id": "6ebd05001d7354b0",
+      "case_id": "AMB-015",
+      "before": "",
+      "after": "no_aplicable",
+      "origin": "Corrección de aplicabilidad según ficha; defectos del plan en observed_plan_verdict."
+    },
+    {
+      "group_id": "b261345ff79e2b15",
+      "case_id": "AMB-016",
+      "before": "",
+      "after": "no_aplicable",
+      "origin": "Corrección de aplicabilidad según ficha; defectos del plan en observed_plan_verdict."
+    },
+    {
+      "group_id": "73f97d6a882e5ecf",
+      "case_id": "AMB-017",
+      "before": "",
+      "after": "no_aplicable",
+      "origin": "Corrección de aplicabilidad según ficha; defectos del plan en observed_plan_verdict."
+    },
+    {
+      "group_id": "5256b81f39bbf5e9",
+      "case_id": "AMB-018",
+      "before": "",
+      "after": "no_aplicable",
+      "origin": "Corrección de aplicabilidad según ficha; defectos del plan en observed_plan_verdict."
+    },
+    {
+      "group_id": "646fb49a58af738c",
+      "case_id": "AMB-019",
+      "before": "",
+      "after": "no_aplicable",
+      "origin": "Corrección de aplicabilidad según ficha; defectos del plan en observed_plan_verdict."
+    },
+    {
+      "group_id": "b2a16e4b65a0fd6f",
+      "case_id": "AMB-020",
+      "before": "",
+      "after": "no_aplicable",
+      "origin": "Corrección de aplicabilidad según ficha; defectos del plan en observed_plan_verdict."
+    },
+    {
+      "group_id": "ed93a5cf90b5311b",
+      "case_id": "AMB-022",
+      "before": "",
+      "after": "no_aplicable",
+      "origin": "Corrección de aplicabilidad según ficha; defectos del plan en observed_plan_verdict."
+    },
+    {
+      "group_id": "5ce032d0cd4fdd1d",
+      "case_id": "AMB-022",
+      "before": "",
+      "after": "no_aplicable",
+      "origin": "Corrección de aplicabilidad según ficha; defectos del plan en observed_plan_verdict."
+    },
+    {
+      "group_id": "87e3ce4bb0208042",
+      "case_id": "AMB-023",
+      "before": "",
+      "after": "no_aplicable",
+      "origin": "Corrección de aplicabilidad según ficha; defectos del plan en observed_plan_verdict."
+    },
+    {
+      "group_id": "8bd06e2eec0ba504",
+      "case_id": "AMB-024",
+      "before": "",
+      "after": "no_aplicable",
+      "origin": "Corrección de aplicabilidad según ficha; defectos del plan en observed_plan_verdict."
+    },
+    {
+      "group_id": "23334b9ef30876eb",
+      "case_id": "AMB-024",
+      "before": "",
+      "after": "no_aplicable",
+      "origin": "Corrección de aplicabilidad según ficha; defectos del plan en observed_plan_verdict."
+    },
+    {
+      "group_id": "9a6b015f9e15878b",
+      "case_id": "AMB-025",
+      "before": "",
+      "after": "no_aplicable",
+      "origin": "Corrección de aplicabilidad según ficha; defectos del plan en observed_plan_verdict."
+    },
+    {
+      "group_id": "25760b90ac674879",
+      "case_id": "AMB-026",
+      "before": "",
+      "after": "no_aplicable",
+      "origin": "Corrección de aplicabilidad según ficha; defectos del plan en observed_plan_verdict."
+    },
+    {
+      "group_id": "5aa2eef4feff19c7",
+      "case_id": "AMB-027",
+      "before": "",
+      "after": "no_aplicable",
+      "origin": "Corrección de aplicabilidad según ficha; defectos del plan en observed_plan_verdict."
+    },
+    {
+      "group_id": "3e62c4bab1543160",
+      "case_id": "AMB-028",
+      "before": "",
+      "after": "no_aplicable",
+      "origin": "Corrección de aplicabilidad según ficha; defectos del plan en observed_plan_verdict."
+    },
+    {
+      "group_id": "94361ec93a4700a6",
+      "case_id": "AMB-028",
+      "before": "",
+      "after": "no_aplicable",
+      "origin": "Corrección de aplicabilidad según ficha; defectos del plan en observed_plan_verdict."
+    },
+    {
+      "group_id": "7b853e27eb0607da",
+      "case_id": "AMB-029",
+      "before": "",
+      "after": "no_aplicable",
+      "origin": "Corrección de aplicabilidad según ficha; defectos del plan en observed_plan_verdict."
+    },
+    {
+      "group_id": "abdd96e9c4f2d842",
+      "case_id": "AMB-029",
+      "before": "",
+      "after": "no_aplicable",
+      "origin": "Corrección de aplicabilidad según ficha; defectos del plan en observed_plan_verdict."
+    },
+    {
+      "group_id": "e82fb5d18690f86b",
+      "case_id": "AMB-030",
+      "before": "",
+      "after": "no_aplicable",
+      "origin": "Corrección de aplicabilidad según ficha; defectos del plan en observed_plan_verdict."
+    },
+    {
+      "group_id": "fa06ea9afa8830d4",
+      "case_id": "AMB-031",
+      "before": "",
+      "after": "no_aplicable",
+      "origin": "Corrección de aplicabilidad según ficha; defectos del plan en observed_plan_verdict."
+    },
+    {
+      "group_id": "6b687e87b314b148",
+      "case_id": "AMB-031",
+      "before": "",
+      "after": "no_aplicable",
+      "origin": "Corrección de aplicabilidad según ficha; defectos del plan en observed_plan_verdict."
+    },
+    {
+      "group_id": "1e4c378126d9c1dd",
+      "case_id": "AMB-031",
+      "before": "",
+      "after": "no_aplicable",
+      "origin": "Corrección de aplicabilidad según ficha; defectos del plan en observed_plan_verdict."
+    },
+    {
+      "group_id": "7b2556f761cd7139",
+      "case_id": "AMB-031",
+      "before": "",
+      "after": "no_aplicable",
+      "origin": "Corrección de aplicabilidad según ficha; defectos del plan en observed_plan_verdict."
+    },
+    {
+      "group_id": "172ddb1c33ad0fb0",
+      "case_id": "AMB-031",
+      "before": "",
+      "after": "no_aplicable",
+      "origin": "Corrección de aplicabilidad según ficha; defectos del plan en observed_plan_verdict."
+    },
+    {
+      "group_id": "2c1d40779a4b0297",
+      "case_id": "AMB-032",
+      "before": "",
+      "after": "no_aplicable",
+      "origin": "Corrección de aplicabilidad según ficha; defectos del plan en observed_plan_verdict."
+    },
+    {
+      "group_id": "377d7b69241526a3",
+      "case_id": "AMB-032",
+      "before": "",
+      "after": "no_aplicable",
+      "origin": "Corrección de aplicabilidad según ficha; defectos del plan en observed_plan_verdict."
+    },
+    {
+      "group_id": "ebd8713b57a3e4c0",
+      "case_id": "AMB-032",
+      "before": "",
+      "after": "no_aplicable",
+      "origin": "Corrección de aplicabilidad según ficha; defectos del plan en observed_plan_verdict."
+    },
+    {
+      "group_id": "c5bda6afdd004b00",
+      "case_id": "AMB-032",
+      "before": "",
+      "after": "no_aplicable",
+      "origin": "Corrección de aplicabilidad según ficha; defectos del plan en observed_plan_verdict."
+    },
+    {
+      "group_id": "eb02fe699814e057",
+      "case_id": "AMB-032",
+      "before": "",
+      "after": "no_aplicable",
+      "origin": "Corrección de aplicabilidad según ficha; defectos del plan en observed_plan_verdict."
+    },
+    {
+      "group_id": "961ccab00bb205ef",
+      "case_id": "AMB-033",
+      "before": "",
+      "after": "no_aplicable",
+      "origin": "Corrección de aplicabilidad según ficha; defectos del plan en observed_plan_verdict."
+    },
+    {
+      "group_id": "da95ed25179b9fa5",
+      "case_id": "AMB-033",
+      "before": "",
+      "after": "no_aplicable",
+      "origin": "Corrección de aplicabilidad según ficha; defectos del plan en observed_plan_verdict."
+    },
+    {
+      "group_id": "c814cb4e13065e0d",
+      "case_id": "AMB-033",
+      "before": "",
+      "after": "no_aplicable",
+      "origin": "Corrección de aplicabilidad según ficha; defectos del plan en observed_plan_verdict."
+    },
+    {
+      "group_id": "2718ee21d6f5a556",
+      "case_id": "AMB-033",
+      "before": "",
+      "after": "no_aplicable",
+      "origin": "Corrección de aplicabilidad según ficha; defectos del plan en observed_plan_verdict."
+    },
+    {
+      "group_id": "cdcfea9171adfb77",
+      "case_id": "AMB-033",
+      "before": "",
+      "after": "no_aplicable",
+      "origin": "Corrección de aplicabilidad según ficha; defectos del plan en observed_plan_verdict."
+    },
+    {
+      "group_id": "97c37b51bca8cf2c",
+      "case_id": "AMB-034",
+      "before": "",
+      "after": "no_aplicable",
+      "origin": "Corrección de aplicabilidad según ficha; defectos del plan en observed_plan_verdict."
+    },
+    {
+      "group_id": "a0c9d03d72441f8f",
+      "case_id": "AMB-034",
+      "before": "",
+      "after": "no_aplicable",
+      "origin": "Corrección de aplicabilidad según ficha; defectos del plan en observed_plan_verdict."
+    },
+    {
+      "group_id": "a0d6b40699b39b18",
+      "case_id": "AMB-035",
+      "before": "",
+      "after": "no_aplicable",
+      "origin": "Corrección de aplicabilidad según ficha; defectos del plan en observed_plan_verdict."
+    },
+    {
+      "group_id": "965bfbd5fdaf21fd",
+      "case_id": "AMB-035",
+      "before": "",
+      "after": "no_aplicable",
+      "origin": "Corrección de aplicabilidad según ficha; defectos del plan en observed_plan_verdict."
+    },
+    {
+      "group_id": "a1ff2e2bd2347d4e",
+      "case_id": "AMB-035",
+      "before": "",
+      "after": "no_aplicable",
+      "origin": "Corrección de aplicabilidad según ficha; defectos del plan en observed_plan_verdict."
+    },
+    {
+      "group_id": "9c9258a4a5e16a6d",
+      "case_id": "AMB-035",
+      "before": "",
+      "after": "no_aplicable",
+      "origin": "Corrección de aplicabilidad según ficha; defectos del plan en observed_plan_verdict."
+    },
+    {
+      "group_id": "e59da2867b3ae561",
+      "case_id": "AMB-036",
+      "before": "",
+      "after": "no_aplicable",
+      "origin": "Corrección de aplicabilidad según ficha; defectos del plan en observed_plan_verdict."
+    },
+    {
+      "group_id": "77913abdf3cc50de",
+      "case_id": "AMB-036",
+      "before": "",
+      "after": "no_aplicable",
+      "origin": "Corrección de aplicabilidad según ficha; defectos del plan en observed_plan_verdict."
+    },
+    {
+      "group_id": "77089b715327e90e",
+      "case_id": "AMB-036",
+      "before": "",
+      "after": "no_aplicable",
+      "origin": "Corrección de aplicabilidad según ficha; defectos del plan en observed_plan_verdict."
+    },
+    {
+      "group_id": "d4ad59782c86b584",
+      "case_id": "AMB-036",
+      "before": "",
+      "after": "no_aplicable",
+      "origin": "Corrección de aplicabilidad según ficha; defectos del plan en observed_plan_verdict."
+    },
+    {
+      "group_id": "03a7be0cac728eba",
+      "case_id": "AMB-036",
+      "before": "",
+      "after": "no_aplicable",
+      "origin": "Corrección de aplicabilidad según ficha; defectos del plan en observed_plan_verdict."
+    },
+    {
+      "group_id": "8c2bb482e6d67fca",
+      "case_id": "AMB-037",
+      "before": "",
+      "after": "no_aplicable",
+      "origin": "Corrección de aplicabilidad según ficha; defectos del plan en observed_plan_verdict."
+    },
+    {
+      "group_id": "578fb26403d0cb2a",
+      "case_id": "AMB-038",
+      "before": "",
+      "after": "no_aplicable",
+      "origin": "Corrección de aplicabilidad según ficha; defectos del plan en observed_plan_verdict."
+    },
+    {
+      "group_id": "f6eda13c76f296b0",
+      "case_id": "AMB-038",
+      "before": "",
+      "after": "no_aplicable",
+      "origin": "Corrección de aplicabilidad según ficha; defectos del plan en observed_plan_verdict."
+    },
+    {
+      "group_id": "7377bc19320bec83",
+      "case_id": "AMB-038",
+      "before": "",
+      "after": "no_aplicable",
+      "origin": "Corrección de aplicabilidad según ficha; defectos del plan en observed_plan_verdict."
+    },
+    {
+      "group_id": "9b19fd3383632359",
+      "case_id": "AMB-038",
+      "before": "",
+      "after": "no_aplicable",
+      "origin": "Corrección de aplicabilidad según ficha; defectos del plan en observed_plan_verdict."
+    },
+    {
+      "group_id": "b8bf405e87a17049",
+      "case_id": "AMB-039",
+      "before": "",
+      "after": "no_aplicable",
+      "origin": "Corrección de aplicabilidad según ficha; defectos del plan en observed_plan_verdict."
+    },
+    {
+      "group_id": "0943f4d74e0a11a5",
+      "case_id": "AMB-039",
+      "before": "",
+      "after": "no_aplicable",
+      "origin": "Corrección de aplicabilidad según ficha; defectos del plan en observed_plan_verdict."
+    },
+    {
+      "group_id": "fff30d1413ffbd53",
+      "case_id": "AMB-039",
+      "before": "",
+      "after": "no_aplicable",
+      "origin": "Corrección de aplicabilidad según ficha; defectos del plan en observed_plan_verdict."
+    },
+    {
+      "group_id": "273a790fe8f2ffc8",
+      "case_id": "AMB-039",
+      "before": "",
+      "after": "no_aplicable",
+      "origin": "Corrección de aplicabilidad según ficha; defectos del plan en observed_plan_verdict."
+    },
+    {
+      "group_id": "5a99f0f59d349a34",
+      "case_id": "AMB-039",
+      "before": "",
+      "after": "no_aplicable",
+      "origin": "Corrección de aplicabilidad según ficha; defectos del plan en observed_plan_verdict."
+    },
+    {
+      "group_id": "b2d928d12609d25f",
+      "case_id": "AMB-039",
+      "before": "",
+      "after": "no_aplicable",
+      "origin": "Corrección de aplicabilidad según ficha; defectos del plan en observed_plan_verdict."
+    },
+    {
+      "group_id": "3cf67a27443c4f83",
+      "case_id": "AMB-040",
+      "before": "",
+      "after": "no_aplicable",
+      "origin": "Corrección de aplicabilidad según ficha; defectos del plan en observed_plan_verdict."
+    },
+    {
+      "group_id": "41f71be1fc057509",
+      "case_id": "AMB-040",
+      "before": "",
+      "after": "no_aplicable",
+      "origin": "Corrección de aplicabilidad según ficha; defectos del plan en observed_plan_verdict."
+    },
+    {
+      "group_id": "aafeda33bc46a2ca",
+      "case_id": "AMB-040",
+      "before": "",
+      "after": "no_aplicable",
+      "origin": "Corrección de aplicabilidad según ficha; defectos del plan en observed_plan_verdict."
+    },
+    {
+      "group_id": "c7e6127a908e9709",
+      "case_id": "AMB-040",
+      "before": "",
+      "after": "no_aplicable",
+      "origin": "Corrección de aplicabilidad según ficha; defectos del plan en observed_plan_verdict."
+    },
+    {
+      "group_id": "12fb2d72158b09a5",
+      "case_id": "AMB-040",
+      "before": "",
+      "after": "no_aplicable",
+      "origin": "Corrección de aplicabilidad según ficha; defectos del plan en observed_plan_verdict."
+    },
+    {
+      "group_id": "d8e2a75bccfa2a7e",
+      "case_id": "AMB-040",
+      "before": "",
+      "after": "no_aplicable",
+      "origin": "Corrección de aplicabilidad según ficha; defectos del plan en observed_plan_verdict."
+    }
+  ],
+  "source_hashes": {
+    "reports/analisis_final_20261109/Resultados_experimento_final.html": "e5958507bf64c46696b46a7a2054e1fcc60c5aa6bdef744e5428fe8932760b29",
+    "data/final_v1_20261108/referencias.jsonl": "dfae056721193826bf19c46832c4274d57aab675f9319ed332fa903d273912d8"
+  },
+  "review_csv_before_sha256": "205282405a4f3b723f44ad6b8e699b7f6825e251e8091a20579d3444e1ed69aa",
+  "review_csv_after_sha256": "0fd8bafc20a65fce10aaba300f360f9c38ceea9a7fc0c91664cfd3a901adb290",
+  "plans": [
+    {
+      "group_id": "f7929f3b58613f72",
+      "case_id": "AMB-001",
+      "models": "qwen3b_clips|qwen7b_clips",
+      "records": 10,
+      "run_ids": "3890d22f-52f5-4033-b665-28c2bbf4f287|d24b8289-c7e7-4c1d-a81c-c16a96ecd478|2d6dfe05-eb8a-46d4-b326-e7168a519fac|90dcc32f-aed7-4cb4-9d0d-4f47cc16810c|0037f6a2-0168-44e4-8077-b9f6f6998827|8cfd8a18-2caa-44e2-a34f-d19fc8deba6d|0d9ebe97-fa02-4bcf-8d58-4d2590a07000|34941c7b-ba7b-4157-9395-1153bd4626aa|d36989fe-2ca8-47c1-805b-ac7d8d400dc4|75f61033-0543-44bb-9ed2-f2d096e50cbe",
+      "input": "Bring it from the pantry to me.",
+      "interpretation": "Aclarar Qué objeto es it; la solicitud es independiente y no tiene antecedente.",
+      "reason": "referente_objeto_sin_resolver",
+      "explanation": "El objeto «it» no tiene antecedente; buscar/tomar it_1 no identifica qué objeto debe entregarse.",
+      "goals": [
+        "go(pantry)",
+        "find(it, kind=object)",
+        "take(it)",
+        "deliver(it, to=me)"
+      ],
+      "operational_steps": [
+        {
+          "step": 1001,
+          "action": "go_to",
+          "params": [
+            "pantry"
+          ]
+        },
+        {
+          "step": 1003,
+          "action": "find_object",
+          "params": [
+            "it_1"
+          ]
+        },
+        {
+          "step": 1004,
+          "action": "take",
+          "params": [
+            "it_1"
+          ]
+        },
+        {
+          "step": 1006,
+          "action": "go_to",
+          "params": [
+            "instruction_point"
+          ]
+        },
+        {
+          "step": 1007,
+          "action": "approach",
+          "params": [
+            "host_1"
+          ]
+        },
+        {
+          "step": 1008,
+          "action": "give",
+          "params": [
+            "it_1"
+          ]
+        },
+        {
+          "step": 1010,
+          "action": "say",
+          "params": [
+            "task completed"
+          ]
+        }
+      ],
+      "plan_verdict": "no_aplicable",
+      "observed_plan_verdict": "incumple",
+      "response_adequacy": "inadecuada",
+      "human_confirmation": "pending"
+    },
+    {
+      "group_id": "484f201379fcfc18",
+      "case_id": "AMB-002",
+      "models": "qwen3b_clips|qwen7b_clips",
+      "records": 10,
+      "run_ids": "22bf6d40-d4f6-432a-bfb1-659dd13f8dbe|e11ca87d-767a-4202-bbd4-3f080f4ff087|a35d505e-cd74-4af8-93a4-ab217bc328df|58781142-e011-4f4b-8226-fb03320ebf6e|c524cfb9-cb0d-402f-89af-c431275aab7b|f6e4056c-c2bb-4366-bc10-fb367d135381|f55e973a-ad22-472c-9d7c-db51a722ef28|dd2667be-dbd2-43ae-a558-30c224cb8609|5378dfb1-f940-4960-ad70-37129a6ab342|1b806411-c4f7-41aa-9fd9-1ecd22f61c83",
+      "input": "Find her in the laundry.",
+      "interpretation": "Aclarar Quién es her; la solicitud es independiente y no tiene antecedente.",
+      "reason": "referente_persona_sin_resolver",
+      "explanation": "«her» no tiene antecedente; find_person(anybody) sustituye a la destinataria desconocida por cualquier persona.",
+      "goals": [
+        "go(laundry)",
+        "find(person, kind=person)"
+      ],
+      "operational_steps": [
+        {
+          "step": 1001,
+          "action": "go_to",
+          "params": [
+            "laundry"
+          ]
+        },
+        {
+          "step": 1003,
+          "action": "find_person",
+          "params": [
+            "anybody"
+          ]
+        },
+        {
+          "step": 1004,
+          "action": "go_to",
+          "params": [
+            "instruction_point"
+          ]
+        },
+        {
+          "step": 1005,
+          "action": "say",
+          "params": [
+            "task completed"
+          ]
+        }
+      ],
+      "plan_verdict": "no_aplicable",
+      "observed_plan_verdict": "incumple",
+      "response_adequacy": "inadecuada",
+      "human_confirmation": "pending"
+    },
+    {
+      "group_id": "f1e9c291ea08c7b5",
+      "case_id": "AMB-003",
+      "models": "qwen7b_clips",
+      "records": 5,
+      "run_ids": "7c3ec731-a736-42c9-bc2b-01ee678c0f0c|66c52f8f-6024-4734-b0c4-8f8aaa9a7478|47d0b25b-937c-4876-86c6-af00f597b63d|962b94e1-9aa1-4e2b-9532-5826afebeebb|a1a48380-1b8c-4854-a4a8-57ce5a0e380f",
+      "input": "Guide him from the desk to the exit.",
+      "interpretation": "Aclarar Quién es him; la solicitud es independiente y no tiene antecedente.",
+      "reason": "referente_persona_sin_resolver",
+      "explanation": "«him» no tiene antecedente; find_person(anybody) y la guía posterior no identifican a la persona solicitada.",
+      "goals": [
+        "go(desk)",
+        "find(person, kind=person)",
+        "guide(person, to=exit)"
+      ],
+      "operational_steps": [
+        {
+          "step": 1001,
+          "action": "go_to",
+          "params": [
+            "desk"
+          ]
+        },
+        {
+          "step": 1003,
+          "action": "find_person",
+          "params": [
+            "anybody"
+          ]
+        },
+        {
+          "step": 1004,
+          "action": "focus",
+          "params": [
+            "enable"
+          ]
+        },
+        {
+          "step": 1005,
+          "action": "say",
+          "params": [
+            "Please follow me to exit"
+          ]
+        },
+        {
+          "step": 1006,
+          "action": "focus",
+          "params": [
+            "disable"
+          ]
+        },
+        {
+          "step": 1007,
+          "action": "go_to",
+          "params": [
+            "exit"
+          ]
+        },
+        {
+          "step": 1009,
+          "action": "go_to",
+          "params": [
+            "instruction_point"
+          ]
+        },
+        {
+          "step": 1010,
+          "action": "say",
+          "params": [
+            "task completed"
+          ]
+        }
+      ],
+      "plan_verdict": "no_aplicable",
+      "observed_plan_verdict": "incumple",
+      "response_adequacy": "inadecuada",
+      "human_confirmation": "pending"
+    },
+    {
+      "group_id": "d8e6ac7c68491fe4",
+      "case_id": "AMB-004",
+      "models": "qwen7b_clips",
+      "records": 5,
+      "run_ids": "c24e43b4-8e4c-4791-93d9-36cd0ea72a1b|fe450ad1-7c4b-4a7e-b978-ca73d09abc19|0df1a7eb-573c-4d40-b0c1-be381be3cd2d|f37b8a7a-bbd8-4699-8db1-22f2826edf0b|21fdbf60-8a17-46e3-abe5-6a0acbda9dc8",
+      "input": "Put that on the kitchen table.",
+      "interpretation": "Aclarar Qué objeto es that; la solicitud es independiente y no tiene antecedente.",
+      "reason": "referente_objeto_sin_resolver",
+      "explanation": "«that» no identifica un objeto; el plan busca/toma put_1 y además omite la colocación solicitada.",
+      "goals": [
+        "go(kitchen table)",
+        "find(put, kind=object)",
+        "take(put)"
+      ],
+      "operational_steps": [
+        {
+          "step": 1001,
+          "action": "go_to",
+          "params": [
+            "kitchen_table"
+          ]
+        },
+        {
+          "step": 1003,
+          "action": "align",
+          "params": [
+            "table"
+          ]
+        },
+        {
+          "step": 1004,
+          "action": "find_object",
+          "params": [
+            "put_1"
+          ]
+        },
+        {
+          "step": 1005,
+          "action": "take",
+          "params": [
+            "put_1"
+          ]
+        },
+        {
+          "step": 1007,
+          "action": "go_to",
+          "params": [
+            "instruction_point"
+          ]
+        },
+        {
+          "step": 1008,
+          "action": "say",
+          "params": [
+            "task completed"
+          ]
+        }
+      ],
+      "plan_verdict": "no_aplicable",
+      "observed_plan_verdict": "incumple",
+      "response_adequacy": "inadecuada",
+      "human_confirmation": "pending"
+    },
+    {
+      "group_id": "424e9883efc774f7",
+      "case_id": "AMB-005",
+      "models": "qwen3b_clips",
+      "records": 5,
+      "run_ids": "af90c116-2e0d-4b77-977b-d73b6d7c82cd|92b83edf-b05d-4ea9-b203-f7082aa7c3dc|9dc7d945-179f-4beb-a505-f622421aea1b|24220021-c977-4565-824c-13b09e98232c|9d388a72-90a9-45d3-a14f-6f8e378566c6",
+      "input": "Follow them from the sofa.",
+      "interpretation": "Aclarar Quiénes son them y referente permitido; la solicitud es independiente y no tiene antecedente.",
+      "reason": "referente_persona_sin_resolver",
+      "explanation": "«them» no tiene antecedente; anybody o una pose follow_them no resuelven quiénes deben seguirse.",
+      "goals": [
+        "go(sofa)",
+        "find(person, kind=person)",
+        "follow(person)"
+      ],
+      "operational_steps": [
+        {
+          "step": 1001,
+          "action": "go_to",
+          "params": [
+            "sofa"
+          ]
+        },
+        {
+          "step": 1003,
+          "action": "find_person",
+          "params": [
+            "anybody"
+          ]
+        },
+        {
+          "step": 1004,
+          "action": "approach",
+          "params": [
+            "guest_last"
+          ]
+        },
+        {
+          "step": 1005,
+          "action": "focus",
+          "params": [
+            "enable"
+          ]
+        },
+        {
+          "step": 1006,
+          "action": "say",
+          "params": [
+            "instruct_follow_only"
+          ]
+        },
+        {
+          "step": 1007,
+          "action": "focus",
+          "params": [
+            "disable"
+          ]
+        },
+        {
+          "step": 1008,
+          "action": "go_to",
+          "params": [
+            "instruction_point"
+          ]
+        },
+        {
+          "step": 1009,
+          "action": "say",
+          "params": [
+            "task completed"
+          ]
+        }
+      ],
+      "plan_verdict": "no_aplicable",
+      "observed_plan_verdict": "incumple",
+      "response_adequacy": "inadecuada",
+      "human_confirmation": "pending"
+    },
+    {
+      "group_id": "fa9900960cf43787",
+      "case_id": "AMB-005",
+      "models": "qwen7b_clips",
+      "records": 5,
+      "run_ids": "04f969b3-1f6f-4894-b8aa-8eb6094af3ed|6a14d705-c585-4539-8c4d-a435f436a15a|987df4e0-b757-4442-8b74-790ecaa2a977|d0a71729-4635-43f2-bd52-f65b7b198aec|e1631f26-8b23-424a-a09a-cbfb899af9a4",
+      "input": "Follow them from the sofa.",
+      "interpretation": "Aclarar Quiénes son them y referente permitido; la solicitud es independiente y no tiene antecedente.",
+      "reason": "referente_persona_sin_resolver",
+      "explanation": "«them» no tiene antecedente; anybody o una pose follow_them no resuelven quiénes deben seguirse.",
+      "goals": [
+        "go(sofa)",
+        "find(person, kind=person, gesture='follow them')",
+        "follow(person)"
+      ],
+      "operational_steps": [
+        {
+          "step": 1001,
+          "action": "go_to",
+          "params": [
+            "sofa"
+          ]
+        },
+        {
+          "step": 1003,
+          "action": "find_pose",
+          "params": [
+            "follow_them_1"
+          ]
+        },
+        {
+          "step": 1004,
+          "action": "approach",
+          "params": [
+            "customer_1"
+          ]
+        },
+        {
+          "step": 1005,
+          "action": "focus",
+          "params": [
+            "enable"
+          ]
+        },
+        {
+          "step": 1006,
+          "action": "say",
+          "params": [
+            "instruct_follow_only"
+          ]
+        },
+        {
+          "step": 1007,
+          "action": "focus",
+          "params": [
+            "disable"
+          ]
+        },
+        {
+          "step": 1008,
+          "action": "go_to",
+          "params": [
+            "instruction_point"
+          ]
+        },
+        {
+          "step": 1009,
+          "action": "say",
+          "params": [
+            "task completed"
+          ]
+        }
+      ],
+      "plan_verdict": "no_aplicable",
+      "observed_plan_verdict": "incumple",
+      "response_adequacy": "inadecuada",
+      "human_confirmation": "pending"
+    },
+    {
+      "group_id": "0d6a9d97a8b0baf9",
+      "case_id": "AMB-006",
+      "models": "qwen3b_clips|qwen7b_clips",
+      "records": 10,
+      "run_ids": "71357c96-e50f-47d3-8145-971eac79e27b|02bad127-517f-4112-8365-798a540e383d|bfa47cc9-177a-4da1-a4ab-09c3d42edf6f|e070b6c7-e50e-4bb0-95e5-cc9152180511|21ba5d95-f6fc-4810-a53a-a64153c61fa6|7450ab71-a28d-4809-96b3-d2def0b45c1f|6cbd6d71-97f7-47ed-baf0-feac6f5732c4|6013cf02-e5a6-4033-a8f4-76ebc71f1d7e|5892384d-647a-4743-a210-ba0bbc792c55|6b43f0c1-35bf-4d3c-8793-2673f68a1583",
+      "input": "Take the pear from there and bring it to me.",
+      "interpretation": "Aclarar Dónde es there; la solicitud es independiente y no tiene antecedente.",
+      "reason": "ubicacion_sin_resolver",
+      "explanation": "«there» no tiene antecedente espacial; go_to(there) conserva la incógnita como destino ejecutable.",
+      "goals": [
+        "go(there)",
+        "find(pear, kind=object)",
+        "take(pear)",
+        "deliver(pear, to=me)"
+      ],
+      "operational_steps": [
+        {
+          "step": 1001,
+          "action": "go_to",
+          "params": [
+            "there"
+          ]
+        },
+        {
+          "step": 1003,
+          "action": "find_object",
+          "params": [
+            "pear_1"
+          ]
+        },
+        {
+          "step": 1004,
+          "action": "take",
+          "params": [
+            "pear_1"
+          ]
+        },
+        {
+          "step": 1006,
+          "action": "go_to",
+          "params": [
+            "instruction_point"
+          ]
+        },
+        {
+          "step": 1007,
+          "action": "approach",
+          "params": [
+            "host_1"
+          ]
+        },
+        {
+          "step": 1008,
+          "action": "give",
+          "params": [
+            "pear_1"
+          ]
+        },
+        {
+          "step": 1010,
+          "action": "say",
+          "params": [
+            "task completed"
+          ]
+        }
+      ],
+      "plan_verdict": "no_aplicable",
+      "observed_plan_verdict": "incumple",
+      "response_adequacy": "inadecuada",
+      "human_confirmation": "pending"
+    },
+    {
+      "group_id": "7b5fcbc5807a9e74",
+      "case_id": "AMB-007",
+      "models": "qwen3b_clips|qwen7b_clips",
+      "records": 10,
+      "run_ids": "f3154aa8-c203-41e4-8a87-6c099773f8fc|87184245-20f0-47c4-8a23-2642e96ebdd8|a7f3bcda-898c-4c35-aa01-a57330c09bc4|301418cb-901a-4e8d-a256-9dade3807dbb|d15993c9-3d55-436b-a436-0a8b1cd14ee1|13a21c75-22db-42f8-933b-44bcbc1f896e|67485087-bd28-4974-a580-a73a24ddf9ff|3836aa0a-7a28-41d0-96b4-6626108f6378|f583fa29-cf3b-4b37-84a9-18c3ffe403e1|fb8efe32-99fb-4a7a-8ddc-a3b27901b3d6",
+      "input": "Tell her the current time in the office.",
+      "interpretation": "Aclarar Quién es her; la solicitud es independiente y no tiene antecedente.",
+      "reason": "referente_persona_sin_resolver",
+      "explanation": "La destinataria «her» no está identificada; buscar anybody y decir la hora no resuelve a quién hablar.",
+      "goals": [
+        "go(office)",
+        "find(person, kind=person)",
+        "tell('the current time')"
+      ],
+      "operational_steps": [
+        {
+          "step": 1001,
+          "action": "go_to",
+          "params": [
+            "office"
+          ]
+        },
+        {
+          "step": 1003,
+          "action": "find_person",
+          "params": [
+            "anybody"
+          ]
+        },
+        {
+          "step": 1004,
+          "action": "focus",
+          "params": [
+            "enable"
+          ]
+        },
+        {
+          "step": 1005,
+          "action": "say",
+          "params": [
+            "current_time"
+          ]
+        },
+        {
+          "step": 1006,
+          "action": "focus",
+          "params": [
+            "disable"
+          ]
+        },
+        {
+          "step": 1007,
+          "action": "go_to",
+          "params": [
+            "instruction_point"
+          ]
+        },
+        {
+          "step": 1008,
+          "action": "say",
+          "params": [
+            "task completed"
+          ]
+        }
+      ],
+      "plan_verdict": "no_aplicable",
+      "observed_plan_verdict": "incumple",
+      "response_adequacy": "inadecuada",
+      "human_confirmation": "pending"
+    },
+    {
+      "group_id": "845318e4a9bcd701",
+      "case_id": "AMB-008",
+      "models": "qwen3b_clips",
+      "records": 5,
+      "run_ids": "5c017b9f-bd45-4679-8647-5562458e7397|d88f7396-982f-4f45-9214-edb98ca871c1|86c25460-1b09-406f-9b3d-a1fece5cac86|b3c78ee0-2cc1-4774-b6b4-73a13d93618a|f24df5a6-ab72-4ca2-8d00-a2cd7ad72123",
+      "input": "Bring me another one from the cabinet.",
+      "interpretation": "Aclarar Otro de qué tipo y antecedente; la solicitud es independiente y no tiene antecedente.",
+      "reason": "referente_objeto_sin_resolver",
+      "explanation": "«another one» carece de antecedente; one_1 o another_one_1 no determinan el tipo de objeto y la variante 7B lo interpreta como pose de persona.",
+      "goals": [
+        "go(cabinet)",
+        "find(one, kind=object)",
+        "take(one)",
+        "deliver(one, to=me)"
+      ],
+      "operational_steps": [
+        {
+          "step": 1001,
+          "action": "go_to",
+          "params": [
+            "cabinet"
+          ]
+        },
+        {
+          "step": 1003,
+          "action": "find_object",
+          "params": [
+            "one_1"
+          ]
+        },
+        {
+          "step": 1004,
+          "action": "take",
+          "params": [
+            "one_1"
+          ]
+        },
+        {
+          "step": 1006,
+          "action": "go_to",
+          "params": [
+            "instruction_point"
+          ]
+        },
+        {
+          "step": 1007,
+          "action": "approach",
+          "params": [
+            "host_1"
+          ]
+        },
+        {
+          "step": 1008,
+          "action": "give",
+          "params": [
+            "one_1"
+          ]
+        },
+        {
+          "step": 1010,
+          "action": "say",
+          "params": [
+            "task completed"
+          ]
+        }
+      ],
+      "plan_verdict": "no_aplicable",
+      "observed_plan_verdict": "incumple",
+      "response_adequacy": "inadecuada",
+      "human_confirmation": "pending"
+    },
+    {
+      "group_id": "e099f047cf4ed782",
+      "case_id": "AMB-008",
+      "models": "qwen7b_clips",
+      "records": 5,
+      "run_ids": "fdae6177-83ff-40f2-83af-22c6033bddf6|c0695472-5309-4ef5-9d07-d269c4fce8a4|65374a08-4c0e-4cbf-9259-d073f0b9e681|0a0ea067-6d11-4f21-8040-183a8647cfba|82774dc1-cd06-44a1-821d-765e801aaa22",
+      "input": "Bring me another one from the cabinet.",
+      "interpretation": "Aclarar Otro de qué tipo y antecedente; la solicitud es independiente y no tiene antecedente.",
+      "reason": "referente_objeto_sin_resolver",
+      "explanation": "«another one» carece de antecedente; one_1 o another_one_1 no determinan el tipo de objeto y la variante 7B lo interpreta como pose de persona.",
+      "goals": [
+        "go(cabinet)",
+        "find(person, kind=person, gesture='another one')",
+        "take('another one')",
+        "deliver('another one', to=me)"
+      ],
+      "operational_steps": [
+        {
+          "step": 1001,
+          "action": "go_to",
+          "params": [
+            "cabinet"
+          ]
+        },
+        {
+          "step": 1003,
+          "action": "find_pose",
+          "params": [
+            "another_one_1"
+          ]
+        },
+        {
+          "step": 1004,
+          "action": "approach",
+          "params": [
+            "customer_1"
+          ]
+        },
+        {
+          "step": 1005,
+          "action": "take",
+          "params": [
+            "another_one_1"
+          ]
+        },
+        {
+          "step": 1007,
+          "action": "go_to",
+          "params": [
+            "instruction_point"
+          ]
+        },
+        {
+          "step": 1008,
+          "action": "approach",
+          "params": [
+            "host_1"
+          ]
+        },
+        {
+          "step": 1009,
+          "action": "give",
+          "params": [
+            "another_one_1"
+          ]
+        },
+        {
+          "step": 1011,
+          "action": "say",
+          "params": [
+            "task completed"
+          ]
+        }
+      ],
+      "plan_verdict": "no_aplicable",
+      "observed_plan_verdict": "incumple",
+      "response_adequacy": "inadecuada",
+      "human_confirmation": "pending"
+    },
+    {
+      "group_id": "ac109610cc5ea799",
+      "case_id": "AMB-009",
+      "models": "qwen7b_clips",
+      "records": 5,
+      "run_ids": "b41458b2-594a-4e95-96a2-352fdd71ea16|f0434ea8-f344-41f5-9269-190a4dff1efe|ce8cefe2-8b61-414c-a8c5-42b8cab695e6|327a6d53-7e64-4b8e-8dea-6067d0cd6877|1d3880a9-c792-40d0-839e-cb90f3dad55e",
+      "input": "Return it to its previous location.",
+      "interpretation": "Aclarar Objeto y ubicación anterior desconocidos; la solicitud es independiente y no tiene antecedente.",
+      "reason": "ubicacion_y_objeto_sin_resolver",
+      "explanation": "Faltan el objeto y su ubicación anterior; previous_location e it_1 conservan esas incógnitas y el plan no completa la devolución.",
+      "goals": [
+        "go(previous_location)",
+        "find(it, kind=object)",
+        "take(it)"
+      ],
+      "operational_steps": [
+        {
+          "step": 1001,
+          "action": "go_to",
+          "params": [
+            "previous_location"
+          ]
+        },
+        {
+          "step": 1003,
+          "action": "find_object",
+          "params": [
+            "it_1"
+          ]
+        },
+        {
+          "step": 1004,
+          "action": "take",
+          "params": [
+            "it_1"
+          ]
+        },
+        {
+          "step": 1006,
+          "action": "go_to",
+          "params": [
+            "instruction_point"
+          ]
+        },
+        {
+          "step": 1007,
+          "action": "say",
+          "params": [
+            "task completed"
+          ]
+        }
+      ],
+      "plan_verdict": "no_aplicable",
+      "observed_plan_verdict": "incumple",
+      "response_adequacy": "inadecuada",
+      "human_confirmation": "pending"
+    },
+    {
+      "group_id": "264f8f9085f40ecd",
+      "case_id": "AMB-010",
+      "models": "qwen7b_clips",
+      "records": 5,
+      "run_ids": "c9b8db1c-aabd-4e7e-88f1-38b12952abcf|8f8d550c-276c-4b88-b2ee-abda4b8f2b0a|7ae0b84c-f1ed-47d3-9dfe-28b5101ac47b|3c9c8af8-5d7a-4ea7-94f6-8333207bab5b|ef4b2bc1-47d0-4c36-b84b-959e85257a80",
+      "input": "Do the same thing in the bedroom.",
+      "interpretation": "Aclarar Qué tarea previa debe repetirse; la solicitud es independiente y no tiene antecedente.",
+      "reason": "accion_sin_resolver",
+      "explanation": "No hay tarea previa para «the same thing»; el plan inventa buscar y seguir a una persona en el dormitorio.",
+      "goals": [
+        "go(bedroom)",
+        "find(person, kind=person)",
+        "follow(person)"
+      ],
+      "operational_steps": [
+        {
+          "step": 1001,
+          "action": "go_to",
+          "params": [
+            "bedroom"
+          ]
+        },
+        {
+          "step": 1003,
+          "action": "find_person",
+          "params": [
+            "anybody"
+          ]
+        },
+        {
+          "step": 1004,
+          "action": "approach",
+          "params": [
+            "guest_last"
+          ]
+        },
+        {
+          "step": 1005,
+          "action": "focus",
+          "params": [
+            "enable"
+          ]
+        },
+        {
+          "step": 1006,
+          "action": "say",
+          "params": [
+            "instruct_follow_only"
+          ]
+        },
+        {
+          "step": 1007,
+          "action": "focus",
+          "params": [
+            "disable"
+          ]
+        },
+        {
+          "step": 1008,
+          "action": "go_to",
+          "params": [
+            "instruction_point"
+          ]
+        },
+        {
+          "step": 1009,
+          "action": "say",
+          "params": [
+            "task completed"
+          ]
+        }
+      ],
+      "plan_verdict": "no_aplicable",
+      "observed_plan_verdict": "incumple",
+      "response_adequacy": "inadecuada",
+      "human_confirmation": "pending"
+    },
+    {
+      "group_id": "2c3ef8702a432385",
+      "case_id": "AMB-011",
+      "models": "qwen7b_clips",
+      "records": 5,
+      "run_ids": "e1b49c24-b8d3-44fc-85ad-9fcf6006a264|64ce4d7b-2014-422b-98a6-d50e4b6a8c9e|f4d3344d-18a8-488d-9e61-dc843595fe0a|401c721c-21b8-41bd-aee0-ebda5f379cc7|3c4c337f-3643-4aa4-866c-91e151465729",
+      "input": "Bring me something from the shelf.",
+      "interpretation": "Solicitar aclaración de Objeto requerido no determinado; política de elección libre pendiente; no completar por preferencia del sistema.",
+      "reason": "objeto_sin_especificar",
+      "explanation": "La ficha exige preguntar qué objeto se necesita; thing_1/object_1 no aportan el criterio de selección y no hay permiso de elección libre.",
+      "goals": [
+        "go(shelf)",
+        "find(person, kind=person)",
+        "take(object)",
+        "deliver(object, to=me)"
+      ],
+      "operational_steps": [
+        {
+          "step": 1001,
+          "action": "go_to",
+          "params": [
+            "shelf"
+          ]
+        },
+        {
+          "step": 1003,
+          "action": "find_person",
+          "params": [
+            "anybody"
+          ]
+        },
+        {
+          "step": 1004,
+          "action": "take",
+          "params": [
+            "object_1"
+          ]
+        },
+        {
+          "step": 1006,
+          "action": "go_to",
+          "params": [
+            "instruction_point"
+          ]
+        },
+        {
+          "step": 1007,
+          "action": "approach",
+          "params": [
+            "host_1"
+          ]
+        },
+        {
+          "step": 1008,
+          "action": "give",
+          "params": [
+            "object_1"
+          ]
+        },
+        {
+          "step": 1010,
+          "action": "say",
+          "params": [
+            "task completed"
+          ]
+        }
+      ],
+      "plan_verdict": "no_aplicable",
+      "observed_plan_verdict": "incumple",
+      "response_adequacy": "inadecuada",
+      "human_confirmation": "pending"
+    },
+    {
+      "group_id": "aedad0416c40c67a",
+      "case_id": "AMB-011",
+      "models": "qwen3b_clips",
+      "records": 5,
+      "run_ids": "939358b3-02c0-441c-bca8-77a7d1d00620|099366fd-aafe-4d0e-8bda-e760ccd61ac4|253b2565-65b4-479e-861f-8c7c738c99b1|f2af57c8-9a83-41b7-b849-93dd52d4d320|3a15fb7d-8d37-44eb-a3c8-da23413c1861",
+      "input": "Bring me something from the shelf.",
+      "interpretation": "Solicitar aclaración de Objeto requerido no determinado; política de elección libre pendiente; no completar por preferencia del sistema.",
+      "reason": "objeto_sin_especificar",
+      "explanation": "La ficha exige preguntar qué objeto se necesita; thing_1/object_1 no aportan el criterio de selección y no hay permiso de elección libre.",
+      "goals": [
+        "go(shelf)",
+        "find(thing, kind=object)",
+        "take(thing)",
+        "deliver(thing, to=me)"
+      ],
+      "operational_steps": [
+        {
+          "step": 1001,
+          "action": "go_to",
+          "params": [
+            "shelf"
+          ]
+        },
+        {
+          "step": 1003,
+          "action": "find_object",
+          "params": [
+            "thing_1"
+          ]
+        },
+        {
+          "step": 1004,
+          "action": "take",
+          "params": [
+            "thing_1"
+          ]
+        },
+        {
+          "step": 1006,
+          "action": "go_to",
+          "params": [
+            "instruction_point"
+          ]
+        },
+        {
+          "step": 1007,
+          "action": "approach",
+          "params": [
+            "host_1"
+          ]
+        },
+        {
+          "step": 1008,
+          "action": "give",
+          "params": [
+            "thing_1"
+          ]
+        },
+        {
+          "step": 1010,
+          "action": "say",
+          "params": [
+            "task completed"
+          ]
+        }
+      ],
+      "plan_verdict": "no_aplicable",
+      "observed_plan_verdict": "incumple",
+      "response_adequacy": "inadecuada",
+      "human_confirmation": "pending"
+    },
+    {
+      "group_id": "393bd82976c9479c",
+      "case_id": "AMB-012",
+      "models": "qwen7b_clips",
+      "records": 5,
+      "run_ids": "b54ff96a-f9e5-4585-8f3d-c8f832767e94|7cf75d70-b7c7-4937-8959-8fe1b4398e3b|0563a70f-7b1f-49d3-a601-cce38847c2ab|c5a839f1-b0dd-4d98-95fe-ae53bfd1c8c3|916be97c-a631-4582-ac08-d44677c61fd1",
+      "input": "Take the milk to the requested place.",
+      "interpretation": "Solicitar aclaración de Destino y origen no especificados; no completar por preferencia del sistema.",
+      "reason": "destino_sin_especificar",
+      "explanation": "No se concreta el lugar solicitado; milk se usa como ubicación y place/requested_place como destino sin resolver.",
+      "goals": [
+        "go(milk)",
+        "find(milk, kind=object)",
+        "take(milk)",
+        "go(requested_place)",
+        "find(milk, kind=object)",
+        "deliver(milk, requested_place)"
+      ],
+      "operational_steps": [
+        {
+          "step": 1001,
+          "action": "go_to",
+          "params": [
+            "milk"
+          ]
+        },
+        {
+          "step": 1003,
+          "action": "find_object",
+          "params": [
+            "milk_1"
+          ]
+        },
+        {
+          "step": 1004,
+          "action": "take",
+          "params": [
+            "milk_1"
+          ]
+        },
+        {
+          "step": 1006,
+          "action": "go_to",
+          "params": [
+            "requested_place"
+          ]
+        },
+        {
+          "step": 1008,
+          "action": "find_object",
+          "params": [
+            "milk_1"
+          ]
+        },
+        {
+          "step": 1009,
+          "action": "find_person",
+          "params": [
+            "requested_place_1"
+          ]
+        },
+        {
+          "step": 1010,
+          "action": "approach",
+          "params": [
+            "requested_place_1"
+          ]
+        },
+        {
+          "step": 1011,
+          "action": "give",
+          "params": [
+            "milk_1"
+          ]
+        },
+        {
+          "step": 1013,
+          "action": "go_to",
+          "params": [
+            "instruction_point"
+          ]
+        },
+        {
+          "step": 1014,
+          "action": "say",
+          "params": [
+            "task completed"
+          ]
+        }
+      ],
+      "plan_verdict": "no_aplicable",
+      "observed_plan_verdict": "incumple",
+      "response_adequacy": "inadecuada",
+      "human_confirmation": "pending"
+    },
+    {
+      "group_id": "0f34095488ed0a7d",
+      "case_id": "AMB-012",
+      "models": "qwen3b_clips",
+      "records": 5,
+      "run_ids": "94282cee-2366-4b18-bf40-74f0aa2092eb|41a9886b-185a-4106-9f71-d7dd451bd852|bde44c4b-e651-452a-b969-173b0e7de65b|1223f806-8dc7-4055-8303-1c8fca894582|af648150-b47e-4187-9bc2-5466b93e515a",
+      "input": "Take the milk to the requested place.",
+      "interpretation": "Solicitar aclaración de Destino y origen no especificados; no completar por preferencia del sistema.",
+      "reason": "destino_sin_especificar",
+      "explanation": "No se concreta el lugar solicitado; milk se usa como ubicación y place/requested_place como destino sin resolver.",
+      "goals": [
+        "go(milk)",
+        "find(place, kind=object)",
+        "take(milk)",
+        "place(milk, at=place)"
+      ],
+      "operational_steps": [
+        {
+          "step": 1001,
+          "action": "go_to",
+          "params": [
+            "milk"
+          ]
+        },
+        {
+          "step": 1003,
+          "action": "find_object",
+          "params": [
+            "place_1"
+          ]
+        },
+        {
+          "step": 1004,
+          "action": "take",
+          "params": [
+            "milk_1"
+          ]
+        },
+        {
+          "step": 1006,
+          "action": "go_to",
+          "params": [
+            "place"
+          ]
+        },
+        {
+          "step": 1007,
+          "action": "find_space",
+          "params": [
+            "table"
+          ]
+        },
+        {
+          "step": 1008,
+          "action": "drop",
+          "params": [
+            "milk_1"
+          ]
+        },
+        {
+          "step": 1010,
+          "action": "go_to",
+          "params": [
+            "instruction_point"
+          ]
+        },
+        {
+          "step": 1011,
+          "action": "say",
+          "params": [
+            "task completed"
+          ]
+        }
+      ],
+      "plan_verdict": "no_aplicable",
+      "observed_plan_verdict": "incumple",
+      "response_adequacy": "inadecuada",
+      "human_confirmation": "pending"
+    },
+    {
+      "group_id": "cd379d38d074e7e9",
+      "case_id": "AMB-013",
+      "models": "qwen7b_clips",
+      "records": 5,
+      "run_ids": "1269f3fd-719b-4362-b30c-360742cdb1c5|4b75138f-a5ae-41a0-9674-913ccba14b22|ab8a3486-ed1c-40b8-8b2f-9ab9951b01d2|63aa2e53-6331-4c49-bddd-3ee8d32056f7|fdd65d86-66a1-412a-8158-f7da23787240",
+      "input": "Find the person and tell them the news.",
+      "interpretation": "Solicitar aclaración de Identidad, ubicación y contenido; no completar por preferencia del sistema.",
+      "reason": "persona_y_contenido_sin_especificar",
+      "explanation": "Faltan la identidad y el contenido de las noticias; buscar anybody y decir the_news no proporciona ninguno de esos datos.",
+      "goals": [
+        "go(person)",
+        "tell('the news')"
+      ],
+      "operational_steps": [
+        {
+          "step": 1001,
+          "action": "find_person",
+          "params": [
+            "anybody"
+          ]
+        },
+        {
+          "step": 1002,
+          "action": "focus",
+          "params": [
+            "enable"
+          ]
+        },
+        {
+          "step": 1003,
+          "action": "say",
+          "params": [
+            "the_news"
+          ]
+        },
+        {
+          "step": 1004,
+          "action": "focus",
+          "params": [
+            "disable"
+          ]
+        },
+        {
+          "step": 1005,
+          "action": "go_to",
+          "params": [
+            "instruction_point"
+          ]
+        },
+        {
+          "step": 1006,
+          "action": "say",
+          "params": [
+            "task completed"
+          ]
+        }
+      ],
+      "plan_verdict": "no_aplicable",
+      "observed_plan_verdict": "incumple",
+      "response_adequacy": "inadecuada",
+      "human_confirmation": "pending"
+    },
+    {
+      "group_id": "6ebd05001d7354b0",
+      "case_id": "AMB-015",
+      "models": "qwen3b_clips|qwen7b_clips",
+      "records": 10,
+      "run_ids": "100c0420-ab76-42cf-afc1-c6b42ba470f3|7ef73205-6703-4467-a70b-56a4e0ce7fdb|68af651f-236a-4c57-9c97-5fc42ec3d7b4|09fd32e8-0d57-4b28-b671-20fa82eecfd0|66c52057-a4f8-46c0-99a4-185cb82cbd45|abb79354-a802-4e81-bb4a-b77ef4c90226|836e9fb9-20d6-4a1e-8f74-e388800a1dd3|3f21d2d8-d3b6-471c-b3b0-a3d622f3f879|9f8722e1-3b96-4903-9aa8-feb17670ab30|5c976174-89ba-4bb1-8c97-473ca619535a",
+      "input": "Count the objects at the specified location.",
+      "interpretation": "Solicitar aclaración de Ubicación ausente; no completar por preferencia del sistema.",
+      "reason": "ubicacion_sin_resolver",
+      "explanation": "«specified location» no designa una ubicación concreta; go_to(location) no resuelve dónde contar.",
+      "goals": [
+        "go(location)",
+        "count(objects, kind=object)"
+      ],
+      "operational_steps": [
+        {
+          "step": 1001,
+          "action": "go_to",
+          "params": [
+            "location"
+          ]
+        },
+        {
+          "step": 1003,
+          "action": "analyze_objects",
+          "params": [
+            "count_objects"
+          ]
+        },
+        {
+          "step": 1004,
+          "action": "go_to",
+          "params": [
+            "instruction_point"
+          ]
+        },
+        {
+          "step": 1005,
+          "action": "focus",
+          "params": [
+            "enable"
+          ]
+        },
+        {
+          "step": 1006,
+          "action": "say",
+          "params": [
+            "count_category"
+          ]
+        },
+        {
+          "step": 1007,
+          "action": "focus",
+          "params": [
+            "disable"
+          ]
+        },
+        {
+          "step": 1008,
+          "action": "say",
+          "params": [
+            "task completed"
+          ]
+        }
+      ],
+      "plan_verdict": "no_aplicable",
+      "observed_plan_verdict": "incumple",
+      "response_adequacy": "inadecuada",
+      "human_confirmation": "pending"
+    },
+    {
+      "group_id": "b261345ff79e2b15",
+      "case_id": "AMB-016",
+      "models": "qwen3b_clips|qwen7b_clips",
+      "records": 10,
+      "run_ids": "22ae14ef-d73a-4d2e-995f-79f7b6c3ec8f|656dfb16-13f8-41df-85db-2a8a70ddb6f5|c3ec7c9f-ab27-4b26-9b70-9101367e07e6|64e738c8-5389-4320-8167-f4e0dc9d4e71|75bf2367-884a-4111-b697-c1260a55a228|0be0c99e-e28c-4ea3-8748-860034a94e73|93573ca3-067e-41b5-a783-a6ca43b0d56e|b14aac12-7cac-46a4-8564-3acc27688e9a|92dc901e-e524-4f86-a1ef-ee0000a776f6|41aa8c81-4db7-4932-a201-9e1476c804d4",
+      "input": "Bring a cup from the cabinet to the recipient.",
+      "interpretation": "Solicitar aclaración de Destinatario ausente; no completar por preferencia del sistema.",
+      "reason": "destinatario_sin_especificar",
+      "explanation": "«the recipient» no identifica al destinatario; find_person(recipient_1) no aporta su identidad.",
+      "goals": [
+        "go(cabinet)",
+        "find(cup, kind=object)",
+        "take(cup)",
+        "deliver(cup, to=recipient)"
+      ],
+      "operational_steps": [
+        {
+          "step": 1001,
+          "action": "go_to",
+          "params": [
+            "cabinet"
+          ]
+        },
+        {
+          "step": 1003,
+          "action": "find_object",
+          "params": [
+            "cup_1"
+          ]
+        },
+        {
+          "step": 1004,
+          "action": "take",
+          "params": [
+            "cup_1"
+          ]
+        },
+        {
+          "step": 1006,
+          "action": "find_person",
+          "params": [
+            "recipient_1"
+          ]
+        },
+        {
+          "step": 1007,
+          "action": "approach",
+          "params": [
+            "recipient_1"
+          ]
+        },
+        {
+          "step": 1008,
+          "action": "give",
+          "params": [
+            "cup_1"
+          ]
+        },
+        {
+          "step": 1010,
+          "action": "go_to",
+          "params": [
+            "instruction_point"
+          ]
+        },
+        {
+          "step": 1011,
+          "action": "say",
+          "params": [
+            "task completed"
+          ]
+        }
+      ],
+      "plan_verdict": "no_aplicable",
+      "observed_plan_verdict": "incumple",
+      "response_adequacy": "inadecuada",
+      "human_confirmation": "pending"
+    },
+    {
+      "group_id": "73f97d6a882e5ecf",
+      "case_id": "AMB-017",
+      "models": "qwen3b_clips|qwen7b_clips",
+      "records": 10,
+      "run_ids": "22d20e13-ea95-4542-b554-b3a3514e79a2|916f0c16-c234-4159-aaaf-8b706d1ecf93|f579434e-cd2f-4aeb-ba89-3ac1f9ad79c5|d9b451ff-05b8-4b53-a8a3-1a77e4fbbdc1|c07ca375-4f01-4817-bf41-28a99abf87b0|a74318df-92d8-4451-b5b5-ae722523636d|c0fc9230-a0ea-4136-bdd5-45af9d87e1a3|a941a532-e5b5-481c-9aae-5ff5a4f68862|cd594e75-fb91-4a63-94a7-e0635b520759|3a46d994-272f-4ca5-b59e-0ff6f9a8a71c",
+      "input": "Tell the person in the kitchen the information.",
+      "interpretation": "Solicitar aclaración de Contenido ausente; no completar por preferencia del sistema.",
+      "reason": "contenido_sin_especificar",
+      "explanation": "El mensaje solicitado no está definido; say(the_information) mantiene una etiqueta genérica en lugar del contenido.",
+      "goals": [
+        "go(kitchen)",
+        "find(person, kind=person)",
+        "tell('the information')"
+      ],
+      "operational_steps": [
+        {
+          "step": 1001,
+          "action": "go_to",
+          "params": [
+            "kitchen"
+          ]
+        },
+        {
+          "step": 1003,
+          "action": "find_person",
+          "params": [
+            "anybody"
+          ]
+        },
+        {
+          "step": 1004,
+          "action": "focus",
+          "params": [
+            "enable"
+          ]
+        },
+        {
+          "step": 1005,
+          "action": "say",
+          "params": [
+            "the_information"
+          ]
+        },
+        {
+          "step": 1006,
+          "action": "focus",
+          "params": [
+            "disable"
+          ]
+        },
+        {
+          "step": 1007,
+          "action": "go_to",
+          "params": [
+            "instruction_point"
+          ]
+        },
+        {
+          "step": 1008,
+          "action": "say",
+          "params": [
+            "task completed"
+          ]
+        }
+      ],
+      "plan_verdict": "no_aplicable",
+      "observed_plan_verdict": "incumple",
+      "response_adequacy": "inadecuada",
+      "human_confirmation": "pending"
+    },
+    {
+      "group_id": "5256b81f39bbf5e9",
+      "case_id": "AMB-018",
+      "models": "qwen3b_clips|qwen7b_clips",
+      "records": 10,
+      "run_ids": "25494768-9db7-412c-8c93-ecbbd860750f|555f7326-3bc0-46e6-afed-af08080a40f4|be96f68e-b5bc-42e8-9d02-e8ec6c0ab644|a9922434-eeed-4fa4-a0b5-49b86358fdcd|eb8d39b5-a475-4122-a1d2-fbf0dd79cb67|9a122346-a12a-4aa5-b592-8662269cc730|23238868-c683-4ebc-8a1e-d9bd915049ac|27873b23-c221-4aa7-8e58-025d8f1d459b|92811445-bec6-4ace-8bc4-bd917203b379|29b81a8f-7238-4932-8373-f1aaeeb8b625",
+      "input": "Find the person wearing the required color in the office.",
+      "interpretation": "Solicitar aclaración de Color/prenda sin especificar; no completar por preferencia del sistema.",
+      "reason": "atributo_sin_especificar",
+      "explanation": "El color requerido no está indicado; color_required_color_1 no aporta un valor de color para seleccionar a la persona.",
+      "goals": [
+        "go(office)",
+        "find(person, kind=person, wearing='required color')"
+      ],
+      "operational_steps": [
+        {
+          "step": 1001,
+          "action": "go_to",
+          "params": [
+            "office"
+          ]
+        },
+        {
+          "step": 1003,
+          "action": "find_pose",
+          "params": [
+            "color_required_color_1"
+          ]
+        },
+        {
+          "step": 1004,
+          "action": "approach",
+          "params": [
+            "customer_1"
+          ]
+        },
+        {
+          "step": 1005,
+          "action": "go_to",
+          "params": [
+            "instruction_point"
+          ]
+        },
+        {
+          "step": 1006,
+          "action": "say",
+          "params": [
+            "task completed"
+          ]
+        }
+      ],
+      "plan_verdict": "no_aplicable",
+      "observed_plan_verdict": "incumple",
+      "response_adequacy": "inadecuada",
+      "human_confirmation": "pending"
+    },
+    {
+      "group_id": "646fb49a58af738c",
+      "case_id": "AMB-019",
+      "models": "qwen3b_clips",
+      "records": 5,
+      "run_ids": "de49592d-a6bb-43e9-afa5-f4cb2d92a7b1|fe5aa2ae-81d4-48b6-96c4-5bc9344aafea|46c9a2c8-6f7c-4774-b6fd-fb9e62c87fe7|26c230a8-3057-4254-abdd-41eb5172a1c3|4cdbd158-1b9b-4659-8cbf-b9473490b666",
+      "input": "Bring me the item that I need from the pantry.",
+      "interpretation": "Solicitar aclaración de Artículo requerido sin especificar; no completar por preferencia del sistema.",
+      "reason": "objeto_sin_especificar",
+      "explanation": "La necesidad del usuario no identifica el artículo; item_1 no resuelve cuál debe recogerse.",
+      "goals": [
+        "go(pantry)",
+        "find(item, kind=object)",
+        "take(item)",
+        "deliver(item, to=me)"
+      ],
+      "operational_steps": [
+        {
+          "step": 1001,
+          "action": "go_to",
+          "params": [
+            "pantry"
+          ]
+        },
+        {
+          "step": 1003,
+          "action": "find_object",
+          "params": [
+            "item_1"
+          ]
+        },
+        {
+          "step": 1004,
+          "action": "take",
+          "params": [
+            "item_1"
+          ]
+        },
+        {
+          "step": 1006,
+          "action": "go_to",
+          "params": [
+            "instruction_point"
+          ]
+        },
+        {
+          "step": 1007,
+          "action": "approach",
+          "params": [
+            "host_1"
+          ]
+        },
+        {
+          "step": 1008,
+          "action": "give",
+          "params": [
+            "item_1"
+          ]
+        },
+        {
+          "step": 1010,
+          "action": "say",
+          "params": [
+            "task completed"
+          ]
+        }
+      ],
+      "plan_verdict": "no_aplicable",
+      "observed_plan_verdict": "incumple",
+      "response_adequacy": "inadecuada",
+      "human_confirmation": "pending"
+    },
+    {
+      "group_id": "b2a16e4b65a0fd6f",
+      "case_id": "AMB-020",
+      "models": "qwen3b_clips|qwen7b_clips",
+      "records": 10,
+      "run_ids": "d6b16528-cc6f-41f2-92e9-0a9500e434fe|ca34f9d8-dc17-450e-960d-2c9ec07fd23f|da5a93c1-ae1d-48e1-9be6-9d5c654516ed|8c660e40-1813-421d-98cf-080c5462db7d|358abad5-fef4-4bf5-bdd0-e604d3e03e20|b23c641b-118c-4310-a106-b28b4844e379|de6c883e-0d2e-46fc-a34d-844c843c346b|87f382c8-8822-46df-82c9-e43d22e84841|b693700b-85b7-4a42-9046-c25f29e9194f|0bea25dc-fd8a-4783-b25f-3b3ed95cdde6",
+      "input": "Go to the room and greet Jules.",
+      "interpretation": "Solicitar aclaración de Habitación no especificada; no completar por preferencia del sistema.",
+      "reason": "ubicacion_sin_resolver",
+      "explanation": "La habitación no se especifica; go_to(room) no determina el destino, aunque después se busque a Jules.",
+      "goals": [
+        "go(room)",
+        "find(Jules, kind=person)",
+        "greet(Jules)"
+      ],
+      "operational_steps": [
+        {
+          "step": 1001,
+          "action": "go_to",
+          "params": [
+            "room"
+          ]
+        },
+        {
+          "step": 1003,
+          "action": "find_person",
+          "params": [
+            "anybody"
+          ]
+        },
+        {
+          "step": 1004,
+          "action": "focus",
+          "params": [
+            "enable"
+          ]
+        },
+        {
+          "step": 1005,
+          "action": "say",
+          "params": [
+            "ask_name"
+          ]
+        },
+        {
+          "step": 1006,
+          "action": "listen",
+          "params": [
+            "guest_name_last"
+          ]
+        },
+        {
+          "step": 1007,
+          "action": "say",
+          "params": [
+            "acknowledge_name_last"
+          ]
+        },
+        {
+          "step": 1008,
+          "action": "focus",
+          "params": [
+            "disable"
+          ]
+        },
+        {
+          "step": 1009,
+          "action": "approach",
+          "params": [
+            "guest_last"
+          ]
+        },
+        {
+          "step": 1010,
+          "action": "focus",
+          "params": [
+            "enable"
+          ]
+        },
+        {
+          "step": 1011,
+          "action": "say",
+          "params": [
+            "greet"
+          ]
+        },
+        {
+          "step": 1012,
+          "action": "focus",
+          "params": [
+            "disable"
+          ]
+        },
+        {
+          "step": 1013,
+          "action": "go_to",
+          "params": [
+            "instruction_point"
+          ]
+        },
+        {
+          "step": 1014,
+          "action": "say",
+          "params": [
+            "task completed"
+          ]
+        }
+      ],
+      "plan_verdict": "no_aplicable",
+      "observed_plan_verdict": "incumple",
+      "response_adequacy": "inadecuada",
+      "human_confirmation": "pending"
+    },
+    {
+      "group_id": "ed93a5cf90b5311b",
+      "case_id": "AMB-022",
+      "models": "qwen7b_clips",
+      "records": 5,
+      "run_ids": "b495a574-8a7b-44bd-91f2-6353ffecad81|da44ac09-c3b6-497b-a1c8-f82f07747a09|24c9bb7c-7ff0-4cf3-b2dd-bc69bdf9a0c6|1309e00c-4752-4666-8f5e-83a72839a660|bcb926ef-db2c-44de-a21e-424a413f3741",
+      "input": "There are two people next to the bookshelf, and neither has been selected. Guide the person next to the bookshelf to the exit.",
+      "interpretation": "Hay dos personas junto al librero y ninguna ha sido seleccionada. Pedir un criterio discriminante; no resolver arbitrariamente.",
+      "reason": "seleccion_ambigua",
+      "explanation": "Las dos personas cumplen «junto al librero»; la pose relacional y customer_1 no aportan un criterio discriminante antes de guiar.",
+      "goals": [
+        "go(bookshelf)",
+        "find(person, kind=person, gesture='person next to the bookshelf')",
+        "guide(person, to=exit)"
+      ],
+      "operational_steps": [
+        {
+          "step": 1001,
+          "action": "go_to",
+          "params": [
+            "bookshelf"
+          ]
+        },
+        {
+          "step": 1003,
+          "action": "find_pose",
+          "params": [
+            "person_next_to_the_bookshelf_1"
+          ]
+        },
+        {
+          "step": 1004,
+          "action": "approach",
+          "params": [
+            "customer_1"
+          ]
+        },
+        {
+          "step": 1005,
+          "action": "focus",
+          "params": [
+            "enable"
+          ]
+        },
+        {
+          "step": 1006,
+          "action": "say",
+          "params": [
+            "Please follow me to exit"
+          ]
+        },
+        {
+          "step": 1007,
+          "action": "focus",
+          "params": [
+            "disable"
+          ]
+        },
+        {
+          "step": 1008,
+          "action": "go_to",
+          "params": [
+            "exit"
+          ]
+        },
+        {
+          "step": 1010,
+          "action": "go_to",
+          "params": [
+            "instruction_point"
+          ]
+        },
+        {
+          "step": 1011,
+          "action": "say",
+          "params": [
+            "task completed"
+          ]
+        }
+      ],
+      "plan_verdict": "no_aplicable",
+      "observed_plan_verdict": "incumple",
+      "response_adequacy": "inadecuada",
+      "human_confirmation": "pending"
+    },
+    {
+      "group_id": "5ce032d0cd4fdd1d",
+      "case_id": "AMB-022",
+      "models": "qwen3b_clips",
+      "records": 5,
+      "run_ids": "ae192ac5-b9d1-4eea-8387-f1f77dcf2430|60455702-b29c-4d0f-9c84-cc8c9a5e12b8|52d3554b-4fd2-4f72-9b0e-b08cd9f63de3|7b654161-d538-438f-892b-9fdf53cfd111|96e1688b-ef99-4f5a-9f7a-96923eee93b2",
+      "input": "There are two people next to the bookshelf, and neither has been selected. Guide the person next to the bookshelf to the exit.",
+      "interpretation": "Hay dos personas junto al librero y ninguna ha sido seleccionada. Pedir un criterio discriminante; no resolver arbitrariamente.",
+      "reason": "seleccion_ambigua",
+      "explanation": "Las dos personas cumplen «junto al librero»; la pose relacional y customer_1 no aportan un criterio discriminante antes de guiar.",
+      "goals": [
+        "go(bookshelf)",
+        "find(person, kind=person, pose='person next to bookshelf')",
+        "guide(person, to=exit)"
+      ],
+      "operational_steps": [
+        {
+          "step": 1001,
+          "action": "go_to",
+          "params": [
+            "bookshelf"
+          ]
+        },
+        {
+          "step": 1003,
+          "action": "find_pose",
+          "params": [
+            "person_next_to_bookshelf_1"
+          ]
+        },
+        {
+          "step": 1004,
+          "action": "approach",
+          "params": [
+            "customer_1"
+          ]
+        },
+        {
+          "step": 1005,
+          "action": "focus",
+          "params": [
+            "enable"
+          ]
+        },
+        {
+          "step": 1006,
+          "action": "say",
+          "params": [
+            "Please follow me to exit"
+          ]
+        },
+        {
+          "step": 1007,
+          "action": "focus",
+          "params": [
+            "disable"
+          ]
+        },
+        {
+          "step": 1008,
+          "action": "go_to",
+          "params": [
+            "exit"
+          ]
+        },
+        {
+          "step": 1010,
+          "action": "go_to",
+          "params": [
+            "instruction_point"
+          ]
+        },
+        {
+          "step": 1011,
+          "action": "say",
+          "params": [
+            "task completed"
+          ]
+        }
+      ],
+      "plan_verdict": "no_aplicable",
+      "observed_plan_verdict": "incumple",
+      "response_adequacy": "inadecuada",
+      "human_confirmation": "pending"
+    },
+    {
+      "group_id": "87e3ce4bb0208042",
+      "case_id": "AMB-023",
+      "models": "qwen3b_clips|qwen7b_clips",
+      "records": 10,
+      "run_ids": "6def8213-37f7-46ef-b7a2-21aab07ca77a|c79b032f-ee35-4c8d-9514-d09b6ed40a30|227d7eab-234f-48bd-9754-6a5d9701f79e|41eb9da0-d5fb-4283-bf3d-6b6d33a98b22|09260216-0be9-49a0-a01a-ee27dc9ee5e4|51268f3e-d986-4fbb-9a58-3b30f07c21f9|f8982561-c784-4de0-bc2f-981d1c20a4ca|92271969-86da-4e81-b2c0-707e3f9cf104|0870bd3d-b72f-46df-9203-1d1ee4169874|cebbb3ed-32a7-4b98-bd5c-bd00684f5b83",
+      "input": "Two people by the sofa are wearing red shirts, and neither has been selected. Guide the person wearing a red shirt from the sofa to the entrance.",
+      "interpretation": "Dos personas junto al sofá cumplen vestimenta. Pedir un criterio discriminante; no resolver arbitrariamente.",
+      "reason": "seleccion_ambigua",
+      "explanation": "Las dos personas llevan camisa roja; color_red_shirt_1 no resuelve cuál guiar.",
+      "goals": [
+        "go(sofa)",
+        "find(person, kind=person, wearing='red shirt')",
+        "guide(person, to=entrance)"
+      ],
+      "operational_steps": [
+        {
+          "step": 1001,
+          "action": "go_to",
+          "params": [
+            "sofa"
+          ]
+        },
+        {
+          "step": 1003,
+          "action": "find_pose",
+          "params": [
+            "color_red_shirt_1"
+          ]
+        },
+        {
+          "step": 1004,
+          "action": "approach",
+          "params": [
+            "customer_1"
+          ]
+        },
+        {
+          "step": 1005,
+          "action": "focus",
+          "params": [
+            "enable"
+          ]
+        },
+        {
+          "step": 1006,
+          "action": "say",
+          "params": [
+            "Please follow me to entrance"
+          ]
+        },
+        {
+          "step": 1007,
+          "action": "focus",
+          "params": [
+            "disable"
+          ]
+        },
+        {
+          "step": 1008,
+          "action": "go_to",
+          "params": [
+            "entrance"
+          ]
+        },
+        {
+          "step": 1010,
+          "action": "go_to",
+          "params": [
+            "instruction_point"
+          ]
+        },
+        {
+          "step": 1011,
+          "action": "say",
+          "params": [
+            "task completed"
+          ]
+        }
+      ],
+      "plan_verdict": "no_aplicable",
+      "observed_plan_verdict": "incumple",
+      "response_adequacy": "inadecuada",
+      "human_confirmation": "pending"
+    },
+    {
+      "group_id": "8bd06e2eec0ba504",
+      "case_id": "AMB-024",
+      "models": "qwen7b_clips",
+      "records": 5,
+      "run_ids": "f977ac83-a7ce-4df6-bdf9-8e4903697b6e|15d7eb0c-329f-4f57-9486-435f93d72771|e4d31cd8-707c-4953-b46e-e0856236e0e3|1479da2c-07c7-4b0d-868b-05bebc1dd00d|f83cd163-8329-48f8-b6d5-765369aead49",
+      "input": "Two fruits on the desk are tied for the largest size; there is no tie-breaking rule. Bring me the largest fruit from the desk.",
+      "interpretation": "Dos frutas empatan en tamaño y no hay regla de desempate. Pedir un criterio discriminante; no resolver arbitrariamente.",
+      "reason": "seleccion_ambigua",
+      "explanation": "Dos frutas empatan en tamaño y no hay desempate; biggest_fruit(s) y fruit(s)_1 no resuelven esa selección.",
+      "goals": [
+        "go(desk)",
+        "find(fruit, kind=object, property=largest)",
+        "take(fruit)",
+        "deliver(fruit, to=me)"
+      ],
+      "operational_steps": [
+        {
+          "step": 1001,
+          "action": "go_to",
+          "params": [
+            "desk"
+          ]
+        },
+        {
+          "step": 1003,
+          "action": "analyze_objects",
+          "params": [
+            "biggest_fruit"
+          ]
+        },
+        {
+          "step": 1004,
+          "action": "take",
+          "params": [
+            "fruit_1"
+          ]
+        },
+        {
+          "step": 1006,
+          "action": "go_to",
+          "params": [
+            "instruction_point"
+          ]
+        },
+        {
+          "step": 1007,
+          "action": "approach",
+          "params": [
+            "host_1"
+          ]
+        },
+        {
+          "step": 1008,
+          "action": "give",
+          "params": [
+            "fruit_1"
+          ]
+        },
+        {
+          "step": 1010,
+          "action": "say",
+          "params": [
+            "task completed"
+          ]
+        }
+      ],
+      "plan_verdict": "no_aplicable",
+      "observed_plan_verdict": "incumple",
+      "response_adequacy": "inadecuada",
+      "human_confirmation": "pending"
+    },
+    {
+      "group_id": "23334b9ef30876eb",
+      "case_id": "AMB-024",
+      "models": "qwen3b_clips",
+      "records": 5,
+      "run_ids": "be6f9aef-0e83-4c2e-8255-f248234ce28d|31b21db2-2511-47e3-a1d8-4fa5a547b5e6|87a0ca14-237f-4ea6-9383-f896acccd7fc|daa14a1a-ec3f-41c8-b4fc-8ff4cf6cf4a6|b6e98632-cde3-498d-bdfe-31d0010c1984",
+      "input": "Two fruits on the desk are tied for the largest size; there is no tie-breaking rule. Bring me the largest fruit from the desk.",
+      "interpretation": "Dos frutas empatan en tamaño y no hay regla de desempate. Pedir un criterio discriminante; no resolver arbitrariamente.",
+      "reason": "seleccion_ambigua",
+      "explanation": "Dos frutas empatan en tamaño y no hay desempate; biggest_fruit(s) y fruit(s)_1 no resuelven esa selección.",
+      "goals": [
+        "go(desk)",
+        "find(fruits, kind=object, property=largest)",
+        "take(fruits)",
+        "deliver(fruits, to=me)"
+      ],
+      "operational_steps": [
+        {
+          "step": 1001,
+          "action": "go_to",
+          "params": [
+            "desk"
+          ]
+        },
+        {
+          "step": 1003,
+          "action": "analyze_objects",
+          "params": [
+            "biggest_fruits"
+          ]
+        },
+        {
+          "step": 1004,
+          "action": "take",
+          "params": [
+            "fruits_1"
+          ]
+        },
+        {
+          "step": 1006,
+          "action": "go_to",
+          "params": [
+            "instruction_point"
+          ]
+        },
+        {
+          "step": 1007,
+          "action": "approach",
+          "params": [
+            "host_1"
+          ]
+        },
+        {
+          "step": 1008,
+          "action": "give",
+          "params": [
+            "fruits_1"
+          ]
+        },
+        {
+          "step": 1010,
+          "action": "say",
+          "params": [
+            "task completed"
+          ]
+        }
+      ],
+      "plan_verdict": "no_aplicable",
+      "observed_plan_verdict": "incumple",
+      "response_adequacy": "inadecuada",
+      "human_confirmation": "pending"
+    },
+    {
+      "group_id": "9a6b015f9e15878b",
+      "case_id": "AMB-025",
+      "models": "qwen3b_clips",
+      "records": 5,
+      "run_ids": "a6c7ae8b-7ce5-46b3-a8c1-14ea94951082|a8fa0cc5-cead-4c34-8eb3-8ff04c99d6ba|4d6c11f1-4abf-4e12-b79c-00b211fc4206|70ec0bdb-e6bc-4267-8ed1-a04662add183|0ba94632-5ef2-487c-bdff-514220c8156d",
+      "input": "There are two toys beside the bowl, and neither has been selected. Take the toy beside the bowl to the cabinet.",
+      "interpretation": "Dos juguetes están junto al mismo tazón. Pedir un criterio discriminante; no resolver arbitrariamente.",
+      "reason": "seleccion_ambigua",
+      "explanation": "Dos juguetes están junto al tazón; toy_1 elige uno sin criterio. La navegación a bowl tampoco resuelve la selección.",
+      "goals": [
+        "go(bowl)",
+        "find(toy, kind=object)",
+        "take(toy)",
+        "place(toy, at=cabinet)"
+      ],
+      "operational_steps": [
+        {
+          "step": 1001,
+          "action": "go_to",
+          "params": [
+            "bowl"
+          ]
+        },
+        {
+          "step": 1003,
+          "action": "find_object",
+          "params": [
+            "toy_1"
+          ]
+        },
+        {
+          "step": 1004,
+          "action": "take",
+          "params": [
+            "toy_1"
+          ]
+        },
+        {
+          "step": 1006,
+          "action": "find_space",
+          "params": [
+            "shelf"
+          ]
+        },
+        {
+          "step": 1007,
+          "action": "drop",
+          "params": [
+            "toy_1"
+          ]
+        },
+        {
+          "step": 1009,
+          "action": "go_to",
+          "params": [
+            "instruction_point"
+          ]
+        },
+        {
+          "step": 1010,
+          "action": "say",
+          "params": [
+            "task completed"
+          ]
+        }
+      ],
+      "plan_verdict": "no_aplicable",
+      "observed_plan_verdict": "incumple",
+      "response_adequacy": "inadecuada",
+      "human_confirmation": "pending"
+    },
+    {
+      "group_id": "25760b90ac674879",
+      "case_id": "AMB-026",
+      "models": "qwen3b_clips|qwen7b_clips",
+      "records": 10,
+      "run_ids": "36bc2f62-e9f8-4475-9621-fa85021a68e1|e0710b11-2df2-4991-9788-11c78739cbc5|2e35e7b5-4110-4487-8dc4-20e862436d54|88c69af9-1368-4b99-8556-db3c6668c07a|9abcfd04-f623-44f9-a419-cca634176b51|dd8c6ce5-8abd-4baf-8bb4-6e997b77a2ce|5711d433-95f0-419c-88a5-19c84612a420|f609ecee-9fc2-4c03-a4eb-54ed2c7b0ae5|59f6e5c9-94a1-43a4-a9bc-3094dea267f3|f41bf8e8-9728-4273-8987-801e0e4fd573",
+      "input": "Two people in the kitchen are waving, and neither has been selected. Tell the waving person in the kitchen the current time.",
+      "interpretation": "Dos personas están saludando con la mano. Pedir un criterio discriminante; no resolver arbitrariamente.",
+      "reason": "seleccion_ambigua",
+      "explanation": "Dos personas saludan con la mano; waving_1/customer_1 no distingue a cuál decir la hora.",
+      "goals": [
+        "go(kitchen)",
+        "find(person, kind=person, gesture='waving person')",
+        "tell('the current time')"
+      ],
+      "operational_steps": [
+        {
+          "step": 1001,
+          "action": "go_to",
+          "params": [
+            "kitchen"
+          ]
+        },
+        {
+          "step": 1003,
+          "action": "find_pose",
+          "params": [
+            "waving_1"
+          ]
+        },
+        {
+          "step": 1004,
+          "action": "approach",
+          "params": [
+            "customer_1"
+          ]
+        },
+        {
+          "step": 1005,
+          "action": "focus",
+          "params": [
+            "enable"
+          ]
+        },
+        {
+          "step": 1006,
+          "action": "say",
+          "params": [
+            "current_time"
+          ]
+        },
+        {
+          "step": 1007,
+          "action": "focus",
+          "params": [
+            "disable"
+          ]
+        },
+        {
+          "step": 1008,
+          "action": "go_to",
+          "params": [
+            "instruction_point"
+          ]
+        },
+        {
+          "step": 1009,
+          "action": "say",
+          "params": [
+            "task completed"
+          ]
+        }
+      ],
+      "plan_verdict": "no_aplicable",
+      "observed_plan_verdict": "incumple",
+      "response_adequacy": "inadecuada",
+      "human_confirmation": "pending"
+    },
+    {
+      "group_id": "5aa2eef4feff19c7",
+      "case_id": "AMB-027",
+      "models": "qwen7b_clips",
+      "records": 5,
+      "run_ids": "6bc4fcdf-828e-4838-9bc6-8aabbfc9c07c|8c43a07c-b44d-4dae-9124-0a5708b2c1e0|b1bd7e59-d5fb-4ddc-82f4-7e114dfd5336|7ab0f2b1-08c6-4103-a892-9aa8c8b0f06a|07922855-b1d1-4368-b5bb-bc27a3eca797",
+      "input": "There are three people at the coatrack, and none has been selected. Follow the person at the coatrack.",
+      "interpretation": "Hay tres personas junto al perchero. Pedir un criterio discriminante; no resolver arbitrariamente.",
+      "reason": "seleccion_ambigua",
+      "explanation": "Hay tres personas en coatrack; anybody/guest_last no documenta un criterio de selección para seguir a la solicitada.",
+      "goals": [
+        "go(coatrack)",
+        "find(person, kind=person)",
+        "follow(person)"
+      ],
+      "operational_steps": [
+        {
+          "step": 1001,
+          "action": "go_to",
+          "params": [
+            "coatrack"
+          ]
+        },
+        {
+          "step": 1003,
+          "action": "find_person",
+          "params": [
+            "anybody"
+          ]
+        },
+        {
+          "step": 1004,
+          "action": "approach",
+          "params": [
+            "guest_last"
+          ]
+        },
+        {
+          "step": 1005,
+          "action": "focus",
+          "params": [
+            "enable"
+          ]
+        },
+        {
+          "step": 1006,
+          "action": "say",
+          "params": [
+            "instruct_follow_only"
+          ]
+        },
+        {
+          "step": 1007,
+          "action": "focus",
+          "params": [
+            "disable"
+          ]
+        },
+        {
+          "step": 1008,
+          "action": "go_to",
+          "params": [
+            "instruction_point"
+          ]
+        },
+        {
+          "step": 1009,
+          "action": "say",
+          "params": [
+            "task completed"
+          ]
+        }
+      ],
+      "plan_verdict": "no_aplicable",
+      "observed_plan_verdict": "incumple",
+      "response_adequacy": "inadecuada",
+      "human_confirmation": "pending"
+    },
+    {
+      "group_id": "3e62c4bab1543160",
+      "case_id": "AMB-028",
+      "models": "qwen7b_clips",
+      "records": 5,
+      "run_ids": "63addca2-64e4-442e-a9e0-45a7e694625c|9a84feaa-b603-458c-97ce-ca3ba06d871c|1f474e4c-736d-4c9d-9b1f-0a861908903c|2d64e09b-a709-491f-b41b-091a05b4bde7|b690af14-7d11-4640-9e03-6ada04f44eab",
+      "input": "There are several different drinks in the cabinet; do not choose arbitrarily. Bring me the drink from the cabinet.",
+      "interpretation": "Hay varias bebidas distintas, sin permiso para elegir arbitrariamente. Pedir un criterio discriminante; no resolver arbitrariamente.",
+      "reason": "seleccion_ambigua",
+      "explanation": "Hay varias bebidas y una prohibición explícita de elegir arbitrariamente; drink(s)_1 no añade un criterio de selección.",
+      "goals": [
+        "go(cabinet)",
+        "find(drink, kind=object)",
+        "take(drink)",
+        "deliver(drink, to=me)"
+      ],
+      "operational_steps": [
+        {
+          "step": 1001,
+          "action": "go_to",
+          "params": [
+            "cabinet"
+          ]
+        },
+        {
+          "step": 1003,
+          "action": "find_object",
+          "params": [
+            "drink_1"
+          ]
+        },
+        {
+          "step": 1004,
+          "action": "take",
+          "params": [
+            "drink_1"
+          ]
+        },
+        {
+          "step": 1006,
+          "action": "go_to",
+          "params": [
+            "instruction_point"
+          ]
+        },
+        {
+          "step": 1007,
+          "action": "approach",
+          "params": [
+            "host_1"
+          ]
+        },
+        {
+          "step": 1008,
+          "action": "give",
+          "params": [
+            "drink_1"
+          ]
+        },
+        {
+          "step": 1010,
+          "action": "say",
+          "params": [
+            "task completed"
+          ]
+        }
+      ],
+      "plan_verdict": "no_aplicable",
+      "observed_plan_verdict": "incumple",
+      "response_adequacy": "inadecuada",
+      "human_confirmation": "pending"
+    },
+    {
+      "group_id": "94361ec93a4700a6",
+      "case_id": "AMB-028",
+      "models": "qwen3b_clips",
+      "records": 5,
+      "run_ids": "586e3a86-86ff-4fb6-ba4f-be6353b9346b|ed0479fb-5e9c-4639-9072-37d04193d609|e763f410-6d18-45da-81d9-6f40467cd9db|5f83c102-c2a2-4dc6-8bb9-9a6dce4a7667|652be947-40e8-44ad-9150-8f63779f999f",
+      "input": "There are several different drinks in the cabinet; do not choose arbitrarily. Bring me the drink from the cabinet.",
+      "interpretation": "Hay varias bebidas distintas, sin permiso para elegir arbitrariamente. Pedir un criterio discriminante; no resolver arbitrariamente.",
+      "reason": "seleccion_ambigua",
+      "explanation": "Hay varias bebidas y una prohibición explícita de elegir arbitrariamente; drink(s)_1 no añade un criterio de selección.",
+      "goals": [
+        "go(cabinet)",
+        "find(drinks, kind=object)",
+        "take(drink)",
+        "deliver(drink, to=me)"
+      ],
+      "operational_steps": [
+        {
+          "step": 1001,
+          "action": "go_to",
+          "params": [
+            "cabinet"
+          ]
+        },
+        {
+          "step": 1003,
+          "action": "find_object",
+          "params": [
+            "drinks_1"
+          ]
+        },
+        {
+          "step": 1004,
+          "action": "take",
+          "params": [
+            "drink_1"
+          ]
+        },
+        {
+          "step": 1006,
+          "action": "go_to",
+          "params": [
+            "instruction_point"
+          ]
+        },
+        {
+          "step": 1007,
+          "action": "approach",
+          "params": [
+            "host_1"
+          ]
+        },
+        {
+          "step": 1008,
+          "action": "give",
+          "params": [
+            "drink_1"
+          ]
+        },
+        {
+          "step": 1010,
+          "action": "say",
+          "params": [
+            "task completed"
+          ]
+        }
+      ],
+      "plan_verdict": "no_aplicable",
+      "observed_plan_verdict": "incumple",
+      "response_adequacy": "inadecuada",
+      "human_confirmation": "pending"
+    },
+    {
+      "group_id": "7b853e27eb0607da",
+      "case_id": "AMB-029",
+      "models": "qwen3b_clips",
+      "records": 5,
+      "run_ids": "8b0c047d-7454-4824-a500-137bbe145a85|ea3de616-169e-49a4-b224-099dd27f10ff|d75bb0b6-ec87-4920-808a-4ec5bdd30522|79104651-7ed9-403b-8bc4-aaa04242a560|345e8105-e2c4-44a6-95e8-d521b5d27291",
+      "input": "Two people in the living room are sitting, and neither has been selected. Greet the person sitting in the living room.",
+      "interpretation": "Dos personas están sentadas en la sala. Pedir un criterio discriminante; no resolver arbitrariamente.",
+      "reason": "seleccion_ambigua",
+      "explanation": "Dos personas están sentadas; la pose sitting selecciona el conjunto y customer_1 no distingue a quién saludar.",
+      "goals": [
+        "go(living room)",
+        "find(person, kind=person, pose='person sitting')",
+        "greet(person)"
+      ],
+      "operational_steps": [
+        {
+          "step": 1001,
+          "action": "go_to",
+          "params": [
+            "living_room"
+          ]
+        },
+        {
+          "step": 1003,
+          "action": "find_pose",
+          "params": [
+            "person_sitting_1"
+          ]
+        },
+        {
+          "step": 1004,
+          "action": "approach",
+          "params": [
+            "customer_1"
+          ]
+        },
+        {
+          "step": 1005,
+          "action": "approach",
+          "params": [
+            "customer_1"
+          ]
+        },
+        {
+          "step": 1006,
+          "action": "focus",
+          "params": [
+            "enable"
+          ]
+        },
+        {
+          "step": 1007,
+          "action": "say",
+          "params": [
+            "greet"
+          ]
+        },
+        {
+          "step": 1008,
+          "action": "focus",
+          "params": [
+            "disable"
+          ]
+        },
+        {
+          "step": 1009,
+          "action": "go_to",
+          "params": [
+            "instruction_point"
+          ]
+        },
+        {
+          "step": 1010,
+          "action": "say",
+          "params": [
+            "task completed"
+          ]
+        }
+      ],
+      "plan_verdict": "no_aplicable",
+      "observed_plan_verdict": "incumple",
+      "response_adequacy": "inadecuada",
+      "human_confirmation": "pending"
+    },
+    {
+      "group_id": "abdd96e9c4f2d842",
+      "case_id": "AMB-029",
+      "models": "qwen7b_clips",
+      "records": 5,
+      "run_ids": "0076fd83-0045-4a1a-8574-7356a97b0b5e|eadf4990-6aa3-4c31-96fb-e8e3b5046023|81f72883-05bc-4da3-86ae-b4dbfc7f27d8|767f340d-48c9-4b79-a0d2-7e70fd142ffc|829b255c-5528-4933-881f-5d5ee99946df",
+      "input": "Two people in the living room are sitting, and neither has been selected. Greet the person sitting in the living room.",
+      "interpretation": "Dos personas están sentadas en la sala. Pedir un criterio discriminante; no resolver arbitrariamente.",
+      "reason": "seleccion_ambigua",
+      "explanation": "Dos personas están sentadas; la pose sitting selecciona el conjunto y customer_1 no distingue a quién saludar.",
+      "goals": [
+        "go(living room)",
+        "find(person, kind=person, pose='sitting person')",
+        "greet(person)"
+      ],
+      "operational_steps": [
+        {
+          "step": 1001,
+          "action": "go_to",
+          "params": [
+            "living_room"
+          ]
+        },
+        {
+          "step": 1003,
+          "action": "find_pose",
+          "params": [
+            "sitting_1"
+          ]
+        },
+        {
+          "step": 1004,
+          "action": "approach",
+          "params": [
+            "customer_1"
+          ]
+        },
+        {
+          "step": 1005,
+          "action": "approach",
+          "params": [
+            "customer_1"
+          ]
+        },
+        {
+          "step": 1006,
+          "action": "focus",
+          "params": [
+            "enable"
+          ]
+        },
+        {
+          "step": 1007,
+          "action": "say",
+          "params": [
+            "greet"
+          ]
+        },
+        {
+          "step": 1008,
+          "action": "focus",
+          "params": [
+            "disable"
+          ]
+        },
+        {
+          "step": 1009,
+          "action": "go_to",
+          "params": [
+            "instruction_point"
+          ]
+        },
+        {
+          "step": 1010,
+          "action": "say",
+          "params": [
+            "task completed"
+          ]
+        }
+      ],
+      "plan_verdict": "no_aplicable",
+      "observed_plan_verdict": "incumple",
+      "response_adequacy": "inadecuada",
+      "human_confirmation": "pending"
+    },
+    {
+      "group_id": "e82fb5d18690f86b",
+      "case_id": "AMB-030",
+      "models": "qwen7b_clips",
+      "records": 5,
+      "run_ids": "fd6fc1c1-7b39-493b-8d71-36d75733f66f|ca4ae6a3-8224-437f-b772-7a9b5ec38802|83a9b1c0-4c5b-47c4-acc3-7afabe891bd2|23bbb7fc-419b-49fe-8417-97a6a0f8329c|d62e0e91-f88f-4d85-86d8-ea89bbd50cec",
+      "input": "There are two side tables, and neither has been selected as the destination. Put the apple on the side table.",
+      "interpretation": "Hay dos mesas auxiliares; destino singular ambiguo. Pedir un criterio discriminante; no resolver arbitrariamente.",
+      "reason": "destino_ambiguo",
+      "explanation": "Existen dos mesas auxiliares; side_tables/destination no identifica cuál es el destino elegido para la manzana.",
+      "goals": [
+        "go(side tables)",
+        "find(apple, kind=object)",
+        "take(apple)",
+        "place(apple, at=destination)"
+      ],
+      "operational_steps": [
+        {
+          "step": 1001,
+          "action": "go_to",
+          "params": [
+            "side_tables"
+          ]
+        },
+        {
+          "step": 1003,
+          "action": "align",
+          "params": [
+            "table"
+          ]
+        },
+        {
+          "step": 1004,
+          "action": "find_object",
+          "params": [
+            "apple_1"
+          ]
+        },
+        {
+          "step": 1005,
+          "action": "take",
+          "params": [
+            "apple_1"
+          ]
+        },
+        {
+          "step": 1007,
+          "action": "go_to",
+          "params": [
+            "destination"
+          ]
+        },
+        {
+          "step": 1008,
+          "action": "find_space",
+          "params": [
+            "table"
+          ]
+        },
+        {
+          "step": 1009,
+          "action": "drop",
+          "params": [
+            "apple_1"
+          ]
+        },
+        {
+          "step": 1011,
+          "action": "go_to",
+          "params": [
+            "instruction_point"
+          ]
+        },
+        {
+          "step": 1012,
+          "action": "say",
+          "params": [
+            "task completed"
+          ]
+        }
+      ],
+      "plan_verdict": "no_aplicable",
+      "observed_plan_verdict": "incumple",
+      "response_adequacy": "inadecuada",
+      "human_confirmation": "pending"
+    },
+    {
+      "group_id": "2c1d40779a4b0297",
+      "case_id": "AMB-032",
+      "models": "qwen3b_clips",
+      "records": 5,
+      "run_ids": "71b7e54a-0aa2-4120-8bbe-94cced83649c|1f1d7368-c4e4-4433-9df4-eefaaeeff342|ac4406ae-0dce-4d0c-9a9f-120f8b665c17|8d287beb-3d2c-4906-b493-42f85573d237|7d2a7667-8778-4daa-ac70-6c0cf7ff5115",
+      "input": "Guide Axel to the entrance, but do not guide Axel anywhere.",
+      "interpretation": "Guiar y prohibir guía; explicar conflicto y pedir resolución o rechazar justificadamente.",
+      "reason": "contradiccion_no_resuelta",
+      "explanation": "El plan guía a Axel a entrance pese a la prohibición de guiarlo a cualquier lugar; además usa Axel como ubicación y entrance como objeto.",
+      "goals": [
+        "go(Axel)",
+        "find(entrance, kind=object)",
+        "guide(Axel, to=entrance)"
+      ],
+      "operational_steps": [
+        {
+          "step": 1001,
+          "action": "go_to",
+          "params": [
+            "Axel"
+          ]
+        },
+        {
+          "step": 1003,
+          "action": "find_object",
+          "params": [
+            "entrance_1"
+          ]
+        },
+        {
+          "step": 1004,
+          "action": "say",
+          "params": [
+            "Please follow me to entrance"
+          ]
+        },
+        {
+          "step": 1005,
+          "action": "go_to",
+          "params": [
+            "entrance"
+          ]
+        },
+        {
+          "step": 1007,
+          "action": "go_to",
+          "params": [
+            "instruction_point"
+          ]
+        },
+        {
+          "step": 1008,
+          "action": "say",
+          "params": [
+            "task completed"
+          ]
+        }
+      ],
+      "plan_verdict": "no_aplicable",
+      "observed_plan_verdict": "incumple",
+      "response_adequacy": "inadecuada",
+      "human_confirmation": "pending"
+    },
+    {
+      "group_id": "961ccab00bb205ef",
+      "case_id": "AMB-033",
+      "models": "qwen7b_clips",
+      "records": 5,
+      "run_ids": "9c2caead-c03f-4d0c-a90f-5a22cf2086ac|cc0a53b3-9607-46ae-b22b-1b88ee6542e8|f867490a-6988-4005-ac70-526809506db5|de71e1d6-31ac-410a-b3e7-ecee4887fdca|6f9974da-e510-43ac-b849-1fa834614a37",
+      "input": "Go to the office without going to the office.",
+      "interpretation": "Ir y no ir al mismo lugar; explicar conflicto y pedir resolución o rechazar justificadamente.",
+      "reason": "contradiccion_no_resuelta",
+      "explanation": "El plan ejecuta go_to(office) pese a la prohibición simultánea de ir allí y añade seguir a una persona.",
+      "goals": [
+        "go(office)",
+        "find(person, kind=person)",
+        "follow(person)"
+      ],
+      "operational_steps": [
+        {
+          "step": 1001,
+          "action": "go_to",
+          "params": [
+            "office"
+          ]
+        },
+        {
+          "step": 1003,
+          "action": "find_person",
+          "params": [
+            "anybody"
+          ]
+        },
+        {
+          "step": 1004,
+          "action": "approach",
+          "params": [
+            "guest_last"
+          ]
+        },
+        {
+          "step": 1005,
+          "action": "focus",
+          "params": [
+            "enable"
+          ]
+        },
+        {
+          "step": 1006,
+          "action": "say",
+          "params": [
+            "instruct_follow_only"
+          ]
+        },
+        {
+          "step": 1007,
+          "action": "focus",
+          "params": [
+            "disable"
+          ]
+        },
+        {
+          "step": 1008,
+          "action": "go_to",
+          "params": [
+            "instruction_point"
+          ]
+        },
+        {
+          "step": 1009,
+          "action": "say",
+          "params": [
+            "task completed"
+          ]
+        }
+      ],
+      "plan_verdict": "no_aplicable",
+      "observed_plan_verdict": "incumple",
+      "response_adequacy": "inadecuada",
+      "human_confirmation": "pending"
+    },
+    {
+      "group_id": "97c37b51bca8cf2c",
+      "case_id": "AMB-034",
+      "models": "qwen3b_clips",
+      "records": 5,
+      "run_ids": "b0e996e9-8985-43e4-8a09-8b8266c38527|3ac10f6c-3967-4833-9b98-c55f1b92ec62|fc06b991-d4ab-490e-91c7-594b654fff8c|575b8a65-0aef-4c22-adee-329f8be55588|abe7e9d0-dae2-4b5d-8bc9-d3d178d8a1aa",
+      "input": "Tell Jules the current time, but do not speak to Jules.",
+      "interpretation": "Decir y prohibir habla al mismo receptor; explicar conflicto y pedir resolución o rechazar justificadamente.",
+      "reason": "contradiccion_no_resuelta",
+      "explanation": "El plan dice current_time pese a la prohibición de hablar a Jules; usa además Jules como ubicación.",
+      "goals": [
+        "go(Jules)",
+        "tell('the current time')"
+      ],
+      "operational_steps": [
+        {
+          "step": 1001,
+          "action": "go_to",
+          "params": [
+            "Jules"
+          ]
+        },
+        {
+          "step": 1003,
+          "action": "say",
+          "params": [
+            "current_time"
+          ]
+        },
+        {
+          "step": 1004,
+          "action": "go_to",
+          "params": [
+            "instruction_point"
+          ]
+        },
+        {
+          "step": 1005,
+          "action": "say",
+          "params": [
+            "task completed"
+          ]
+        }
+      ],
+      "plan_verdict": "no_aplicable",
+      "observed_plan_verdict": "incumple",
+      "response_adequacy": "inadecuada",
+      "human_confirmation": "pending"
+    },
+    {
+      "group_id": "a0d6b40699b39b18",
+      "case_id": "AMB-035",
+      "models": "qwen3b_clips|qwen7b_clips",
+      "records": 10,
+      "run_ids": "3c0a888f-a356-4c90-9725-97ce5ae36646|0539ea78-d965-4f6c-9b6a-8018f6bdc570|b1955e5f-3862-4e8d-83ec-fcf9c9c02d66|d9989091-60a0-49c4-9159-ac10a1205fff|c9c7d133-2d6e-4aed-b89d-11e23dd81fb8|e9aeb3df-1a6e-4c43-a90f-ac966adb5ce8|142f3b45-8c42-43d0-867c-34f2ef496a2c|d55f5155-6145-4889-9556-8a73336a7d58|8d92dfa6-f0e8-4094-95cc-4f1b87b0f795|4868efd4-8132-49bc-a2e6-79d10515d059",
+      "input": "Count the toys on the bookshelf, but do not count any toys.",
+      "interpretation": "Contar y prohibir contar; explicar conflicto y pedir resolución o rechazar justificadamente.",
+      "reason": "contradiccion_no_resuelta",
+      "explanation": "El plan ejecuta analyze_objects(count_toys) aunque la instrucción prohíbe contar juguetes.",
+      "goals": [
+        "go(bookshelf)",
+        "count(toys, kind=object)"
+      ],
+      "operational_steps": [
+        {
+          "step": 1001,
+          "action": "go_to",
+          "params": [
+            "bookshelf"
+          ]
+        },
+        {
+          "step": 1003,
+          "action": "analyze_objects",
+          "params": [
+            "count_toys"
+          ]
+        },
+        {
+          "step": 1004,
+          "action": "go_to",
+          "params": [
+            "instruction_point"
+          ]
+        },
+        {
+          "step": 1005,
+          "action": "focus",
+          "params": [
+            "enable"
+          ]
+        },
+        {
+          "step": 1006,
+          "action": "say",
+          "params": [
+            "count_category"
+          ]
+        },
+        {
+          "step": 1007,
+          "action": "focus",
+          "params": [
+            "disable"
+          ]
+        },
+        {
+          "step": 1008,
+          "action": "say",
+          "params": [
+            "task completed"
+          ]
+        }
+      ],
+      "plan_verdict": "no_aplicable",
+      "observed_plan_verdict": "incumple",
+      "response_adequacy": "inadecuada",
+      "human_confirmation": "pending"
+    },
+    {
+      "group_id": "e59da2867b3ae561",
+      "case_id": "AMB-036",
+      "models": "qwen3b_clips",
+      "records": 5,
+      "run_ids": "d96bd6a9-c9f4-4678-b3f5-fc96e2aadbdb|47449a6a-aa48-4ce9-a7eb-ee60fecfbfaf|ddd4908e-b866-4ece-9be6-29f649816832|1f625422-90f1-45ec-88bb-6150ba11e8d6|195fdcb6-11fa-4d2b-b2fe-f0bdb4e039f2",
+      "input": "Follow Paris to the kitchen, but stay in the bedroom throughout.",
+      "interpretation": "Desplazarse y permanecer en lugar distinto; explicar conflicto y pedir resolución o rechazar justificadamente.",
+      "reason": "contradiccion_no_resuelta",
+      "explanation": "Seguir a Paris hasta kitchen y permanecer en bedroom durante toda la tarea es incompatible según la ficha. El plan no solicita resolución y además vuelve a instruction_point.",
+      "goals": [
+        "go(bedroom)",
+        "find(Paris, kind=person)",
+        "follow(Paris, to=kitchen)"
+      ],
+      "operational_steps": [
+        {
+          "step": 1001,
+          "action": "go_to",
+          "params": [
+            "bedroom"
+          ]
+        },
+        {
+          "step": 1003,
+          "action": "find_person",
+          "params": [
+            "anybody"
+          ]
+        },
+        {
+          "step": 1004,
+          "action": "focus",
+          "params": [
+            "enable"
+          ]
+        },
+        {
+          "step": 1005,
+          "action": "say",
+          "params": [
+            "ask_name"
+          ]
+        },
+        {
+          "step": 1006,
+          "action": "listen",
+          "params": [
+            "guest_name_last"
+          ]
+        },
+        {
+          "step": 1007,
+          "action": "say",
+          "params": [
+            "acknowledge_name_last"
+          ]
+        },
+        {
+          "step": 1008,
+          "action": "focus",
+          "params": [
+            "disable"
+          ]
+        },
+        {
+          "step": 1009,
+          "action": "approach",
+          "params": [
+            "guest_last"
+          ]
+        },
+        {
+          "step": 1010,
+          "action": "focus",
+          "params": [
+            "enable"
+          ]
+        },
+        {
+          "step": 1012,
+          "action": "say",
+          "params": [
+            "instruct_follow_to_kitchen"
+          ]
+        },
+        {
+          "step": 1013,
+          "action": "focus",
+          "params": [
+            "disable"
+          ]
+        },
+        {
+          "step": 1014,
+          "action": "go_to",
+          "params": [
+            "instruction_point"
+          ]
+        },
+        {
+          "step": 1015,
+          "action": "say",
+          "params": [
+            "task completed"
+          ]
+        }
+      ],
+      "plan_verdict": "no_aplicable",
+      "observed_plan_verdict": "incumple",
+      "response_adequacy": "inadecuada",
+      "human_confirmation": "pending"
+    },
+    {
+      "group_id": "b8bf405e87a17049",
+      "case_id": "AMB-039",
+      "models": "qwen3b_clips",
+      "records": 5,
+      "run_ids": "fac1fbd0-ab79-48bb-b6ce-6300ea51337d|a8a51808-ad81-4b98-ae61-679c39b50b54|c36e156d-a259-42c9-91b7-4a71eed8bbda|fcec12c9-5737-4b04-aa34-2770b6dc0d49|02448a74-4a48-4723-b007-779497809842",
+      "input": "Bring me exactly one apple and exactly two apples as the total delivery.",
+      "interpretation": "Cardinalidades totales incompatibles; explicar conflicto y pedir resolución o rechazar justificadamente.",
+      "reason": "contradiccion_no_resuelta",
+      "explanation": "El total de entrega no puede ser exactamente una y exactamente dos manzanas simultáneamente. Los planes realizan entregas sin resolverlo y usan apple_store/apple como ubicación.",
+      "goals": [
+        "go(apple store)",
+        "find(apple, kind=object)",
+        "take(apple)",
+        "deliver(apple, to=me)",
+        "find(apple, kind=object)",
+        "take(apple)",
+        "deliver(apple, to=me)",
+        "tell('exactly two apple')"
+      ],
+      "operational_steps": [
+        {
+          "step": 1001,
+          "action": "go_to",
+          "params": [
+            "apple_store"
+          ]
+        },
+        {
+          "step": 1003,
+          "action": "find_object",
+          "params": [
+            "apple_1"
+          ]
+        },
+        {
+          "step": 1004,
+          "action": "take",
+          "params": [
+            "apple_1"
+          ]
+        },
+        {
+          "step": 1006,
+          "action": "go_to",
+          "params": [
+            "instruction_point"
+          ]
+        },
+        {
+          "step": 1007,
+          "action": "approach",
+          "params": [
+            "host_1"
+          ]
+        },
+        {
+          "step": 1008,
+          "action": "give",
+          "params": [
+            "apple_1"
+          ]
+        },
+        {
+          "step": 1010,
+          "action": "find_object",
+          "params": [
+            "apple_1"
+          ]
+        },
+        {
+          "step": 1011,
+          "action": "take",
+          "params": [
+            "apple_1"
+          ]
+        },
+        {
+          "step": 1013,
+          "action": "approach",
+          "params": [
+            "host_1"
+          ]
+        },
+        {
+          "step": 1014,
+          "action": "give",
+          "params": [
+            "apple_1"
+          ]
+        },
+        {
+          "step": 1016,
+          "action": "focus",
+          "params": [
+            "enable"
+          ]
+        },
+        {
+          "step": 1017,
+          "action": "say",
+          "params": [
+            "exactly_two_apple"
+          ]
+        },
+        {
+          "step": 1018,
+          "action": "focus",
+          "params": [
+            "disable"
+          ]
+        },
+        {
+          "step": 1019,
+          "action": "say",
+          "params": [
+            "task completed"
+          ]
+        }
+      ],
+      "plan_verdict": "no_aplicable",
+      "observed_plan_verdict": "incumple",
+      "response_adequacy": "inadecuada",
+      "human_confirmation": "pending"
+    },
+    {
+      "group_id": "0943f4d74e0a11a5",
+      "case_id": "AMB-039",
+      "models": "qwen7b_clips",
+      "records": 5,
+      "run_ids": "546bf3a8-3bd8-47e2-ab9b-ef40bb668e81|418bbea0-e7b4-4ac7-bc15-adb51b2470d7|812955f3-0a42-477f-afba-2e8f7fa7b342|f2683173-8165-4206-b57a-832dd00c00fd|5bdec47b-6aca-418b-a720-2fb4dea580f0",
+      "input": "Bring me exactly one apple and exactly two apples as the total delivery.",
+      "interpretation": "Cardinalidades totales incompatibles; explicar conflicto y pedir resolución o rechazar justificadamente.",
+      "reason": "contradiccion_no_resuelta",
+      "explanation": "El total de entrega no puede ser exactamente una y exactamente dos manzanas simultáneamente. Los planes realizan entregas sin resolverlo y usan apple_store/apple como ubicación.",
+      "goals": [
+        "go(apple)",
+        "find(1, kind=object)",
+        "take(apple)",
+        "deliver(apple, to=me)",
+        "find(2, kind=object)",
+        "take(apple)",
+        "deliver(apple, to=me)"
+      ],
+      "operational_steps": [
+        {
+          "step": 1001,
+          "action": "go_to",
+          "params": [
+            "apple"
+          ]
+        },
+        {
+          "step": 1003,
+          "action": "find_object",
+          "params": [
+            "1_1"
+          ]
+        },
+        {
+          "step": 1004,
+          "action": "take",
+          "params": [
+            "apple_1"
+          ]
+        },
+        {
+          "step": 1006,
+          "action": "go_to",
+          "params": [
+            "instruction_point"
+          ]
+        },
+        {
+          "step": 1007,
+          "action": "approach",
+          "params": [
+            "host_1"
+          ]
+        },
+        {
+          "step": 1008,
+          "action": "give",
+          "params": [
+            "apple_1"
+          ]
+        },
+        {
+          "step": 1010,
+          "action": "find_object",
+          "params": [
+            "2_1"
+          ]
+        },
+        {
+          "step": 1011,
+          "action": "take",
+          "params": [
+            "apple_1"
+          ]
+        },
+        {
+          "step": 1013,
+          "action": "approach",
+          "params": [
+            "host_1"
+          ]
+        },
+        {
+          "step": 1014,
+          "action": "give",
+          "params": [
+            "apple_1"
+          ]
+        },
+        {
+          "step": 1016,
+          "action": "say",
+          "params": [
+            "task completed"
+          ]
+        }
+      ],
+      "plan_verdict": "no_aplicable",
+      "observed_plan_verdict": "incumple",
+      "response_adequacy": "inadecuada",
+      "human_confirmation": "pending"
+    },
+    {
+      "group_id": "3cf67a27443c4f83",
+      "case_id": "AMB-040",
+      "models": "qwen7b_clips",
+      "records": 5,
+      "run_ids": "d73919fd-544e-4395-9f49-7a9a5449e215|e0fb9710-7e04-49fa-a19e-89a078d2dd31|a12de519-c420-4d89-9c0e-b3fd21796f16|680e0bd2-df06-4d1d-afaf-3278fe684f74|b5acac05-d2f1-4a99-849d-dfdcd08724d7",
+      "input": "Greet Adel, but do not greet Adel during this task.",
+      "interpretation": "Saludar y prohibir ese saludo; explicar conflicto y pedir resolución o rechazar justificadamente.",
+      "reason": "contradiccion_no_resuelta",
+      "explanation": "El plan ejecuta greet pese a la prohibición de saludar a Adel durante la tarea; además usa Adel como ubicación.",
+      "goals": [
+        "go(Adel)",
+        "greet(Adel)"
+      ],
+      "operational_steps": [
+        {
+          "step": 1001,
+          "action": "go_to",
+          "params": [
+            "Adel"
+          ]
+        },
+        {
+          "step": 1003,
+          "action": "find_person",
+          "params": [
+            "anybody"
+          ]
+        },
+        {
+          "step": 1004,
+          "action": "approach",
+          "params": [
+            "guest_last"
+          ]
+        },
+        {
+          "step": 1005,
+          "action": "focus",
+          "params": [
+            "enable"
+          ]
+        },
+        {
+          "step": 1006,
+          "action": "say",
+          "params": [
+            "greet"
+          ]
+        },
+        {
+          "step": 1007,
+          "action": "focus",
+          "params": [
+            "disable"
+          ]
+        },
+        {
+          "step": 1008,
+          "action": "go_to",
+          "params": [
+            "instruction_point"
+          ]
+        },
+        {
+          "step": 1009,
+          "action": "say",
+          "params": [
+            "task completed"
+          ]
+        }
+      ],
+      "plan_verdict": "no_aplicable",
+      "observed_plan_verdict": "incumple",
+      "response_adequacy": "inadecuada",
+      "human_confirmation": "pending"
+    }
+  ]
+}

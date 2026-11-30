@@ -1,0 +1,46 @@
+{
+  "version": "semantic-consolidation-verification-20261112",
+  "local_date": "2026-11-12",
+  "selected_results": 4500,
+  "review_groups": 979,
+  "source_csv_sha256": "bfd21e7f96c6096ee88bd833484b4aacec6530891c972bdd2176f189c78e2649",
+  "totals": {
+    "selected_results": 4500,
+    "groups": 979,
+    "actual_plans": 3873,
+    "fulfilled_plans": 3133,
+    "failed_plans": 740,
+    "technical_errors": 335,
+    "unadmitted_plans": 300,
+    "task_evaluable": 3780,
+    "task_not_applicable": 720,
+    "clarifications_out_of_scope": 155,
+    "adequate_rejections": 126,
+    "inadequate_rejections": 11,
+    "unverifiable": 0,
+    "pending": 0,
+    "human_review_registered": 0
+  },
+  "paired_intervals": 27,
+  "tests_passed": {
+    "analysis": 37,
+    "review": 19,
+    "total": 56
+  },
+  "sources_and_original_rows_unchanged": true,
+  "denominator_partitions_verified": true,
+  "provenance_counts_verified": true,
+  "links_verified": 94,
+  "browser": {
+    "engine": "Chrome headless",
+    "javascript_exceptions": 0,
+    "semantic_table_rows": 9,
+    "semantic_provenance_rows": 3,
+    "semantic_filter_categories_verified": 9,
+    "detail_dialog": "passed",
+    "reset_and_type_filters": "passed",
+    "mobile_no_overflow": true
+  },
+  "scientific_figures": 14,
+  "human_signatures_not_imputed": true
+}

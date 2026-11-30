@@ -3,7 +3,11 @@
   "type": "object",
   "properties": {
     "schema_version": {
-      "const": "1.0"
+      "enum": [
+        "1.0",
+        "1.1",
+        "1.2"
+      ]
     },
     "example_only": {
       "const": false
@@ -91,6 +95,43 @@
       "items": {
         "type": "string"
       }
+    },
+    "task_evaluable": {
+      "type": [
+        "boolean",
+        "null"
+      ]
+    },
+    "control_applicable": {
+      "type": [
+        "boolean",
+        "null"
+      ]
+    },
+    "response_kind_admissible": {
+      "type": [
+        "boolean",
+        "null"
+      ]
+    },
+    "response_outcome": {
+      "enum": [
+        "pending",
+        "plan_resolved",
+        "plan_incomplete",
+        "limit_recognized",
+        "clarification_adequate",
+        "response_inadequate",
+        "technical_failure",
+        "not_verifiable",
+        "control_not_submitted"
+      ]
+    },
+    "goals_object_case_match": {
+      "type": [
+        "boolean",
+        "null"
+      ]
     }
   },
   "required": [
@@ -113,5 +154,41 @@
     "failed_checks",
     "error_categories"
   ],
-  "additionalProperties": false
+  "additionalProperties": false,
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "schema_version": {
+            "enum": [
+              "1.1",
+              "1.2"
+            ]
+          }
+        }
+      },
+      "then": {
+        "required": [
+          "task_evaluable",
+          "control_applicable",
+          "response_kind_admissible",
+          "response_outcome"
+        ]
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "schema_version": {
+            "const": "1.2"
+          }
+        }
+      },
+      "then": {
+        "required": [
+          "goals_object_case_match"
+        ]
+      }
+    }
+  ]
 }

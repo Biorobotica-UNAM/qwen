@@ -1,0 +1,49 @@
+{
+  "schema_version": "1.0",
+  "note": "Historial retrospectivo de versiones con copia verificable. Las revisiones intermedias 1.2–1.4 se documentan en PROMPT_CHANGELOG.md; no se inventan sus huellas.",
+  "versions": [
+    {
+      "version": "1.1",
+      "sha256": "97343fd396911184627a645cd5980d27c4dd6223b7bc4dc1dc7a9e063cd7b24d",
+      "description": "Prompt del primer piloto: expansión determinista de objetivos y plan.",
+      "evidence_campaign": "gpt_piloto_10_20261008"
+    },
+    {
+      "version": "1.5",
+      "sha256": "6492ff6822cff23c68f7a1cb8af38b89500f4899a22277c7f7afea95de8e6f8c",
+      "description": "Política general de focus por interlocutor; incluye correcciones de superficies y waving person. El piloto detectó cierre prematuro/duplicado por ambigüedad entre anuncios iniciales y habla sin focus.",
+      "evidence_campaign": "gpt_piloto_10_v15_20261017"
+    },
+    {
+      "version": "1.6",
+      "sha256": "2a4fd119ce6ea8e89be46d7434147868ad3ba7b3d66b80d620cb8f6fe2c8b6b0",
+      "description": "Separa la clasificación sin focus de la ubicación temporal. Exige exactamente un task completed como última operación, nunca en anuncios iniciales.",
+      "date": "2026-10-17"
+    },
+    {
+      "version": "1.7",
+      "sha256": "35c5f7cce3f754b191abdcf827d6f12d411583af49dcb5c3073b42ad1936d48d",
+      "description": "Corrige omisión del contrato: align es acción ejecutora admitida; búsqueda de objetos desde una ubicación que contiene table/mesa emite align table antes de percepción, igual que las reglas CLIPS ya congeladas. No añade un goal align.",
+      "date": "2026-11-08"
+    },
+    {
+      "version": "1.8-catalog-context",
+      "sha256": "23969759af025c6c167a7a4bbe13dc1a8eedabfee9af36573e059e095f0c02fd",
+      "description": "Amplía catálogo y convenciones generales; alias de ubicación bedside/side tables. Prompt efectivamente probado en la campaña GPT vigente.",
+      "date": "2026-11-10",
+      "evidence_campaign": "reports/experimento_complementario_gpt_20261110/campana",
+      "snapshot_path": "reports/comprobacion_gpt_catalogo_20261110/system_prompt_v1_8_catalog_context.md"
+    },
+    {
+      "version": "1.9-trash-destinations",
+      "sha256": "bb1fe1de85498781114a2d531dae6d58bccb77d23a0940d620d09b6a241acb92",
+      "description": "Distingue el destino específico trash bin (place at=trash bin) del soporte genérico trash (place in=trash), según el destino de cada cláusula. Conserva la expansión ejecutora de v1.8.",
+      "date": "2026-11-11",
+      "status": "internal_check_completed_not_final_evaluation",
+      "parent_version": "1.8-catalog-context",
+      "snapshot_path": "chatgpt_planner/prompts/system_prompt_v1_9_trash_destinations.md",
+      "internal_check_campaign": "reports/prueba_interna_gpt_v19_20261111/campana",
+      "internal_check_summary": "16/16 contract-valid plans and expected placement goals; scoped development check, excluded from v1.8 results"
+    }
+  ]
+}

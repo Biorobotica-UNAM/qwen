@@ -1,0 +1,17 @@
+{
+  "currency": "USD",
+  "campaign": "reports/promt 1.9",
+  "prompt_version": "1.9-trash-destinations",
+  "declared_cost_usd": 10.75,
+  "declared_by": "Sergio",
+  "declared_on": "2026-11-26",
+  "completed_attempts": 1500,
+  "average_cost_per_attempt_usd": 0.007166666666666667,
+  "historical_campaigns_usd": {
+    "v1.7": 8.2,
+    "v1.8": 10.45
+  },
+  "total_three_campaigns_usd": 29.4,
+  "internal_tests_included": false,
+  "source": "Importe comunicado por el responsable; no reconstruido mediante tarifas de tokens."
+}

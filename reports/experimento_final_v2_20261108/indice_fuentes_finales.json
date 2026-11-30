@@ -1,0 +1,57 @@
+{
+  "at_utc": "2026-11-09T08:42:43.517920Z",
+  "primary_attempts": 4500,
+  "controls": 236,
+  "sources": [
+    {
+      "condition": "qwen3b_clips",
+      "results_path": "reports/experiments/final_tesis_v1_20261108/resultados.jsonl",
+      "results_sha256": "f042b21dafbb9d896835fa7a405cd325180c8970979b8793a1d4f984910966ac",
+      "evaluation_path": "reports/experimento_final_v2_20261108/reevaluacion_3b/evaluaciones.jsonl",
+      "evaluation_sha256": "dc84e4ea96a8f2f912a2dd6af2262339d1181e78be406bc945d3b5147eee455b",
+      "evaluator_version": "final-2.2",
+      "records": 1500,
+      "raw_validation_is_historical": true,
+      "evaluation_join_key": "run_id",
+      "note": "Use external evaluation for corrected contract; raw source validation stays unchanged"
+    },
+    {
+      "condition": "qwen7b_clips",
+      "results_path": "reports/experiments/final_tesis_v2_20261108/resultados.jsonl",
+      "results_sha256": "8bad9cf741df1df617344d41353394d581724b5a2e7ad5536dede04ed722fa9a",
+      "evaluation_path": "reports/experiments/final_tesis_v2_20261108/evaluaciones.jsonl",
+      "evaluation_sha256": "0725eeee6e12f321dadc7be6d771686038753c8277d34147753c9ed86f7a175c",
+      "evaluator_version": "final-2.2",
+      "records": 1500,
+      "raw_validation_is_historical": false,
+      "evaluation_join_key": "run_id",
+      "note": "Frozen v2 evaluation"
+    },
+    {
+      "condition": "gpt_direct",
+      "results_path": "reports/experiments/final_tesis_v2_20261108/resultados.jsonl",
+      "results_sha256": "8bad9cf741df1df617344d41353394d581724b5a2e7ad5536dede04ed722fa9a",
+      "evaluation_path": "reports/experiments/final_tesis_v2_20261108/evaluaciones.jsonl",
+      "evaluation_sha256": "0725eeee6e12f321dadc7be6d771686038753c8277d34147753c9ed86f7a175c",
+      "evaluator_version": "final-2.2",
+      "records": 1500,
+      "raw_validation_is_historical": false,
+      "evaluation_join_key": "run_id",
+      "note": "Frozen v2 evaluation"
+    },
+    {
+      "condition": "reference_clips",
+      "results_path": "reports/experiments/final_control_v1_20261108/resultados.jsonl",
+      "results_sha256": "ab8dbddf8c1b6b11364a7d3f6421b492b88755f8db8a3cc2149a473db772fb81",
+      "evaluation_path": "reports/experimento_final_v2_20261108/reevaluacion_control/evaluaciones.jsonl",
+      "evaluation_sha256": "e8aa2974997017666cf0de0b3879f0d132910ab947695955bcd66d8fd971b7d4",
+      "evaluator_version": "final-2.2",
+      "records": 236,
+      "raw_validation_is_historical": true,
+      "evaluation_join_key": "run_id",
+      "note": "Use external evaluation for corrected contract; raw source validation stays unchanged"
+    }
+  ],
+  "exclude_preflights_from_primary": true,
+  "do_not_count_batch_exports_as_new_attempts": true
+}

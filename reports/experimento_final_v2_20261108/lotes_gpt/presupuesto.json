@@ -1,0 +1,30 @@
+{
+  "main_budget_usd": 15,
+  "reported_costs": [
+    {
+      "batch": 1,
+      "usd": 2.6,
+      "source": "Sergio from Usage in chat"
+    }
+  ],
+  "reported_total_usd": 2.6,
+  "estimated_additional_cost_at_observed_rate_usd": 5.2,
+  "estimate_not_guarantee": true,
+  "remaining_attempts_authorized": 0,
+  "authorization_received_at_utc": "2026-11-09T07:04:56.654235Z",
+  "automatic_usd_enforcement": false,
+  "state": "acquisition_complete_provisional_total_cost_reported",
+  "unreported_cost_batches": [
+    2,
+    3
+  ],
+  "actual_total_usd": null,
+  "actual_remaining_budget_usd": null,
+  "estimated_total_at_batch1_rate_usd": 7.8,
+  "budget_margin_after_reported_batch1_before_unreported_batches_usd": 12.4,
+  "provisional_total_usd": 8,
+  "provisional_total_source": "Sergio in chat: approximately USD 8, explicitly not final",
+  "final_cost_confirmed": false,
+  "provisional_margin_within_15_usd_budget": 7,
+  "provisional_margin_is_not_verified_account_balance": true
+}

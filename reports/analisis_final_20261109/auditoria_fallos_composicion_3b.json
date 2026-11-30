@@ -1,0 +1,1359 @@
+{
+  "version": "composition-3b-goal-rejections-1.0-20261110",
+  "attempts": 30,
+  "orders": 6,
+  "scope": "Solo rechazos HTTP 422 de Qwen 3B en composición",
+  "original_results_and_evaluations_modified": false,
+  "failures": [
+    {
+      "run_id": "46c434e8-8d85-467e-8b26-62b8a84c7b20",
+      "case_id": "COMP-018-C",
+      "repetition": 5,
+      "model": "qwen3b_clips",
+      "input": "Go to the desk, then find the orange, then take the orange, then drop the orange into the trash bin, then go to the kitchen table, then find the cup, then take the cup, then drop the cup into the trash bin.",
+      "diagnostic": {
+        "version": "composition-3b-goal-rejections-1.0-20261110",
+        "provenance": "offline_deterministic_validation_of_saved_output_not_human_review",
+        "root_stage": "goal_contract_validation",
+        "reason": "unsupported_slots",
+        "label": "Argumento no admitido: into=",
+        "json_object_extractable": true,
+        "runtime_message": "Invalid JSON",
+        "http_status": 422,
+        "extracted_goals": [
+          "go(desk)",
+          "find(orange, kind=object)",
+          "take(orange)",
+          "place(orange, into=trash bin)",
+          "go(kitchen table)",
+          "find(cup, kind=object)",
+          "take(cup)",
+          "place(cup, into=trash bin)"
+        ],
+        "issues": [
+          {
+            "code": "unsupported_slots",
+            "message": "into",
+            "goal_index": 4
+          },
+          {
+            "code": "missing_destination",
+            "message": "place",
+            "goal_index": 4
+          },
+          {
+            "code": "unsupported_slots",
+            "message": "into",
+            "goal_index": 8
+          },
+          {
+            "code": "missing_destination",
+            "message": "place",
+            "goal_index": 8
+          }
+        ],
+        "generation": {
+          "generated_tokens": 66,
+          "max_new_tokens": 128,
+          "token_limit_reached": false,
+          "eos_emitted": true
+        },
+        "clips_reached": false,
+        "original_execution_status": "error"
+      }
+    },
+    {
+      "run_id": "276d7d70-4676-445a-809b-815ff2e39a75",
+      "case_id": "COMP-010-C",
+      "repetition": 4,
+      "model": "qwen3b_clips",
+      "input": "Go to the office, then find Axel, then follow Axel to the bedroom, then go to the bookshelf, then count the toys.",
+      "diagnostic": {
+        "version": "composition-3b-goal-rejections-1.0-20261110",
+        "provenance": "offline_deterministic_validation_of_saved_output_not_human_review",
+        "root_stage": "goal_contract_validation",
+        "reason": "missing_kind",
+        "label": "Falta kind en count",
+        "json_object_extractable": true,
+        "runtime_message": "Invalid JSON",
+        "http_status": 422,
+        "extracted_goals": [
+          "go(office)",
+          "find(Axel, kind=person)",
+          "follow(Axel, to=bedroom)",
+          "go(bookshelf)",
+          "count(toys)"
+        ],
+        "issues": [
+          {
+            "code": "missing_kind",
+            "message": "count",
+            "goal_index": 5
+          }
+        ],
+        "generation": {
+          "generated_tokens": 43,
+          "max_new_tokens": 128,
+          "token_limit_reached": false,
+          "eos_emitted": true
+        },
+        "clips_reached": false,
+        "original_execution_status": "error"
+      }
+    },
+    {
+      "run_id": "1fe491bd-a988-4c11-9679-60f192e17ff6",
+      "case_id": "COMP-016-C",
+      "repetition": 5,
+      "model": "qwen3b_clips",
+      "input": "Go to the desk, then find the apple, then take the apple, then bring the apple to me, then go to the bookshelf, then find the toy, then take the toy, then drop the toy into the trash bin.",
+      "diagnostic": {
+        "version": "composition-3b-goal-rejections-1.0-20261110",
+        "provenance": "offline_deterministic_validation_of_saved_output_not_human_review",
+        "root_stage": "goal_contract_validation",
+        "reason": "unsupported_slots",
+        "label": "Argumento no admitido: into=",
+        "json_object_extractable": true,
+        "runtime_message": "Invalid JSON",
+        "http_status": 422,
+        "extracted_goals": [
+          "go(desk)",
+          "find(apple, kind=object)",
+          "take(apple)",
+          "deliver(apple, to=me)",
+          "go(bookshelf)",
+          "find(toy, kind=object)",
+          "take(toy)",
+          "place(toy, into=trash bin)"
+        ],
+        "issues": [
+          {
+            "code": "unsupported_slots",
+            "message": "into",
+            "goal_index": 8
+          },
+          {
+            "code": "missing_destination",
+            "message": "place",
+            "goal_index": 8
+          }
+        ],
+        "generation": {
+          "generated_tokens": 64,
+          "max_new_tokens": 128,
+          "token_limit_reached": false,
+          "eos_emitted": true
+        },
+        "clips_reached": false,
+        "original_execution_status": "error"
+      }
+    },
+    {
+      "run_id": "044ff071-a57e-4994-9375-c3ac6c0db306",
+      "case_id": "COMP-007-C",
+      "repetition": 1,
+      "model": "qwen3b_clips",
+      "input": "Go to the office, then find Jules, then report your team name, then go to the pantry, then count the food.",
+      "diagnostic": {
+        "version": "composition-3b-goal-rejections-1.0-20261110",
+        "provenance": "offline_deterministic_validation_of_saved_output_not_human_review",
+        "root_stage": "goal_contract_validation",
+        "reason": "missing_kind",
+        "label": "Falta kind en count",
+        "json_object_extractable": true,
+        "runtime_message": "Invalid JSON",
+        "http_status": 422,
+        "extracted_goals": [
+          "go(office)",
+          "find(Jules, kind=person)",
+          "tell('your teams name')",
+          "go(pantry)",
+          "count(food)"
+        ],
+        "issues": [
+          {
+            "code": "missing_kind",
+            "message": "count",
+            "goal_index": 5
+          }
+        ],
+        "generation": {
+          "generated_tokens": 38,
+          "max_new_tokens": 128,
+          "token_limit_reached": false,
+          "eos_emitted": true
+        },
+        "clips_reached": false,
+        "original_execution_status": "error"
+      }
+    },
+    {
+      "run_id": "7d8080a2-1738-4be0-9186-f689a33e56b6",
+      "case_id": "COMP-016-C",
+      "repetition": 2,
+      "model": "qwen3b_clips",
+      "input": "Go to the desk, then find the apple, then take the apple, then bring the apple to me, then go to the bookshelf, then find the toy, then take the toy, then drop the toy into the trash bin.",
+      "diagnostic": {
+        "version": "composition-3b-goal-rejections-1.0-20261110",
+        "provenance": "offline_deterministic_validation_of_saved_output_not_human_review",
+        "root_stage": "goal_contract_validation",
+        "reason": "unsupported_slots",
+        "label": "Argumento no admitido: into=",
+        "json_object_extractable": true,
+        "runtime_message": "Invalid JSON",
+        "http_status": 422,
+        "extracted_goals": [
+          "go(desk)",
+          "find(apple, kind=object)",
+          "take(apple)",
+          "deliver(apple, to=me)",
+          "go(bookshelf)",
+          "find(toy, kind=object)",
+          "take(toy)",
+          "place(toy, into=trash bin)"
+        ],
+        "issues": [
+          {
+            "code": "unsupported_slots",
+            "message": "into",
+            "goal_index": 8
+          },
+          {
+            "code": "missing_destination",
+            "message": "place",
+            "goal_index": 8
+          }
+        ],
+        "generation": {
+          "generated_tokens": 64,
+          "max_new_tokens": 128,
+          "token_limit_reached": false,
+          "eos_emitted": true
+        },
+        "clips_reached": false,
+        "original_execution_status": "error"
+      }
+    },
+    {
+      "run_id": "0bb4d0f0-2b4e-41d1-9123-5a26edf714e0",
+      "case_id": "COMP-025-C",
+      "repetition": 1,
+      "model": "qwen3b_clips",
+      "input": "Go to the office, then find the person, then learn and remember the person's name, then go to the instruction point, then report the name you learned, then go to the bookshelf, then count the toys.",
+      "diagnostic": {
+        "version": "composition-3b-goal-rejections-1.0-20261110",
+        "provenance": "offline_deterministic_validation_of_saved_output_not_human_review",
+        "root_stage": "goal_contract_validation",
+        "reason": "missing_kind",
+        "label": "Falta kind en count",
+        "json_object_extractable": true,
+        "runtime_message": "Invalid JSON",
+        "http_status": 422,
+        "extracted_goals": [
+          "go(office)",
+          "find(person, kind=person)",
+          "save(name)",
+          "go(inspection point)",
+          "tell(name)",
+          "go(bookshelf)",
+          "count(toys)"
+        ],
+        "issues": [
+          {
+            "code": "missing_kind",
+            "message": "count",
+            "goal_index": 7
+          }
+        ],
+        "generation": {
+          "generated_tokens": 44,
+          "max_new_tokens": 128,
+          "token_limit_reached": false,
+          "eos_emitted": true
+        },
+        "clips_reached": false,
+        "original_execution_status": "error"
+      }
+    },
+    {
+      "run_id": "3fe2f333-8343-46f6-b2a9-a78b07fe2f66",
+      "case_id": "COMP-018-C",
+      "repetition": 2,
+      "model": "qwen3b_clips",
+      "input": "Go to the desk, then find the orange, then take the orange, then drop the orange into the trash bin, then go to the kitchen table, then find the cup, then take the cup, then drop the cup into the trash bin.",
+      "diagnostic": {
+        "version": "composition-3b-goal-rejections-1.0-20261110",
+        "provenance": "offline_deterministic_validation_of_saved_output_not_human_review",
+        "root_stage": "goal_contract_validation",
+        "reason": "unsupported_slots",
+        "label": "Argumento no admitido: into=",
+        "json_object_extractable": true,
+        "runtime_message": "Invalid JSON",
+        "http_status": 422,
+        "extracted_goals": [
+          "go(desk)",
+          "find(orange, kind=object)",
+          "take(orange)",
+          "place(orange, into=trash bin)",
+          "go(kitchen table)",
+          "find(cup, kind=object)",
+          "take(cup)",
+          "place(cup, into=trash bin)"
+        ],
+        "issues": [
+          {
+            "code": "unsupported_slots",
+            "message": "into",
+            "goal_index": 4
+          },
+          {
+            "code": "missing_destination",
+            "message": "place",
+            "goal_index": 4
+          },
+          {
+            "code": "unsupported_slots",
+            "message": "into",
+            "goal_index": 8
+          },
+          {
+            "code": "missing_destination",
+            "message": "place",
+            "goal_index": 8
+          }
+        ],
+        "generation": {
+          "generated_tokens": 66,
+          "max_new_tokens": 128,
+          "token_limit_reached": false,
+          "eos_emitted": true
+        },
+        "clips_reached": false,
+        "original_execution_status": "error"
+      }
+    },
+    {
+      "run_id": "7cdf2a52-ecbb-4e5b-8dfb-2392d420d158",
+      "case_id": "COMP-016-C",
+      "repetition": 4,
+      "model": "qwen3b_clips",
+      "input": "Go to the desk, then find the apple, then take the apple, then bring the apple to me, then go to the bookshelf, then find the toy, then take the toy, then drop the toy into the trash bin.",
+      "diagnostic": {
+        "version": "composition-3b-goal-rejections-1.0-20261110",
+        "provenance": "offline_deterministic_validation_of_saved_output_not_human_review",
+        "root_stage": "goal_contract_validation",
+        "reason": "unsupported_slots",
+        "label": "Argumento no admitido: into=",
+        "json_object_extractable": true,
+        "runtime_message": "Invalid JSON",
+        "http_status": 422,
+        "extracted_goals": [
+          "go(desk)",
+          "find(apple, kind=object)",
+          "take(apple)",
+          "deliver(apple, to=me)",
+          "go(bookshelf)",
+          "find(toy, kind=object)",
+          "take(toy)",
+          "place(toy, into=trash bin)"
+        ],
+        "issues": [
+          {
+            "code": "unsupported_slots",
+            "message": "into",
+            "goal_index": 8
+          },
+          {
+            "code": "missing_destination",
+            "message": "place",
+            "goal_index": 8
+          }
+        ],
+        "generation": {
+          "generated_tokens": 64,
+          "max_new_tokens": 128,
+          "token_limit_reached": false,
+          "eos_emitted": true
+        },
+        "clips_reached": false,
+        "original_execution_status": "error"
+      }
+    },
+    {
+      "run_id": "61b6af78-f2c7-4873-a1b6-fb120ba5f3f9",
+      "case_id": "COMP-018-C",
+      "repetition": 3,
+      "model": "qwen3b_clips",
+      "input": "Go to the desk, then find the orange, then take the orange, then drop the orange into the trash bin, then go to the kitchen table, then find the cup, then take the cup, then drop the cup into the trash bin.",
+      "diagnostic": {
+        "version": "composition-3b-goal-rejections-1.0-20261110",
+        "provenance": "offline_deterministic_validation_of_saved_output_not_human_review",
+        "root_stage": "goal_contract_validation",
+        "reason": "unsupported_slots",
+        "label": "Argumento no admitido: into=",
+        "json_object_extractable": true,
+        "runtime_message": "Invalid JSON",
+        "http_status": 422,
+        "extracted_goals": [
+          "go(desk)",
+          "find(orange, kind=object)",
+          "take(orange)",
+          "place(orange, into=trash bin)",
+          "go(kitchen table)",
+          "find(cup, kind=object)",
+          "take(cup)",
+          "place(cup, into=trash bin)"
+        ],
+        "issues": [
+          {
+            "code": "unsupported_slots",
+            "message": "into",
+            "goal_index": 4
+          },
+          {
+            "code": "missing_destination",
+            "message": "place",
+            "goal_index": 4
+          },
+          {
+            "code": "unsupported_slots",
+            "message": "into",
+            "goal_index": 8
+          },
+          {
+            "code": "missing_destination",
+            "message": "place",
+            "goal_index": 8
+          }
+        ],
+        "generation": {
+          "generated_tokens": 66,
+          "max_new_tokens": 128,
+          "token_limit_reached": false,
+          "eos_emitted": true
+        },
+        "clips_reached": false,
+        "original_execution_status": "error"
+      }
+    },
+    {
+      "run_id": "e4443dc1-2b8c-4c86-95c6-bd368a39cbd7",
+      "case_id": "COMP-007-C",
+      "repetition": 4,
+      "model": "qwen3b_clips",
+      "input": "Go to the office, then find Jules, then report your team name, then go to the pantry, then count the food.",
+      "diagnostic": {
+        "version": "composition-3b-goal-rejections-1.0-20261110",
+        "provenance": "offline_deterministic_validation_of_saved_output_not_human_review",
+        "root_stage": "goal_contract_validation",
+        "reason": "missing_kind",
+        "label": "Falta kind en count",
+        "json_object_extractable": true,
+        "runtime_message": "Invalid JSON",
+        "http_status": 422,
+        "extracted_goals": [
+          "go(office)",
+          "find(Jules, kind=person)",
+          "tell('your teams name')",
+          "go(pantry)",
+          "count(food)"
+        ],
+        "issues": [
+          {
+            "code": "missing_kind",
+            "message": "count",
+            "goal_index": 5
+          }
+        ],
+        "generation": {
+          "generated_tokens": 38,
+          "max_new_tokens": 128,
+          "token_limit_reached": false,
+          "eos_emitted": true
+        },
+        "clips_reached": false,
+        "original_execution_status": "error"
+      }
+    },
+    {
+      "run_id": "dfac1587-b706-482d-98bc-b2bc020afac1",
+      "case_id": "COMP-016-C",
+      "repetition": 3,
+      "model": "qwen3b_clips",
+      "input": "Go to the desk, then find the apple, then take the apple, then bring the apple to me, then go to the bookshelf, then find the toy, then take the toy, then drop the toy into the trash bin.",
+      "diagnostic": {
+        "version": "composition-3b-goal-rejections-1.0-20261110",
+        "provenance": "offline_deterministic_validation_of_saved_output_not_human_review",
+        "root_stage": "goal_contract_validation",
+        "reason": "unsupported_slots",
+        "label": "Argumento no admitido: into=",
+        "json_object_extractable": true,
+        "runtime_message": "Invalid JSON",
+        "http_status": 422,
+        "extracted_goals": [
+          "go(desk)",
+          "find(apple, kind=object)",
+          "take(apple)",
+          "deliver(apple, to=me)",
+          "go(bookshelf)",
+          "find(toy, kind=object)",
+          "take(toy)",
+          "place(toy, into=trash bin)"
+        ],
+        "issues": [
+          {
+            "code": "unsupported_slots",
+            "message": "into",
+            "goal_index": 8
+          },
+          {
+            "code": "missing_destination",
+            "message": "place",
+            "goal_index": 8
+          }
+        ],
+        "generation": {
+          "generated_tokens": 64,
+          "max_new_tokens": 128,
+          "token_limit_reached": false,
+          "eos_emitted": true
+        },
+        "clips_reached": false,
+        "original_execution_status": "error"
+      }
+    },
+    {
+      "run_id": "7b2fb9fb-c4a0-4da4-ba5d-027745f16ad3",
+      "case_id": "COMP-014-C",
+      "repetition": 2,
+      "model": "qwen3b_clips",
+      "input": "Go to the pantry, then find the banana, then take the banana, then drop the banana into the trash bin, then go to the kitchen table, then find the bowl, then take the bowl, then bring the bowl to me.",
+      "diagnostic": {
+        "version": "composition-3b-goal-rejections-1.0-20261110",
+        "provenance": "offline_deterministic_validation_of_saved_output_not_human_review",
+        "root_stage": "goal_contract_validation",
+        "reason": "unsupported_slots",
+        "label": "Argumento no admitido: into=",
+        "json_object_extractable": true,
+        "runtime_message": "Invalid JSON",
+        "http_status": 422,
+        "extracted_goals": [
+          "go(pantry)",
+          "find(banana, kind=object)",
+          "take(banana)",
+          "place(banana, into=trash bin)",
+          "go(kitchen table)",
+          "find(bowl, kind=object)",
+          "take(bowl)",
+          "deliver(bowl, to=me)"
+        ],
+        "issues": [
+          {
+            "code": "unsupported_slots",
+            "message": "into",
+            "goal_index": 4
+          },
+          {
+            "code": "missing_destination",
+            "message": "place",
+            "goal_index": 4
+          }
+        ],
+        "generation": {
+          "generated_tokens": 68,
+          "max_new_tokens": 128,
+          "token_limit_reached": false,
+          "eos_emitted": true
+        },
+        "clips_reached": false,
+        "original_execution_status": "error"
+      }
+    },
+    {
+      "run_id": "de9b9f63-df68-479b-86ce-5d01c9f2ca88",
+      "case_id": "COMP-010-C",
+      "repetition": 1,
+      "model": "qwen3b_clips",
+      "input": "Go to the office, then find Axel, then follow Axel to the bedroom, then go to the bookshelf, then count the toys.",
+      "diagnostic": {
+        "version": "composition-3b-goal-rejections-1.0-20261110",
+        "provenance": "offline_deterministic_validation_of_saved_output_not_human_review",
+        "root_stage": "goal_contract_validation",
+        "reason": "missing_kind",
+        "label": "Falta kind en count",
+        "json_object_extractable": true,
+        "runtime_message": "Invalid JSON",
+        "http_status": 422,
+        "extracted_goals": [
+          "go(office)",
+          "find(Axel, kind=person)",
+          "follow(Axel, to=bedroom)",
+          "go(bookshelf)",
+          "count(toys)"
+        ],
+        "issues": [
+          {
+            "code": "missing_kind",
+            "message": "count",
+            "goal_index": 5
+          }
+        ],
+        "generation": {
+          "generated_tokens": 43,
+          "max_new_tokens": 128,
+          "token_limit_reached": false,
+          "eos_emitted": true
+        },
+        "clips_reached": false,
+        "original_execution_status": "error"
+      }
+    },
+    {
+      "run_id": "ec9a890e-b6da-4bec-ac88-da5bcd3c81f9",
+      "case_id": "COMP-010-C",
+      "repetition": 5,
+      "model": "qwen3b_clips",
+      "input": "Go to the office, then find Axel, then follow Axel to the bedroom, then go to the bookshelf, then count the toys.",
+      "diagnostic": {
+        "version": "composition-3b-goal-rejections-1.0-20261110",
+        "provenance": "offline_deterministic_validation_of_saved_output_not_human_review",
+        "root_stage": "goal_contract_validation",
+        "reason": "missing_kind",
+        "label": "Falta kind en count",
+        "json_object_extractable": true,
+        "runtime_message": "Invalid JSON",
+        "http_status": 422,
+        "extracted_goals": [
+          "go(office)",
+          "find(Axel, kind=person)",
+          "follow(Axel, to=bedroom)",
+          "go(bookshelf)",
+          "count(toys)"
+        ],
+        "issues": [
+          {
+            "code": "missing_kind",
+            "message": "count",
+            "goal_index": 5
+          }
+        ],
+        "generation": {
+          "generated_tokens": 43,
+          "max_new_tokens": 128,
+          "token_limit_reached": false,
+          "eos_emitted": true
+        },
+        "clips_reached": false,
+        "original_execution_status": "error"
+      }
+    },
+    {
+      "run_id": "e7bc490d-9309-40a8-a961-7736b3656d37",
+      "case_id": "COMP-010-C",
+      "repetition": 2,
+      "model": "qwen3b_clips",
+      "input": "Go to the office, then find Axel, then follow Axel to the bedroom, then go to the bookshelf, then count the toys.",
+      "diagnostic": {
+        "version": "composition-3b-goal-rejections-1.0-20261110",
+        "provenance": "offline_deterministic_validation_of_saved_output_not_human_review",
+        "root_stage": "goal_contract_validation",
+        "reason": "missing_kind",
+        "label": "Falta kind en count",
+        "json_object_extractable": true,
+        "runtime_message": "Invalid JSON",
+        "http_status": 422,
+        "extracted_goals": [
+          "go(office)",
+          "find(Axel, kind=person)",
+          "follow(Axel, to=bedroom)",
+          "go(bookshelf)",
+          "count(toys)"
+        ],
+        "issues": [
+          {
+            "code": "missing_kind",
+            "message": "count",
+            "goal_index": 5
+          }
+        ],
+        "generation": {
+          "generated_tokens": 43,
+          "max_new_tokens": 128,
+          "token_limit_reached": false,
+          "eos_emitted": true
+        },
+        "clips_reached": false,
+        "original_execution_status": "error"
+      }
+    },
+    {
+      "run_id": "0afaebde-2975-4d32-968f-8b614dfc4a71",
+      "case_id": "COMP-007-C",
+      "repetition": 3,
+      "model": "qwen3b_clips",
+      "input": "Go to the office, then find Jules, then report your team name, then go to the pantry, then count the food.",
+      "diagnostic": {
+        "version": "composition-3b-goal-rejections-1.0-20261110",
+        "provenance": "offline_deterministic_validation_of_saved_output_not_human_review",
+        "root_stage": "goal_contract_validation",
+        "reason": "missing_kind",
+        "label": "Falta kind en count",
+        "json_object_extractable": true,
+        "runtime_message": "Invalid JSON",
+        "http_status": 422,
+        "extracted_goals": [
+          "go(office)",
+          "find(Jules, kind=person)",
+          "tell('your teams name')",
+          "go(pantry)",
+          "count(food)"
+        ],
+        "issues": [
+          {
+            "code": "missing_kind",
+            "message": "count",
+            "goal_index": 5
+          }
+        ],
+        "generation": {
+          "generated_tokens": 38,
+          "max_new_tokens": 128,
+          "token_limit_reached": false,
+          "eos_emitted": true
+        },
+        "clips_reached": false,
+        "original_execution_status": "error"
+      }
+    },
+    {
+      "run_id": "d0205cbe-b608-4735-8170-5d381f500a0a",
+      "case_id": "COMP-014-C",
+      "repetition": 5,
+      "model": "qwen3b_clips",
+      "input": "Go to the pantry, then find the banana, then take the banana, then drop the banana into the trash bin, then go to the kitchen table, then find the bowl, then take the bowl, then bring the bowl to me.",
+      "diagnostic": {
+        "version": "composition-3b-goal-rejections-1.0-20261110",
+        "provenance": "offline_deterministic_validation_of_saved_output_not_human_review",
+        "root_stage": "goal_contract_validation",
+        "reason": "unsupported_slots",
+        "label": "Argumento no admitido: into=",
+        "json_object_extractable": true,
+        "runtime_message": "Invalid JSON",
+        "http_status": 422,
+        "extracted_goals": [
+          "go(pantry)",
+          "find(banana, kind=object)",
+          "take(banana)",
+          "place(banana, into=trash bin)",
+          "go(kitchen table)",
+          "find(bowl, kind=object)",
+          "take(bowl)",
+          "deliver(bowl, to=me)"
+        ],
+        "issues": [
+          {
+            "code": "unsupported_slots",
+            "message": "into",
+            "goal_index": 4
+          },
+          {
+            "code": "missing_destination",
+            "message": "place",
+            "goal_index": 4
+          }
+        ],
+        "generation": {
+          "generated_tokens": 68,
+          "max_new_tokens": 128,
+          "token_limit_reached": false,
+          "eos_emitted": true
+        },
+        "clips_reached": false,
+        "original_execution_status": "error"
+      }
+    },
+    {
+      "run_id": "c8a7b275-3182-4e88-b0eb-b9722e8109ac",
+      "case_id": "COMP-018-C",
+      "repetition": 4,
+      "model": "qwen3b_clips",
+      "input": "Go to the desk, then find the orange, then take the orange, then drop the orange into the trash bin, then go to the kitchen table, then find the cup, then take the cup, then drop the cup into the trash bin.",
+      "diagnostic": {
+        "version": "composition-3b-goal-rejections-1.0-20261110",
+        "provenance": "offline_deterministic_validation_of_saved_output_not_human_review",
+        "root_stage": "goal_contract_validation",
+        "reason": "unsupported_slots",
+        "label": "Argumento no admitido: into=",
+        "json_object_extractable": true,
+        "runtime_message": "Invalid JSON",
+        "http_status": 422,
+        "extracted_goals": [
+          "go(desk)",
+          "find(orange, kind=object)",
+          "take(orange)",
+          "place(orange, into=trash bin)",
+          "go(kitchen table)",
+          "find(cup, kind=object)",
+          "take(cup)",
+          "place(cup, into=trash bin)"
+        ],
+        "issues": [
+          {
+            "code": "unsupported_slots",
+            "message": "into",
+            "goal_index": 4
+          },
+          {
+            "code": "missing_destination",
+            "message": "place",
+            "goal_index": 4
+          },
+          {
+            "code": "unsupported_slots",
+            "message": "into",
+            "goal_index": 8
+          },
+          {
+            "code": "missing_destination",
+            "message": "place",
+            "goal_index": 8
+          }
+        ],
+        "generation": {
+          "generated_tokens": 66,
+          "max_new_tokens": 128,
+          "token_limit_reached": false,
+          "eos_emitted": true
+        },
+        "clips_reached": false,
+        "original_execution_status": "error"
+      }
+    },
+    {
+      "run_id": "8cc0a786-6cd4-4b1f-b794-83ec74be177e",
+      "case_id": "COMP-025-C",
+      "repetition": 5,
+      "model": "qwen3b_clips",
+      "input": "Go to the office, then find the person, then learn and remember the person's name, then go to the instruction point, then report the name you learned, then go to the bookshelf, then count the toys.",
+      "diagnostic": {
+        "version": "composition-3b-goal-rejections-1.0-20261110",
+        "provenance": "offline_deterministic_validation_of_saved_output_not_human_review",
+        "root_stage": "goal_contract_validation",
+        "reason": "missing_kind",
+        "label": "Falta kind en count",
+        "json_object_extractable": true,
+        "runtime_message": "Invalid JSON",
+        "http_status": 422,
+        "extracted_goals": [
+          "go(office)",
+          "find(person, kind=person)",
+          "save(name)",
+          "go(inspection point)",
+          "tell(name)",
+          "go(bookshelf)",
+          "count(toys)"
+        ],
+        "issues": [
+          {
+            "code": "missing_kind",
+            "message": "count",
+            "goal_index": 7
+          }
+        ],
+        "generation": {
+          "generated_tokens": 44,
+          "max_new_tokens": 128,
+          "token_limit_reached": false,
+          "eos_emitted": true
+        },
+        "clips_reached": false,
+        "original_execution_status": "error"
+      }
+    },
+    {
+      "run_id": "5f21300a-05b9-4a13-871e-16b1b4f1fb6e",
+      "case_id": "COMP-025-C",
+      "repetition": 3,
+      "model": "qwen3b_clips",
+      "input": "Go to the office, then find the person, then learn and remember the person's name, then go to the instruction point, then report the name you learned, then go to the bookshelf, then count the toys.",
+      "diagnostic": {
+        "version": "composition-3b-goal-rejections-1.0-20261110",
+        "provenance": "offline_deterministic_validation_of_saved_output_not_human_review",
+        "root_stage": "goal_contract_validation",
+        "reason": "missing_kind",
+        "label": "Falta kind en count",
+        "json_object_extractable": true,
+        "runtime_message": "Invalid JSON",
+        "http_status": 422,
+        "extracted_goals": [
+          "go(office)",
+          "find(person, kind=person)",
+          "save(name)",
+          "go(inspection point)",
+          "tell(name)",
+          "go(bookshelf)",
+          "count(toys)"
+        ],
+        "issues": [
+          {
+            "code": "missing_kind",
+            "message": "count",
+            "goal_index": 7
+          }
+        ],
+        "generation": {
+          "generated_tokens": 44,
+          "max_new_tokens": 128,
+          "token_limit_reached": false,
+          "eos_emitted": true
+        },
+        "clips_reached": false,
+        "original_execution_status": "error"
+      }
+    },
+    {
+      "run_id": "fcb3529e-5d13-4ada-87ca-98698988d0de",
+      "case_id": "COMP-025-C",
+      "repetition": 4,
+      "model": "qwen3b_clips",
+      "input": "Go to the office, then find the person, then learn and remember the person's name, then go to the instruction point, then report the name you learned, then go to the bookshelf, then count the toys.",
+      "diagnostic": {
+        "version": "composition-3b-goal-rejections-1.0-20261110",
+        "provenance": "offline_deterministic_validation_of_saved_output_not_human_review",
+        "root_stage": "goal_contract_validation",
+        "reason": "missing_kind",
+        "label": "Falta kind en count",
+        "json_object_extractable": true,
+        "runtime_message": "Invalid JSON",
+        "http_status": 422,
+        "extracted_goals": [
+          "go(office)",
+          "find(person, kind=person)",
+          "save(name)",
+          "go(inspection point)",
+          "tell(name)",
+          "go(bookshelf)",
+          "count(toys)"
+        ],
+        "issues": [
+          {
+            "code": "missing_kind",
+            "message": "count",
+            "goal_index": 7
+          }
+        ],
+        "generation": {
+          "generated_tokens": 44,
+          "max_new_tokens": 128,
+          "token_limit_reached": false,
+          "eos_emitted": true
+        },
+        "clips_reached": false,
+        "original_execution_status": "error"
+      }
+    },
+    {
+      "run_id": "f166483a-44a5-47e6-9929-d3b55e1ba243",
+      "case_id": "COMP-014-C",
+      "repetition": 4,
+      "model": "qwen3b_clips",
+      "input": "Go to the pantry, then find the banana, then take the banana, then drop the banana into the trash bin, then go to the kitchen table, then find the bowl, then take the bowl, then bring the bowl to me.",
+      "diagnostic": {
+        "version": "composition-3b-goal-rejections-1.0-20261110",
+        "provenance": "offline_deterministic_validation_of_saved_output_not_human_review",
+        "root_stage": "goal_contract_validation",
+        "reason": "unsupported_slots",
+        "label": "Argumento no admitido: into=",
+        "json_object_extractable": true,
+        "runtime_message": "Invalid JSON",
+        "http_status": 422,
+        "extracted_goals": [
+          "go(pantry)",
+          "find(banana, kind=object)",
+          "take(banana)",
+          "place(banana, into=trash bin)",
+          "go(kitchen table)",
+          "find(bowl, kind=object)",
+          "take(bowl)",
+          "deliver(bowl, to=me)"
+        ],
+        "issues": [
+          {
+            "code": "unsupported_slots",
+            "message": "into",
+            "goal_index": 4
+          },
+          {
+            "code": "missing_destination",
+            "message": "place",
+            "goal_index": 4
+          }
+        ],
+        "generation": {
+          "generated_tokens": 68,
+          "max_new_tokens": 128,
+          "token_limit_reached": false,
+          "eos_emitted": true
+        },
+        "clips_reached": false,
+        "original_execution_status": "error"
+      }
+    },
+    {
+      "run_id": "17e1ff6f-f05f-45f9-b75b-7c6e516f69aa",
+      "case_id": "COMP-014-C",
+      "repetition": 1,
+      "model": "qwen3b_clips",
+      "input": "Go to the pantry, then find the banana, then take the banana, then drop the banana into the trash bin, then go to the kitchen table, then find the bowl, then take the bowl, then bring the bowl to me.",
+      "diagnostic": {
+        "version": "composition-3b-goal-rejections-1.0-20261110",
+        "provenance": "offline_deterministic_validation_of_saved_output_not_human_review",
+        "root_stage": "goal_contract_validation",
+        "reason": "unsupported_slots",
+        "label": "Argumento no admitido: into=",
+        "json_object_extractable": true,
+        "runtime_message": "Invalid JSON",
+        "http_status": 422,
+        "extracted_goals": [
+          "go(pantry)",
+          "find(banana, kind=object)",
+          "take(banana)",
+          "place(banana, into=trash bin)",
+          "go(kitchen table)",
+          "find(bowl, kind=object)",
+          "take(bowl)",
+          "deliver(bowl, to=me)"
+        ],
+        "issues": [
+          {
+            "code": "unsupported_slots",
+            "message": "into",
+            "goal_index": 4
+          },
+          {
+            "code": "missing_destination",
+            "message": "place",
+            "goal_index": 4
+          }
+        ],
+        "generation": {
+          "generated_tokens": 68,
+          "max_new_tokens": 128,
+          "token_limit_reached": false,
+          "eos_emitted": true
+        },
+        "clips_reached": false,
+        "original_execution_status": "error"
+      }
+    },
+    {
+      "run_id": "f25e1498-f5f5-4a44-a0ae-d84ae8c061e5",
+      "case_id": "COMP-014-C",
+      "repetition": 3,
+      "model": "qwen3b_clips",
+      "input": "Go to the pantry, then find the banana, then take the banana, then drop the banana into the trash bin, then go to the kitchen table, then find the bowl, then take the bowl, then bring the bowl to me.",
+      "diagnostic": {
+        "version": "composition-3b-goal-rejections-1.0-20261110",
+        "provenance": "offline_deterministic_validation_of_saved_output_not_human_review",
+        "root_stage": "goal_contract_validation",
+        "reason": "unsupported_slots",
+        "label": "Argumento no admitido: into=",
+        "json_object_extractable": true,
+        "runtime_message": "Invalid JSON",
+        "http_status": 422,
+        "extracted_goals": [
+          "go(pantry)",
+          "find(banana, kind=object)",
+          "take(banana)",
+          "place(banana, into=trash bin)",
+          "go(kitchen table)",
+          "find(bowl, kind=object)",
+          "take(bowl)",
+          "deliver(bowl, to=me)"
+        ],
+        "issues": [
+          {
+            "code": "unsupported_slots",
+            "message": "into",
+            "goal_index": 4
+          },
+          {
+            "code": "missing_destination",
+            "message": "place",
+            "goal_index": 4
+          }
+        ],
+        "generation": {
+          "generated_tokens": 68,
+          "max_new_tokens": 128,
+          "token_limit_reached": false,
+          "eos_emitted": true
+        },
+        "clips_reached": false,
+        "original_execution_status": "error"
+      }
+    },
+    {
+      "run_id": "afb0fad7-ca8e-4936-9780-17670db234ad",
+      "case_id": "COMP-016-C",
+      "repetition": 1,
+      "model": "qwen3b_clips",
+      "input": "Go to the desk, then find the apple, then take the apple, then bring the apple to me, then go to the bookshelf, then find the toy, then take the toy, then drop the toy into the trash bin.",
+      "diagnostic": {
+        "version": "composition-3b-goal-rejections-1.0-20261110",
+        "provenance": "offline_deterministic_validation_of_saved_output_not_human_review",
+        "root_stage": "goal_contract_validation",
+        "reason": "unsupported_slots",
+        "label": "Argumento no admitido: into=",
+        "json_object_extractable": true,
+        "runtime_message": "Invalid JSON",
+        "http_status": 422,
+        "extracted_goals": [
+          "go(desk)",
+          "find(apple, kind=object)",
+          "take(apple)",
+          "deliver(apple, to=me)",
+          "go(bookshelf)",
+          "find(toy, kind=object)",
+          "take(toy)",
+          "place(toy, into=trash bin)"
+        ],
+        "issues": [
+          {
+            "code": "unsupported_slots",
+            "message": "into",
+            "goal_index": 8
+          },
+          {
+            "code": "missing_destination",
+            "message": "place",
+            "goal_index": 8
+          }
+        ],
+        "generation": {
+          "generated_tokens": 64,
+          "max_new_tokens": 128,
+          "token_limit_reached": false,
+          "eos_emitted": true
+        },
+        "clips_reached": false,
+        "original_execution_status": "error"
+      }
+    },
+    {
+      "run_id": "dc3fe4e5-7223-4b8f-b328-7c472c5afee9",
+      "case_id": "COMP-025-C",
+      "repetition": 2,
+      "model": "qwen3b_clips",
+      "input": "Go to the office, then find the person, then learn and remember the person's name, then go to the instruction point, then report the name you learned, then go to the bookshelf, then count the toys.",
+      "diagnostic": {
+        "version": "composition-3b-goal-rejections-1.0-20261110",
+        "provenance": "offline_deterministic_validation_of_saved_output_not_human_review",
+        "root_stage": "goal_contract_validation",
+        "reason": "missing_kind",
+        "label": "Falta kind en count",
+        "json_object_extractable": true,
+        "runtime_message": "Invalid JSON",
+        "http_status": 422,
+        "extracted_goals": [
+          "go(office)",
+          "find(person, kind=person)",
+          "save(name)",
+          "go(inspection point)",
+          "tell(name)",
+          "go(bookshelf)",
+          "count(toys)"
+        ],
+        "issues": [
+          {
+            "code": "missing_kind",
+            "message": "count",
+            "goal_index": 7
+          }
+        ],
+        "generation": {
+          "generated_tokens": 44,
+          "max_new_tokens": 128,
+          "token_limit_reached": false,
+          "eos_emitted": true
+        },
+        "clips_reached": false,
+        "original_execution_status": "error"
+      }
+    },
+    {
+      "run_id": "8f580817-80f2-464b-a3b8-64448fe87ccc",
+      "case_id": "COMP-007-C",
+      "repetition": 2,
+      "model": "qwen3b_clips",
+      "input": "Go to the office, then find Jules, then report your team name, then go to the pantry, then count the food.",
+      "diagnostic": {
+        "version": "composition-3b-goal-rejections-1.0-20261110",
+        "provenance": "offline_deterministic_validation_of_saved_output_not_human_review",
+        "root_stage": "goal_contract_validation",
+        "reason": "missing_kind",
+        "label": "Falta kind en count",
+        "json_object_extractable": true,
+        "runtime_message": "Invalid JSON",
+        "http_status": 422,
+        "extracted_goals": [
+          "go(office)",
+          "find(Jules, kind=person)",
+          "tell('your teams name')",
+          "go(pantry)",
+          "count(food)"
+        ],
+        "issues": [
+          {
+            "code": "missing_kind",
+            "message": "count",
+            "goal_index": 5
+          }
+        ],
+        "generation": {
+          "generated_tokens": 38,
+          "max_new_tokens": 128,
+          "token_limit_reached": false,
+          "eos_emitted": true
+        },
+        "clips_reached": false,
+        "original_execution_status": "error"
+      }
+    },
+    {
+      "run_id": "8332dcf9-25ad-434d-82ef-a920adfa4dd3",
+      "case_id": "COMP-007-C",
+      "repetition": 5,
+      "model": "qwen3b_clips",
+      "input": "Go to the office, then find Jules, then report your team name, then go to the pantry, then count the food.",
+      "diagnostic": {
+        "version": "composition-3b-goal-rejections-1.0-20261110",
+        "provenance": "offline_deterministic_validation_of_saved_output_not_human_review",
+        "root_stage": "goal_contract_validation",
+        "reason": "missing_kind",
+        "label": "Falta kind en count",
+        "json_object_extractable": true,
+        "runtime_message": "Invalid JSON",
+        "http_status": 422,
+        "extracted_goals": [
+          "go(office)",
+          "find(Jules, kind=person)",
+          "tell('your teams name')",
+          "go(pantry)",
+          "count(food)"
+        ],
+        "issues": [
+          {
+            "code": "missing_kind",
+            "message": "count",
+            "goal_index": 5
+          }
+        ],
+        "generation": {
+          "generated_tokens": 38,
+          "max_new_tokens": 128,
+          "token_limit_reached": false,
+          "eos_emitted": true
+        },
+        "clips_reached": false,
+        "original_execution_status": "error"
+      }
+    },
+    {
+      "run_id": "7d7ae026-4cda-45ec-934a-62393ec0c919",
+      "case_id": "COMP-018-C",
+      "repetition": 1,
+      "model": "qwen3b_clips",
+      "input": "Go to the desk, then find the orange, then take the orange, then drop the orange into the trash bin, then go to the kitchen table, then find the cup, then take the cup, then drop the cup into the trash bin.",
+      "diagnostic": {
+        "version": "composition-3b-goal-rejections-1.0-20261110",
+        "provenance": "offline_deterministic_validation_of_saved_output_not_human_review",
+        "root_stage": "goal_contract_validation",
+        "reason": "unsupported_slots",
+        "label": "Argumento no admitido: into=",
+        "json_object_extractable": true,
+        "runtime_message": "Invalid JSON",
+        "http_status": 422,
+        "extracted_goals": [
+          "go(desk)",
+          "find(orange, kind=object)",
+          "take(orange)",
+          "place(orange, into=trash bin)",
+          "go(kitchen table)",
+          "find(cup, kind=object)",
+          "take(cup)",
+          "place(cup, into=trash bin)"
+        ],
+        "issues": [
+          {
+            "code": "unsupported_slots",
+            "message": "into",
+            "goal_index": 4
+          },
+          {
+            "code": "missing_destination",
+            "message": "place",
+            "goal_index": 4
+          },
+          {
+            "code": "unsupported_slots",
+            "message": "into",
+            "goal_index": 8
+          },
+          {
+            "code": "missing_destination",
+            "message": "place",
+            "goal_index": 8
+          }
+        ],
+        "generation": {
+          "generated_tokens": 66,
+          "max_new_tokens": 128,
+          "token_limit_reached": false,
+          "eos_emitted": true
+        },
+        "clips_reached": false,
+        "original_execution_status": "error"
+      }
+    },
+    {
+      "run_id": "ba503fc4-d919-402d-9aa7-6bd55f4631c5",
+      "case_id": "COMP-010-C",
+      "repetition": 3,
+      "model": "qwen3b_clips",
+      "input": "Go to the office, then find Axel, then follow Axel to the bedroom, then go to the bookshelf, then count the toys.",
+      "diagnostic": {
+        "version": "composition-3b-goal-rejections-1.0-20261110",
+        "provenance": "offline_deterministic_validation_of_saved_output_not_human_review",
+        "root_stage": "goal_contract_validation",
+        "reason": "missing_kind",
+        "label": "Falta kind en count",
+        "json_object_extractable": true,
+        "runtime_message": "Invalid JSON",
+        "http_status": 422,
+        "extracted_goals": [
+          "go(office)",
+          "find(Axel, kind=person)",
+          "follow(Axel, to=bedroom)",
+          "go(bookshelf)",
+          "count(toys)"
+        ],
+        "issues": [
+          {
+            "code": "missing_kind",
+            "message": "count",
+            "goal_index": 5
+          }
+        ],
+        "generation": {
+          "generated_tokens": 43,
+          "max_new_tokens": 128,
+          "token_limit_reached": false,
+          "eos_emitted": true
+        },
+        "clips_reached": false,
+        "original_execution_status": "error"
+      }
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+﻿model,completed_5_of_5,orders,three_formulations_completed,scenario_rounds,completed_15_of_15,scenarios,note
+qwen3b_clips,169,180,255,300,51,60,Solo continuidad técnica; no robustez de cumplimiento semántico
+qwen7b_clips,180,180,300,300,60,60,Solo continuidad técnica; no robustez de cumplimiento semántico
+gpt_direct,180,180,300,300,60,60,Solo continuidad técnica; no robustez de cumplimiento semántico

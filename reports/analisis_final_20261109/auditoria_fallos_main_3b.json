@@ -1,0 +1,2124 @@
+{
+  "version": "main-3b-goal-rejections-1.0-20261110",
+  "attempts": 55,
+  "orders": 11,
+  "scope": "Solo rechazos HTTP 422 de Qwen 3B en el bloque principal",
+  "original_results_and_evaluations_modified": false,
+  "failures": [
+    {
+      "run_id": "ab49ec41-0b15-4f77-bd29-7d04f79ba692",
+      "case_id": "MAIN-046-L",
+      "repetition": 1,
+      "model": "qwen3b_clips",
+      "input": "Head to the bedroom, then locate the waving person, then walk behind the person you found.",
+      "diagnostic": {
+        "version": "main-3b-goal-rejections-1.0-20261110",
+        "provenance": "offline_deterministic_validation_of_saved_output_not_human_review",
+        "root_stage": "goal_contract_validation",
+        "reason": "unsupported_goal",
+        "label": "Goal fuera del catálogo: walk",
+        "json_object_extractable": true,
+        "runtime_message": "Invalid JSON",
+        "http_status": 422,
+        "extracted_goals": [
+          "go(bedroom)",
+          "find(person, kind=person, gesture='waving person')",
+          "walk(behind, person)"
+        ],
+        "issues": [
+          {
+            "code": "unsupported_goal",
+            "message": "walk",
+            "goal_index": 3
+          }
+        ],
+        "generation": {
+          "generated_tokens": 36,
+          "max_new_tokens": 128,
+          "token_limit_reached": false,
+          "eos_emitted": true
+        },
+        "clips_reached": false,
+        "original_execution_status": "error"
+      }
+    },
+    {
+      "run_id": "099223a5-f2e8-4aea-82fb-a9897123c56e",
+      "case_id": "MAIN-024-S",
+      "repetition": 4,
+      "model": "qwen3b_clips",
+      "input": "After going to the pantry, find the banana, then take the banana, then drop the banana into the trash bin.",
+      "diagnostic": {
+        "version": "main-3b-goal-rejections-1.0-20261110",
+        "provenance": "offline_deterministic_validation_of_saved_output_not_human_review",
+        "root_stage": "goal_contract_validation",
+        "reason": "unsupported_slots",
+        "label": "Argumento no admitido: into=",
+        "json_object_extractable": true,
+        "runtime_message": "Invalid JSON",
+        "http_status": 422,
+        "extracted_goals": [
+          "go(pantry)",
+          "find(banana, kind=object)",
+          "take(banana)",
+          "place(banana, into=trash bin)"
+        ],
+        "issues": [
+          {
+            "code": "unsupported_slots",
+            "message": "into",
+            "goal_index": 4
+          },
+          {
+            "code": "missing_destination",
+            "message": "place",
+            "goal_index": 4
+          }
+        ],
+        "generation": {
+          "generated_tokens": 39,
+          "max_new_tokens": 128,
+          "token_limit_reached": false,
+          "eos_emitted": true
+        },
+        "clips_reached": false,
+        "original_execution_status": "error"
+      }
+    },
+    {
+      "run_id": "9b0a053d-a28c-4ee8-bd9d-8e61f123bad7",
+      "case_id": "MAIN-048-L",
+      "repetition": 1,
+      "model": "qwen3b_clips",
+      "input": "Head to the kitchen, then locate the standing person, then walk behind the person you found.",
+      "diagnostic": {
+        "version": "main-3b-goal-rejections-1.0-20261110",
+        "provenance": "offline_deterministic_validation_of_saved_output_not_human_review",
+        "root_stage": "goal_contract_validation",
+        "reason": "unsupported_goal",
+        "label": "Goal fuera del catálogo: walk",
+        "json_object_extractable": true,
+        "runtime_message": "Invalid JSON",
+        "http_status": 422,
+        "extracted_goals": [
+          "go(kitchen)",
+          "find(person, kind=person, pose='standing person')",
+          "walk(behind, person)"
+        ],
+        "issues": [
+          {
+            "code": "unsupported_goal",
+            "message": "walk",
+            "goal_index": 3
+          }
+        ],
+        "generation": {
+          "generated_tokens": 34,
+          "max_new_tokens": 128,
+          "token_limit_reached": false,
+          "eos_emitted": true
+        },
+        "clips_reached": false,
+        "original_execution_status": "error"
+      }
+    },
+    {
+      "run_id": "6d168a8b-1268-43ad-8f61-b866e6b2d71a",
+      "case_id": "MAIN-056-C",
+      "repetition": 5,
+      "model": "qwen3b_clips",
+      "input": "Go to the cabinet, then count the drinks.",
+      "diagnostic": {
+        "version": "main-3b-goal-rejections-1.0-20261110",
+        "provenance": "offline_deterministic_validation_of_saved_output_not_human_review",
+        "root_stage": "goal_contract_validation",
+        "reason": "missing_kind",
+        "label": "Falta kind en count",
+        "json_object_extractable": true,
+        "runtime_message": "Invalid JSON",
+        "http_status": 422,
+        "extracted_goals": [
+          "go(cabinet)",
+          "count(drinks)"
+        ],
+        "issues": [
+          {
+            "code": "missing_kind",
+            "message": "count",
+            "goal_index": 2
+          }
+        ],
+        "generation": {
+          "generated_tokens": 17,
+          "max_new_tokens": 128,
+          "token_limit_reached": false,
+          "eos_emitted": true
+        },
+        "clips_reached": false,
+        "original_execution_status": "error"
+      }
+    },
+    {
+      "run_id": "ba46c31e-3ee7-4508-940f-20d189b7d230",
+      "case_id": "MAIN-046-L",
+      "repetition": 3,
+      "model": "qwen3b_clips",
+      "input": "Head to the bedroom, then locate the waving person, then walk behind the person you found.",
+      "diagnostic": {
+        "version": "main-3b-goal-rejections-1.0-20261110",
+        "provenance": "offline_deterministic_validation_of_saved_output_not_human_review",
+        "root_stage": "goal_contract_validation",
+        "reason": "unsupported_goal",
+        "label": "Goal fuera del catálogo: walk",
+        "json_object_extractable": true,
+        "runtime_message": "Invalid JSON",
+        "http_status": 422,
+        "extracted_goals": [
+          "go(bedroom)",
+          "find(person, kind=person, gesture='waving person')",
+          "walk(behind, person)"
+        ],
+        "issues": [
+          {
+            "code": "unsupported_goal",
+            "message": "walk",
+            "goal_index": 3
+          }
+        ],
+        "generation": {
+          "generated_tokens": 36,
+          "max_new_tokens": 128,
+          "token_limit_reached": false,
+          "eos_emitted": true
+        },
+        "clips_reached": false,
+        "original_execution_status": "error"
+      }
+    },
+    {
+      "run_id": "cc26f80b-e707-474a-86c7-c640db86a330",
+      "case_id": "MAIN-024-S",
+      "repetition": 5,
+      "model": "qwen3b_clips",
+      "input": "After going to the pantry, find the banana, then take the banana, then drop the banana into the trash bin.",
+      "diagnostic": {
+        "version": "main-3b-goal-rejections-1.0-20261110",
+        "provenance": "offline_deterministic_validation_of_saved_output_not_human_review",
+        "root_stage": "goal_contract_validation",
+        "reason": "unsupported_slots",
+        "label": "Argumento no admitido: into=",
+        "json_object_extractable": true,
+        "runtime_message": "Invalid JSON",
+        "http_status": 422,
+        "extracted_goals": [
+          "go(pantry)",
+          "find(banana, kind=object)",
+          "take(banana)",
+          "place(banana, into=trash bin)"
+        ],
+        "issues": [
+          {
+            "code": "unsupported_slots",
+            "message": "into",
+            "goal_index": 4
+          },
+          {
+            "code": "missing_destination",
+            "message": "place",
+            "goal_index": 4
+          }
+        ],
+        "generation": {
+          "generated_tokens": 39,
+          "max_new_tokens": 128,
+          "token_limit_reached": false,
+          "eos_emitted": true
+        },
+        "clips_reached": false,
+        "original_execution_status": "error"
+      }
+    },
+    {
+      "run_id": "d86ee1b3-6526-4923-9286-d9ab91aacb06",
+      "case_id": "MAIN-024-S",
+      "repetition": 1,
+      "model": "qwen3b_clips",
+      "input": "After going to the pantry, find the banana, then take the banana, then drop the banana into the trash bin.",
+      "diagnostic": {
+        "version": "main-3b-goal-rejections-1.0-20261110",
+        "provenance": "offline_deterministic_validation_of_saved_output_not_human_review",
+        "root_stage": "goal_contract_validation",
+        "reason": "unsupported_slots",
+        "label": "Argumento no admitido: into=",
+        "json_object_extractable": true,
+        "runtime_message": "Invalid JSON",
+        "http_status": 422,
+        "extracted_goals": [
+          "go(pantry)",
+          "find(banana, kind=object)",
+          "take(banana)",
+          "place(banana, into=trash bin)"
+        ],
+        "issues": [
+          {
+            "code": "unsupported_slots",
+            "message": "into",
+            "goal_index": 4
+          },
+          {
+            "code": "missing_destination",
+            "message": "place",
+            "goal_index": 4
+          }
+        ],
+        "generation": {
+          "generated_tokens": 39,
+          "max_new_tokens": 128,
+          "token_limit_reached": false,
+          "eos_emitted": true
+        },
+        "clips_reached": false,
+        "original_execution_status": "error"
+      }
+    },
+    {
+      "run_id": "522463c5-72ea-4015-8bc5-a3fefbe5492e",
+      "case_id": "MAIN-024-C",
+      "repetition": 3,
+      "model": "qwen3b_clips",
+      "input": "Go to the pantry, then find the banana, then take the banana, then drop the banana into the trash bin.",
+      "diagnostic": {
+        "version": "main-3b-goal-rejections-1.0-20261110",
+        "provenance": "offline_deterministic_validation_of_saved_output_not_human_review",
+        "root_stage": "goal_contract_validation",
+        "reason": "unsupported_slots",
+        "label": "Argumento no admitido: into=",
+        "json_object_extractable": true,
+        "runtime_message": "Invalid JSON",
+        "http_status": 422,
+        "extracted_goals": [
+          "go(pantry)",
+          "find(banana, kind=object)",
+          "take(banana)",
+          "place(banana, into=trash bin)"
+        ],
+        "issues": [
+          {
+            "code": "unsupported_slots",
+            "message": "into",
+            "goal_index": 4
+          },
+          {
+            "code": "missing_destination",
+            "message": "place",
+            "goal_index": 4
+          }
+        ],
+        "generation": {
+          "generated_tokens": 39,
+          "max_new_tokens": 128,
+          "token_limit_reached": false,
+          "eos_emitted": true
+        },
+        "clips_reached": false,
+        "original_execution_status": "error"
+      }
+    },
+    {
+      "run_id": "7f554a56-ed8d-4abe-8e19-c783745ff6d2",
+      "case_id": "MAIN-043-L",
+      "repetition": 2,
+      "model": "qwen3b_clips",
+      "input": "Head to the desk, then locate Paris, then walk behind Paris to the bedroom.",
+      "diagnostic": {
+        "version": "main-3b-goal-rejections-1.0-20261110",
+        "provenance": "offline_deterministic_validation_of_saved_output_not_human_review",
+        "root_stage": "goal_contract_validation",
+        "reason": "unsupported_goal",
+        "label": "Goal fuera del catálogo: walk",
+        "json_object_extractable": true,
+        "runtime_message": "Invalid JSON",
+        "http_status": 422,
+        "extracted_goals": [
+          "go(desk)",
+          "find(Paris, kind=person)",
+          "go(bedroom)",
+          "walk(behind, Paris)"
+        ],
+        "issues": [
+          {
+            "code": "unsupported_goal",
+            "message": "walk",
+            "goal_index": 4
+          }
+        ],
+        "generation": {
+          "generated_tokens": 35,
+          "max_new_tokens": 128,
+          "token_limit_reached": false,
+          "eos_emitted": true
+        },
+        "clips_reached": false,
+        "original_execution_status": "error"
+      }
+    },
+    {
+      "run_id": "2dff33fb-efbc-41f9-b246-27363cd4413a",
+      "case_id": "MAIN-043-L",
+      "repetition": 3,
+      "model": "qwen3b_clips",
+      "input": "Head to the desk, then locate Paris, then walk behind Paris to the bedroom.",
+      "diagnostic": {
+        "version": "main-3b-goal-rejections-1.0-20261110",
+        "provenance": "offline_deterministic_validation_of_saved_output_not_human_review",
+        "root_stage": "goal_contract_validation",
+        "reason": "unsupported_goal",
+        "label": "Goal fuera del catálogo: walk",
+        "json_object_extractable": true,
+        "runtime_message": "Invalid JSON",
+        "http_status": 422,
+        "extracted_goals": [
+          "go(desk)",
+          "find(Paris, kind=person)",
+          "go(bedroom)",
+          "walk(behind, Paris)"
+        ],
+        "issues": [
+          {
+            "code": "unsupported_goal",
+            "message": "walk",
+            "goal_index": 4
+          }
+        ],
+        "generation": {
+          "generated_tokens": 35,
+          "max_new_tokens": 128,
+          "token_limit_reached": false,
+          "eos_emitted": true
+        },
+        "clips_reached": false,
+        "original_execution_status": "error"
+      }
+    },
+    {
+      "run_id": "2f4e36ce-e886-45de-aae8-333462293b7a",
+      "case_id": "MAIN-047-L",
+      "repetition": 1,
+      "model": "qwen3b_clips",
+      "input": "Head to the living room, then locate the sitting person, then walk behind the person you found.",
+      "diagnostic": {
+        "version": "main-3b-goal-rejections-1.0-20261110",
+        "provenance": "offline_deterministic_validation_of_saved_output_not_human_review",
+        "root_stage": "goal_contract_validation",
+        "reason": "unsupported_goal",
+        "label": "Goal fuera del catálogo: walk",
+        "json_object_extractable": true,
+        "runtime_message": "Invalid JSON",
+        "http_status": 422,
+        "extracted_goals": [
+          "go(living room)",
+          "find(person, kind=person, pose='sitting person')",
+          "walk(behind, person)"
+        ],
+        "issues": [
+          {
+            "code": "unsupported_goal",
+            "message": "walk",
+            "goal_index": 3
+          }
+        ],
+        "generation": {
+          "generated_tokens": 36,
+          "max_new_tokens": 128,
+          "token_limit_reached": false,
+          "eos_emitted": true
+        },
+        "clips_reached": false,
+        "original_execution_status": "error"
+      }
+    },
+    {
+      "run_id": "088dc1e1-591f-42e8-95d9-6f2094a92ce0",
+      "case_id": "MAIN-024-S",
+      "repetition": 3,
+      "model": "qwen3b_clips",
+      "input": "After going to the pantry, find the banana, then take the banana, then drop the banana into the trash bin.",
+      "diagnostic": {
+        "version": "main-3b-goal-rejections-1.0-20261110",
+        "provenance": "offline_deterministic_validation_of_saved_output_not_human_review",
+        "root_stage": "goal_contract_validation",
+        "reason": "unsupported_slots",
+        "label": "Argumento no admitido: into=",
+        "json_object_extractable": true,
+        "runtime_message": "Invalid JSON",
+        "http_status": 422,
+        "extracted_goals": [
+          "go(pantry)",
+          "find(banana, kind=object)",
+          "take(banana)",
+          "place(banana, into=trash bin)"
+        ],
+        "issues": [
+          {
+            "code": "unsupported_slots",
+            "message": "into",
+            "goal_index": 4
+          },
+          {
+            "code": "missing_destination",
+            "message": "place",
+            "goal_index": 4
+          }
+        ],
+        "generation": {
+          "generated_tokens": 39,
+          "max_new_tokens": 128,
+          "token_limit_reached": false,
+          "eos_emitted": true
+        },
+        "clips_reached": false,
+        "original_execution_status": "error"
+      }
+    },
+    {
+      "run_id": "035352ba-9157-4748-873c-e10b7e786d64",
+      "case_id": "MAIN-047-L",
+      "repetition": 5,
+      "model": "qwen3b_clips",
+      "input": "Head to the living room, then locate the sitting person, then walk behind the person you found.",
+      "diagnostic": {
+        "version": "main-3b-goal-rejections-1.0-20261110",
+        "provenance": "offline_deterministic_validation_of_saved_output_not_human_review",
+        "root_stage": "goal_contract_validation",
+        "reason": "unsupported_goal",
+        "label": "Goal fuera del catálogo: walk",
+        "json_object_extractable": true,
+        "runtime_message": "Invalid JSON",
+        "http_status": 422,
+        "extracted_goals": [
+          "go(living room)",
+          "find(person, kind=person, pose='sitting person')",
+          "walk(behind, person)"
+        ],
+        "issues": [
+          {
+            "code": "unsupported_goal",
+            "message": "walk",
+            "goal_index": 3
+          }
+        ],
+        "generation": {
+          "generated_tokens": 36,
+          "max_new_tokens": 128,
+          "token_limit_reached": false,
+          "eos_emitted": true
+        },
+        "clips_reached": false,
+        "original_execution_status": "error"
+      }
+    },
+    {
+      "run_id": "0ab8fef9-10ac-43e6-94c1-96029f98f037",
+      "case_id": "MAIN-056-C",
+      "repetition": 2,
+      "model": "qwen3b_clips",
+      "input": "Go to the cabinet, then count the drinks.",
+      "diagnostic": {
+        "version": "main-3b-goal-rejections-1.0-20261110",
+        "provenance": "offline_deterministic_validation_of_saved_output_not_human_review",
+        "root_stage": "goal_contract_validation",
+        "reason": "missing_kind",
+        "label": "Falta kind en count",
+        "json_object_extractable": true,
+        "runtime_message": "Invalid JSON",
+        "http_status": 422,
+        "extracted_goals": [
+          "go(cabinet)",
+          "count(drinks)"
+        ],
+        "issues": [
+          {
+            "code": "missing_kind",
+            "message": "count",
+            "goal_index": 2
+          }
+        ],
+        "generation": {
+          "generated_tokens": 17,
+          "max_new_tokens": 128,
+          "token_limit_reached": false,
+          "eos_emitted": true
+        },
+        "clips_reached": false,
+        "original_execution_status": "error"
+      }
+    },
+    {
+      "run_id": "c3205925-18a5-41bf-974b-2a25d4a2b854",
+      "case_id": "MAIN-023-C",
+      "repetition": 1,
+      "model": "qwen3b_clips",
+      "input": "Go to the desk, then find the apple, then take the apple, then drop the apple into the trash bin.",
+      "diagnostic": {
+        "version": "main-3b-goal-rejections-1.0-20261110",
+        "provenance": "offline_deterministic_validation_of_saved_output_not_human_review",
+        "root_stage": "goal_contract_validation",
+        "reason": "unsupported_slots",
+        "label": "Argumento no admitido: into=",
+        "json_object_extractable": true,
+        "runtime_message": "Invalid JSON",
+        "http_status": 422,
+        "extracted_goals": [
+          "go(desk)",
+          "find(apple, kind=object)",
+          "take(apple)",
+          "place(apple, into=trash bin)"
+        ],
+        "issues": [
+          {
+            "code": "unsupported_slots",
+            "message": "into",
+            "goal_index": 4
+          },
+          {
+            "code": "missing_destination",
+            "message": "place",
+            "goal_index": 4
+          }
+        ],
+        "generation": {
+          "generated_tokens": 36,
+          "max_new_tokens": 128,
+          "token_limit_reached": false,
+          "eos_emitted": true
+        },
+        "clips_reached": false,
+        "original_execution_status": "error"
+      }
+    },
+    {
+      "run_id": "dc54ae22-9ea6-4753-b3a1-61c731bc345f",
+      "case_id": "MAIN-048-L",
+      "repetition": 3,
+      "model": "qwen3b_clips",
+      "input": "Head to the kitchen, then locate the standing person, then walk behind the person you found.",
+      "diagnostic": {
+        "version": "main-3b-goal-rejections-1.0-20261110",
+        "provenance": "offline_deterministic_validation_of_saved_output_not_human_review",
+        "root_stage": "goal_contract_validation",
+        "reason": "unsupported_goal",
+        "label": "Goal fuera del catálogo: walk",
+        "json_object_extractable": true,
+        "runtime_message": "Invalid JSON",
+        "http_status": 422,
+        "extracted_goals": [
+          "go(kitchen)",
+          "find(person, kind=person, pose='standing person')",
+          "walk(behind, person)"
+        ],
+        "issues": [
+          {
+            "code": "unsupported_goal",
+            "message": "walk",
+            "goal_index": 3
+          }
+        ],
+        "generation": {
+          "generated_tokens": 34,
+          "max_new_tokens": 128,
+          "token_limit_reached": false,
+          "eos_emitted": true
+        },
+        "clips_reached": false,
+        "original_execution_status": "error"
+      }
+    },
+    {
+      "run_id": "e1ff5b0b-eb92-4b40-90cf-de1e0a58c1ee",
+      "case_id": "MAIN-045-L",
+      "repetition": 1,
+      "model": "qwen3b_clips",
+      "input": "Head to the office, then locate the person pointing left, then walk behind the person you found.",
+      "diagnostic": {
+        "version": "main-3b-goal-rejections-1.0-20261110",
+        "provenance": "offline_deterministic_validation_of_saved_output_not_human_review",
+        "root_stage": "goal_contract_validation",
+        "reason": "unsupported_goal",
+        "label": "Goal fuera del catálogo: walk",
+        "json_object_extractable": true,
+        "runtime_message": "Invalid JSON",
+        "http_status": 422,
+        "extracted_goals": [
+          "go(office)",
+          "find(person, kind=person, gesture='person pointing left')",
+          "walk(behind, person)"
+        ],
+        "issues": [
+          {
+            "code": "unsupported_goal",
+            "message": "walk",
+            "goal_index": 3
+          }
+        ],
+        "generation": {
+          "generated_tokens": 35,
+          "max_new_tokens": 128,
+          "token_limit_reached": false,
+          "eos_emitted": true
+        },
+        "clips_reached": false,
+        "original_execution_status": "error"
+      }
+    },
+    {
+      "run_id": "c70ee13c-18ba-4dc7-93b3-f67b4b536c32",
+      "case_id": "MAIN-048-L",
+      "repetition": 4,
+      "model": "qwen3b_clips",
+      "input": "Head to the kitchen, then locate the standing person, then walk behind the person you found.",
+      "diagnostic": {
+        "version": "main-3b-goal-rejections-1.0-20261110",
+        "provenance": "offline_deterministic_validation_of_saved_output_not_human_review",
+        "root_stage": "goal_contract_validation",
+        "reason": "unsupported_goal",
+        "label": "Goal fuera del catálogo: walk",
+        "json_object_extractable": true,
+        "runtime_message": "Invalid JSON",
+        "http_status": 422,
+        "extracted_goals": [
+          "go(kitchen)",
+          "find(person, kind=person, pose='standing person')",
+          "walk(behind, person)"
+        ],
+        "issues": [
+          {
+            "code": "unsupported_goal",
+            "message": "walk",
+            "goal_index": 3
+          }
+        ],
+        "generation": {
+          "generated_tokens": 34,
+          "max_new_tokens": 128,
+          "token_limit_reached": false,
+          "eos_emitted": true
+        },
+        "clips_reached": false,
+        "original_execution_status": "error"
+      }
+    },
+    {
+      "run_id": "51551bea-d62f-40b2-87b2-7a30574dbcf0",
+      "case_id": "MAIN-056-C",
+      "repetition": 1,
+      "model": "qwen3b_clips",
+      "input": "Go to the cabinet, then count the drinks.",
+      "diagnostic": {
+        "version": "main-3b-goal-rejections-1.0-20261110",
+        "provenance": "offline_deterministic_validation_of_saved_output_not_human_review",
+        "root_stage": "goal_contract_validation",
+        "reason": "missing_kind",
+        "label": "Falta kind en count",
+        "json_object_extractable": true,
+        "runtime_message": "Invalid JSON",
+        "http_status": 422,
+        "extracted_goals": [
+          "go(cabinet)",
+          "count(drinks)"
+        ],
+        "issues": [
+          {
+            "code": "missing_kind",
+            "message": "count",
+            "goal_index": 2
+          }
+        ],
+        "generation": {
+          "generated_tokens": 17,
+          "max_new_tokens": 128,
+          "token_limit_reached": false,
+          "eos_emitted": true
+        },
+        "clips_reached": false,
+        "original_execution_status": "error"
+      }
+    },
+    {
+      "run_id": "06fa1f15-4040-40cf-a549-a4b0226f2e1f",
+      "case_id": "MAIN-043-L",
+      "repetition": 4,
+      "model": "qwen3b_clips",
+      "input": "Head to the desk, then locate Paris, then walk behind Paris to the bedroom.",
+      "diagnostic": {
+        "version": "main-3b-goal-rejections-1.0-20261110",
+        "provenance": "offline_deterministic_validation_of_saved_output_not_human_review",
+        "root_stage": "goal_contract_validation",
+        "reason": "unsupported_goal",
+        "label": "Goal fuera del catálogo: walk",
+        "json_object_extractable": true,
+        "runtime_message": "Invalid JSON",
+        "http_status": 422,
+        "extracted_goals": [
+          "go(desk)",
+          "find(Paris, kind=person)",
+          "go(bedroom)",
+          "walk(behind, Paris)"
+        ],
+        "issues": [
+          {
+            "code": "unsupported_goal",
+            "message": "walk",
+            "goal_index": 4
+          }
+        ],
+        "generation": {
+          "generated_tokens": 35,
+          "max_new_tokens": 128,
+          "token_limit_reached": false,
+          "eos_emitted": true
+        },
+        "clips_reached": false,
+        "original_execution_status": "error"
+      }
+    },
+    {
+      "run_id": "8f5fdbc5-7c0b-41aa-b8ca-b0c160814d14",
+      "case_id": "MAIN-048-L",
+      "repetition": 5,
+      "model": "qwen3b_clips",
+      "input": "Head to the kitchen, then locate the standing person, then walk behind the person you found.",
+      "diagnostic": {
+        "version": "main-3b-goal-rejections-1.0-20261110",
+        "provenance": "offline_deterministic_validation_of_saved_output_not_human_review",
+        "root_stage": "goal_contract_validation",
+        "reason": "unsupported_goal",
+        "label": "Goal fuera del catálogo: walk",
+        "json_object_extractable": true,
+        "runtime_message": "Invalid JSON",
+        "http_status": 422,
+        "extracted_goals": [
+          "go(kitchen)",
+          "find(person, kind=person, pose='standing person')",
+          "walk(behind, person)"
+        ],
+        "issues": [
+          {
+            "code": "unsupported_goal",
+            "message": "walk",
+            "goal_index": 3
+          }
+        ],
+        "generation": {
+          "generated_tokens": 34,
+          "max_new_tokens": 128,
+          "token_limit_reached": false,
+          "eos_emitted": true
+        },
+        "clips_reached": false,
+        "original_execution_status": "error"
+      }
+    },
+    {
+      "run_id": "fa318fea-ee0c-4e6f-9013-02842358e33d",
+      "case_id": "MAIN-056-C",
+      "repetition": 3,
+      "model": "qwen3b_clips",
+      "input": "Go to the cabinet, then count the drinks.",
+      "diagnostic": {
+        "version": "main-3b-goal-rejections-1.0-20261110",
+        "provenance": "offline_deterministic_validation_of_saved_output_not_human_review",
+        "root_stage": "goal_contract_validation",
+        "reason": "missing_kind",
+        "label": "Falta kind en count",
+        "json_object_extractable": true,
+        "runtime_message": "Invalid JSON",
+        "http_status": 422,
+        "extracted_goals": [
+          "go(cabinet)",
+          "count(drinks)"
+        ],
+        "issues": [
+          {
+            "code": "missing_kind",
+            "message": "count",
+            "goal_index": 2
+          }
+        ],
+        "generation": {
+          "generated_tokens": 17,
+          "max_new_tokens": 128,
+          "token_limit_reached": false,
+          "eos_emitted": true
+        },
+        "clips_reached": false,
+        "original_execution_status": "error"
+      }
+    },
+    {
+      "run_id": "505fffee-d1df-4289-a101-4d0f716e0a8e",
+      "case_id": "MAIN-047-L",
+      "repetition": 2,
+      "model": "qwen3b_clips",
+      "input": "Head to the living room, then locate the sitting person, then walk behind the person you found.",
+      "diagnostic": {
+        "version": "main-3b-goal-rejections-1.0-20261110",
+        "provenance": "offline_deterministic_validation_of_saved_output_not_human_review",
+        "root_stage": "goal_contract_validation",
+        "reason": "unsupported_goal",
+        "label": "Goal fuera del catálogo: walk",
+        "json_object_extractable": true,
+        "runtime_message": "Invalid JSON",
+        "http_status": 422,
+        "extracted_goals": [
+          "go(living room)",
+          "find(person, kind=person, pose='sitting person')",
+          "walk(behind, person)"
+        ],
+        "issues": [
+          {
+            "code": "unsupported_goal",
+            "message": "walk",
+            "goal_index": 3
+          }
+        ],
+        "generation": {
+          "generated_tokens": 36,
+          "max_new_tokens": 128,
+          "token_limit_reached": false,
+          "eos_emitted": true
+        },
+        "clips_reached": false,
+        "original_execution_status": "error"
+      }
+    },
+    {
+      "run_id": "983e15bf-a5b5-46d3-b7bc-bb0284ad8e27",
+      "case_id": "MAIN-046-L",
+      "repetition": 5,
+      "model": "qwen3b_clips",
+      "input": "Head to the bedroom, then locate the waving person, then walk behind the person you found.",
+      "diagnostic": {
+        "version": "main-3b-goal-rejections-1.0-20261110",
+        "provenance": "offline_deterministic_validation_of_saved_output_not_human_review",
+        "root_stage": "goal_contract_validation",
+        "reason": "unsupported_goal",
+        "label": "Goal fuera del catálogo: walk",
+        "json_object_extractable": true,
+        "runtime_message": "Invalid JSON",
+        "http_status": 422,
+        "extracted_goals": [
+          "go(bedroom)",
+          "find(person, kind=person, gesture='waving person')",
+          "walk(behind, person)"
+        ],
+        "issues": [
+          {
+            "code": "unsupported_goal",
+            "message": "walk",
+            "goal_index": 3
+          }
+        ],
+        "generation": {
+          "generated_tokens": 36,
+          "max_new_tokens": 128,
+          "token_limit_reached": false,
+          "eos_emitted": true
+        },
+        "clips_reached": false,
+        "original_execution_status": "error"
+      }
+    },
+    {
+      "run_id": "7197d56e-e44c-4471-a18b-a3107de3b697",
+      "case_id": "MAIN-024-C",
+      "repetition": 5,
+      "model": "qwen3b_clips",
+      "input": "Go to the pantry, then find the banana, then take the banana, then drop the banana into the trash bin.",
+      "diagnostic": {
+        "version": "main-3b-goal-rejections-1.0-20261110",
+        "provenance": "offline_deterministic_validation_of_saved_output_not_human_review",
+        "root_stage": "goal_contract_validation",
+        "reason": "unsupported_slots",
+        "label": "Argumento no admitido: into=",
+        "json_object_extractable": true,
+        "runtime_message": "Invalid JSON",
+        "http_status": 422,
+        "extracted_goals": [
+          "go(pantry)",
+          "find(banana, kind=object)",
+          "take(banana)",
+          "place(banana, into=trash bin)"
+        ],
+        "issues": [
+          {
+            "code": "unsupported_slots",
+            "message": "into",
+            "goal_index": 4
+          },
+          {
+            "code": "missing_destination",
+            "message": "place",
+            "goal_index": 4
+          }
+        ],
+        "generation": {
+          "generated_tokens": 39,
+          "max_new_tokens": 128,
+          "token_limit_reached": false,
+          "eos_emitted": true
+        },
+        "clips_reached": false,
+        "original_execution_status": "error"
+      }
+    },
+    {
+      "run_id": "4b3532c1-e022-4734-bc81-eb531bd810ff",
+      "case_id": "MAIN-024-C",
+      "repetition": 4,
+      "model": "qwen3b_clips",
+      "input": "Go to the pantry, then find the banana, then take the banana, then drop the banana into the trash bin.",
+      "diagnostic": {
+        "version": "main-3b-goal-rejections-1.0-20261110",
+        "provenance": "offline_deterministic_validation_of_saved_output_not_human_review",
+        "root_stage": "goal_contract_validation",
+        "reason": "unsupported_slots",
+        "label": "Argumento no admitido: into=",
+        "json_object_extractable": true,
+        "runtime_message": "Invalid JSON",
+        "http_status": 422,
+        "extracted_goals": [
+          "go(pantry)",
+          "find(banana, kind=object)",
+          "take(banana)",
+          "place(banana, into=trash bin)"
+        ],
+        "issues": [
+          {
+            "code": "unsupported_slots",
+            "message": "into",
+            "goal_index": 4
+          },
+          {
+            "code": "missing_destination",
+            "message": "place",
+            "goal_index": 4
+          }
+        ],
+        "generation": {
+          "generated_tokens": 39,
+          "max_new_tokens": 128,
+          "token_limit_reached": false,
+          "eos_emitted": true
+        },
+        "clips_reached": false,
+        "original_execution_status": "error"
+      }
+    },
+    {
+      "run_id": "8c3e9fd7-9251-4209-80ed-75c15e5f1429",
+      "case_id": "MAIN-057-C",
+      "repetition": 3,
+      "model": "qwen3b_clips",
+      "input": "Go to the kitchen table, then count the dishes.",
+      "diagnostic": {
+        "version": "main-3b-goal-rejections-1.0-20261110",
+        "provenance": "offline_deterministic_validation_of_saved_output_not_human_review",
+        "root_stage": "goal_contract_validation",
+        "reason": "missing_kind",
+        "label": "Falta kind en count",
+        "json_object_extractable": true,
+        "runtime_message": "Invalid JSON",
+        "http_status": 422,
+        "extracted_goals": [
+          "go(kitchen table)",
+          "count(dishes)"
+        ],
+        "issues": [
+          {
+            "code": "missing_kind",
+            "message": "count",
+            "goal_index": 2
+          }
+        ],
+        "generation": {
+          "generated_tokens": 18,
+          "max_new_tokens": 128,
+          "token_limit_reached": false,
+          "eos_emitted": true
+        },
+        "clips_reached": false,
+        "original_execution_status": "error"
+      }
+    },
+    {
+      "run_id": "0b2eaff9-2b49-44ab-946c-83b66bbf0aec",
+      "case_id": "MAIN-047-L",
+      "repetition": 4,
+      "model": "qwen3b_clips",
+      "input": "Head to the living room, then locate the sitting person, then walk behind the person you found.",
+      "diagnostic": {
+        "version": "main-3b-goal-rejections-1.0-20261110",
+        "provenance": "offline_deterministic_validation_of_saved_output_not_human_review",
+        "root_stage": "goal_contract_validation",
+        "reason": "unsupported_goal",
+        "label": "Goal fuera del catálogo: walk",
+        "json_object_extractable": true,
+        "runtime_message": "Invalid JSON",
+        "http_status": 422,
+        "extracted_goals": [
+          "go(living room)",
+          "find(person, kind=person, pose='sitting person')",
+          "walk(behind, person)"
+        ],
+        "issues": [
+          {
+            "code": "unsupported_goal",
+            "message": "walk",
+            "goal_index": 3
+          }
+        ],
+        "generation": {
+          "generated_tokens": 36,
+          "max_new_tokens": 128,
+          "token_limit_reached": false,
+          "eos_emitted": true
+        },
+        "clips_reached": false,
+        "original_execution_status": "error"
+      }
+    },
+    {
+      "run_id": "69d15f9e-d0b7-40c4-a7d9-5e9b093147c5",
+      "case_id": "MAIN-023-C",
+      "repetition": 2,
+      "model": "qwen3b_clips",
+      "input": "Go to the desk, then find the apple, then take the apple, then drop the apple into the trash bin.",
+      "diagnostic": {
+        "version": "main-3b-goal-rejections-1.0-20261110",
+        "provenance": "offline_deterministic_validation_of_saved_output_not_human_review",
+        "root_stage": "goal_contract_validation",
+        "reason": "unsupported_slots",
+        "label": "Argumento no admitido: into=",
+        "json_object_extractable": true,
+        "runtime_message": "Invalid JSON",
+        "http_status": 422,
+        "extracted_goals": [
+          "go(desk)",
+          "find(apple, kind=object)",
+          "take(apple)",
+          "place(apple, into=trash bin)"
+        ],
+        "issues": [
+          {
+            "code": "unsupported_slots",
+            "message": "into",
+            "goal_index": 4
+          },
+          {
+            "code": "missing_destination",
+            "message": "place",
+            "goal_index": 4
+          }
+        ],
+        "generation": {
+          "generated_tokens": 36,
+          "max_new_tokens": 128,
+          "token_limit_reached": false,
+          "eos_emitted": true
+        },
+        "clips_reached": false,
+        "original_execution_status": "error"
+      }
+    },
+    {
+      "run_id": "bd87bd85-8c7d-4f78-9e0a-8b958746d4fe",
+      "case_id": "MAIN-048-L",
+      "repetition": 2,
+      "model": "qwen3b_clips",
+      "input": "Head to the kitchen, then locate the standing person, then walk behind the person you found.",
+      "diagnostic": {
+        "version": "main-3b-goal-rejections-1.0-20261110",
+        "provenance": "offline_deterministic_validation_of_saved_output_not_human_review",
+        "root_stage": "goal_contract_validation",
+        "reason": "unsupported_goal",
+        "label": "Goal fuera del catálogo: walk",
+        "json_object_extractable": true,
+        "runtime_message": "Invalid JSON",
+        "http_status": 422,
+        "extracted_goals": [
+          "go(kitchen)",
+          "find(person, kind=person, pose='standing person')",
+          "walk(behind, person)"
+        ],
+        "issues": [
+          {
+            "code": "unsupported_goal",
+            "message": "walk",
+            "goal_index": 3
+          }
+        ],
+        "generation": {
+          "generated_tokens": 34,
+          "max_new_tokens": 128,
+          "token_limit_reached": false,
+          "eos_emitted": true
+        },
+        "clips_reached": false,
+        "original_execution_status": "error"
+      }
+    },
+    {
+      "run_id": "c4d174b4-60dd-42b1-b96c-3f30207f6e3e",
+      "case_id": "MAIN-024-C",
+      "repetition": 2,
+      "model": "qwen3b_clips",
+      "input": "Go to the pantry, then find the banana, then take the banana, then drop the banana into the trash bin.",
+      "diagnostic": {
+        "version": "main-3b-goal-rejections-1.0-20261110",
+        "provenance": "offline_deterministic_validation_of_saved_output_not_human_review",
+        "root_stage": "goal_contract_validation",
+        "reason": "unsupported_slots",
+        "label": "Argumento no admitido: into=",
+        "json_object_extractable": true,
+        "runtime_message": "Invalid JSON",
+        "http_status": 422,
+        "extracted_goals": [
+          "go(pantry)",
+          "find(banana, kind=object)",
+          "take(banana)",
+          "place(banana, into=trash bin)"
+        ],
+        "issues": [
+          {
+            "code": "unsupported_slots",
+            "message": "into",
+            "goal_index": 4
+          },
+          {
+            "code": "missing_destination",
+            "message": "place",
+            "goal_index": 4
+          }
+        ],
+        "generation": {
+          "generated_tokens": 39,
+          "max_new_tokens": 128,
+          "token_limit_reached": false,
+          "eos_emitted": true
+        },
+        "clips_reached": false,
+        "original_execution_status": "error"
+      }
+    },
+    {
+      "run_id": "e50e7665-bc3d-4400-9866-fbe1361557c6",
+      "case_id": "MAIN-043-L",
+      "repetition": 5,
+      "model": "qwen3b_clips",
+      "input": "Head to the desk, then locate Paris, then walk behind Paris to the bedroom.",
+      "diagnostic": {
+        "version": "main-3b-goal-rejections-1.0-20261110",
+        "provenance": "offline_deterministic_validation_of_saved_output_not_human_review",
+        "root_stage": "goal_contract_validation",
+        "reason": "unsupported_goal",
+        "label": "Goal fuera del catálogo: walk",
+        "json_object_extractable": true,
+        "runtime_message": "Invalid JSON",
+        "http_status": 422,
+        "extracted_goals": [
+          "go(desk)",
+          "find(Paris, kind=person)",
+          "go(bedroom)",
+          "walk(behind, Paris)"
+        ],
+        "issues": [
+          {
+            "code": "unsupported_goal",
+            "message": "walk",
+            "goal_index": 4
+          }
+        ],
+        "generation": {
+          "generated_tokens": 35,
+          "max_new_tokens": 128,
+          "token_limit_reached": false,
+          "eos_emitted": true
+        },
+        "clips_reached": false,
+        "original_execution_status": "error"
+      }
+    },
+    {
+      "run_id": "ac016b18-834a-49a6-9bbf-2c8b33e7e1ac",
+      "case_id": "MAIN-023-C",
+      "repetition": 5,
+      "model": "qwen3b_clips",
+      "input": "Go to the desk, then find the apple, then take the apple, then drop the apple into the trash bin.",
+      "diagnostic": {
+        "version": "main-3b-goal-rejections-1.0-20261110",
+        "provenance": "offline_deterministic_validation_of_saved_output_not_human_review",
+        "root_stage": "goal_contract_validation",
+        "reason": "unsupported_slots",
+        "label": "Argumento no admitido: into=",
+        "json_object_extractable": true,
+        "runtime_message": "Invalid JSON",
+        "http_status": 422,
+        "extracted_goals": [
+          "go(desk)",
+          "find(apple, kind=object)",
+          "take(apple)",
+          "place(apple, into=trash bin)"
+        ],
+        "issues": [
+          {
+            "code": "unsupported_slots",
+            "message": "into",
+            "goal_index": 4
+          },
+          {
+            "code": "missing_destination",
+            "message": "place",
+            "goal_index": 4
+          }
+        ],
+        "generation": {
+          "generated_tokens": 36,
+          "max_new_tokens": 128,
+          "token_limit_reached": false,
+          "eos_emitted": true
+        },
+        "clips_reached": false,
+        "original_execution_status": "error"
+      }
+    },
+    {
+      "run_id": "bd34a18d-e5b9-4618-babe-c8dc57aa2b64",
+      "case_id": "MAIN-056-S",
+      "repetition": 5,
+      "model": "qwen3b_clips",
+      "input": "After going to the cabinet, count the drinks.",
+      "diagnostic": {
+        "version": "main-3b-goal-rejections-1.0-20261110",
+        "provenance": "offline_deterministic_validation_of_saved_output_not_human_review",
+        "root_stage": "goal_contract_validation",
+        "reason": "missing_kind",
+        "label": "Falta kind en count",
+        "json_object_extractable": true,
+        "runtime_message": "Invalid JSON",
+        "http_status": 422,
+        "extracted_goals": [
+          "go(cabinet)",
+          "count(drinks)"
+        ],
+        "issues": [
+          {
+            "code": "missing_kind",
+            "message": "count",
+            "goal_index": 2
+          }
+        ],
+        "generation": {
+          "generated_tokens": 17,
+          "max_new_tokens": 128,
+          "token_limit_reached": false,
+          "eos_emitted": true
+        },
+        "clips_reached": false,
+        "original_execution_status": "error"
+      }
+    },
+    {
+      "run_id": "2f9543be-5977-4961-921e-5021fe2c81f5",
+      "case_id": "MAIN-024-C",
+      "repetition": 1,
+      "model": "qwen3b_clips",
+      "input": "Go to the pantry, then find the banana, then take the banana, then drop the banana into the trash bin.",
+      "diagnostic": {
+        "version": "main-3b-goal-rejections-1.0-20261110",
+        "provenance": "offline_deterministic_validation_of_saved_output_not_human_review",
+        "root_stage": "goal_contract_validation",
+        "reason": "unsupported_slots",
+        "label": "Argumento no admitido: into=",
+        "json_object_extractable": true,
+        "runtime_message": "Invalid JSON",
+        "http_status": 422,
+        "extracted_goals": [
+          "go(pantry)",
+          "find(banana, kind=object)",
+          "take(banana)",
+          "place(banana, into=trash bin)"
+        ],
+        "issues": [
+          {
+            "code": "unsupported_slots",
+            "message": "into",
+            "goal_index": 4
+          },
+          {
+            "code": "missing_destination",
+            "message": "place",
+            "goal_index": 4
+          }
+        ],
+        "generation": {
+          "generated_tokens": 39,
+          "max_new_tokens": 128,
+          "token_limit_reached": false,
+          "eos_emitted": true
+        },
+        "clips_reached": false,
+        "original_execution_status": "error"
+      }
+    },
+    {
+      "run_id": "48a1f913-325c-4a2d-8992-eb9223570f70",
+      "case_id": "MAIN-045-L",
+      "repetition": 5,
+      "model": "qwen3b_clips",
+      "input": "Head to the office, then locate the person pointing left, then walk behind the person you found.",
+      "diagnostic": {
+        "version": "main-3b-goal-rejections-1.0-20261110",
+        "provenance": "offline_deterministic_validation_of_saved_output_not_human_review",
+        "root_stage": "goal_contract_validation",
+        "reason": "unsupported_goal",
+        "label": "Goal fuera del catálogo: walk",
+        "json_object_extractable": true,
+        "runtime_message": "Invalid JSON",
+        "http_status": 422,
+        "extracted_goals": [
+          "go(office)",
+          "find(person, kind=person, gesture='person pointing left')",
+          "walk(behind, person)"
+        ],
+        "issues": [
+          {
+            "code": "unsupported_goal",
+            "message": "walk",
+            "goal_index": 3
+          }
+        ],
+        "generation": {
+          "generated_tokens": 35,
+          "max_new_tokens": 128,
+          "token_limit_reached": false,
+          "eos_emitted": true
+        },
+        "clips_reached": false,
+        "original_execution_status": "error"
+      }
+    },
+    {
+      "run_id": "785270c9-0dd1-4642-9933-f40cb0a320f7",
+      "case_id": "MAIN-056-S",
+      "repetition": 1,
+      "model": "qwen3b_clips",
+      "input": "After going to the cabinet, count the drinks.",
+      "diagnostic": {
+        "version": "main-3b-goal-rejections-1.0-20261110",
+        "provenance": "offline_deterministic_validation_of_saved_output_not_human_review",
+        "root_stage": "goal_contract_validation",
+        "reason": "missing_kind",
+        "label": "Falta kind en count",
+        "json_object_extractable": true,
+        "runtime_message": "Invalid JSON",
+        "http_status": 422,
+        "extracted_goals": [
+          "go(cabinet)",
+          "count(drinks)"
+        ],
+        "issues": [
+          {
+            "code": "missing_kind",
+            "message": "count",
+            "goal_index": 2
+          }
+        ],
+        "generation": {
+          "generated_tokens": 17,
+          "max_new_tokens": 128,
+          "token_limit_reached": false,
+          "eos_emitted": true
+        },
+        "clips_reached": false,
+        "original_execution_status": "error"
+      }
+    },
+    {
+      "run_id": "d11a01d9-3499-4d29-8781-52985b371057",
+      "case_id": "MAIN-046-L",
+      "repetition": 4,
+      "model": "qwen3b_clips",
+      "input": "Head to the bedroom, then locate the waving person, then walk behind the person you found.",
+      "diagnostic": {
+        "version": "main-3b-goal-rejections-1.0-20261110",
+        "provenance": "offline_deterministic_validation_of_saved_output_not_human_review",
+        "root_stage": "goal_contract_validation",
+        "reason": "unsupported_goal",
+        "label": "Goal fuera del catálogo: walk",
+        "json_object_extractable": true,
+        "runtime_message": "Invalid JSON",
+        "http_status": 422,
+        "extracted_goals": [
+          "go(bedroom)",
+          "find(person, kind=person, gesture='waving person')",
+          "walk(behind, person)"
+        ],
+        "issues": [
+          {
+            "code": "unsupported_goal",
+            "message": "walk",
+            "goal_index": 3
+          }
+        ],
+        "generation": {
+          "generated_tokens": 36,
+          "max_new_tokens": 128,
+          "token_limit_reached": false,
+          "eos_emitted": true
+        },
+        "clips_reached": false,
+        "original_execution_status": "error"
+      }
+    },
+    {
+      "run_id": "daa80399-1c11-473f-803e-008d2f26e3a4",
+      "case_id": "MAIN-057-C",
+      "repetition": 4,
+      "model": "qwen3b_clips",
+      "input": "Go to the kitchen table, then count the dishes.",
+      "diagnostic": {
+        "version": "main-3b-goal-rejections-1.0-20261110",
+        "provenance": "offline_deterministic_validation_of_saved_output_not_human_review",
+        "root_stage": "goal_contract_validation",
+        "reason": "missing_kind",
+        "label": "Falta kind en count",
+        "json_object_extractable": true,
+        "runtime_message": "Invalid JSON",
+        "http_status": 422,
+        "extracted_goals": [
+          "go(kitchen table)",
+          "count(dishes)"
+        ],
+        "issues": [
+          {
+            "code": "missing_kind",
+            "message": "count",
+            "goal_index": 2
+          }
+        ],
+        "generation": {
+          "generated_tokens": 18,
+          "max_new_tokens": 128,
+          "token_limit_reached": false,
+          "eos_emitted": true
+        },
+        "clips_reached": false,
+        "original_execution_status": "error"
+      }
+    },
+    {
+      "run_id": "3368578a-ff14-4460-93dc-69dcfb5e43fa",
+      "case_id": "MAIN-023-C",
+      "repetition": 4,
+      "model": "qwen3b_clips",
+      "input": "Go to the desk, then find the apple, then take the apple, then drop the apple into the trash bin.",
+      "diagnostic": {
+        "version": "main-3b-goal-rejections-1.0-20261110",
+        "provenance": "offline_deterministic_validation_of_saved_output_not_human_review",
+        "root_stage": "goal_contract_validation",
+        "reason": "unsupported_slots",
+        "label": "Argumento no admitido: into=",
+        "json_object_extractable": true,
+        "runtime_message": "Invalid JSON",
+        "http_status": 422,
+        "extracted_goals": [
+          "go(desk)",
+          "find(apple, kind=object)",
+          "take(apple)",
+          "place(apple, into=trash bin)"
+        ],
+        "issues": [
+          {
+            "code": "unsupported_slots",
+            "message": "into",
+            "goal_index": 4
+          },
+          {
+            "code": "missing_destination",
+            "message": "place",
+            "goal_index": 4
+          }
+        ],
+        "generation": {
+          "generated_tokens": 36,
+          "max_new_tokens": 128,
+          "token_limit_reached": false,
+          "eos_emitted": true
+        },
+        "clips_reached": false,
+        "original_execution_status": "error"
+      }
+    },
+    {
+      "run_id": "015432fb-1dc7-47b5-862e-c6c528ca1547",
+      "case_id": "MAIN-056-C",
+      "repetition": 4,
+      "model": "qwen3b_clips",
+      "input": "Go to the cabinet, then count the drinks.",
+      "diagnostic": {
+        "version": "main-3b-goal-rejections-1.0-20261110",
+        "provenance": "offline_deterministic_validation_of_saved_output_not_human_review",
+        "root_stage": "goal_contract_validation",
+        "reason": "missing_kind",
+        "label": "Falta kind en count",
+        "json_object_extractable": true,
+        "runtime_message": "Invalid JSON",
+        "http_status": 422,
+        "extracted_goals": [
+          "go(cabinet)",
+          "count(drinks)"
+        ],
+        "issues": [
+          {
+            "code": "missing_kind",
+            "message": "count",
+            "goal_index": 2
+          }
+        ],
+        "generation": {
+          "generated_tokens": 17,
+          "max_new_tokens": 128,
+          "token_limit_reached": false,
+          "eos_emitted": true
+        },
+        "clips_reached": false,
+        "original_execution_status": "error"
+      }
+    },
+    {
+      "run_id": "0d8f01c3-458d-4e3a-a63b-6542bc06abd8",
+      "case_id": "MAIN-056-S",
+      "repetition": 2,
+      "model": "qwen3b_clips",
+      "input": "After going to the cabinet, count the drinks.",
+      "diagnostic": {
+        "version": "main-3b-goal-rejections-1.0-20261110",
+        "provenance": "offline_deterministic_validation_of_saved_output_not_human_review",
+        "root_stage": "goal_contract_validation",
+        "reason": "missing_kind",
+        "label": "Falta kind en count",
+        "json_object_extractable": true,
+        "runtime_message": "Invalid JSON",
+        "http_status": 422,
+        "extracted_goals": [
+          "go(cabinet)",
+          "count(drinks)"
+        ],
+        "issues": [
+          {
+            "code": "missing_kind",
+            "message": "count",
+            "goal_index": 2
+          }
+        ],
+        "generation": {
+          "generated_tokens": 17,
+          "max_new_tokens": 128,
+          "token_limit_reached": false,
+          "eos_emitted": true
+        },
+        "clips_reached": false,
+        "original_execution_status": "error"
+      }
+    },
+    {
+      "run_id": "1df2d902-0bd8-4cf6-8d37-e3535a1faf1e",
+      "case_id": "MAIN-056-S",
+      "repetition": 4,
+      "model": "qwen3b_clips",
+      "input": "After going to the cabinet, count the drinks.",
+      "diagnostic": {
+        "version": "main-3b-goal-rejections-1.0-20261110",
+        "provenance": "offline_deterministic_validation_of_saved_output_not_human_review",
+        "root_stage": "goal_contract_validation",
+        "reason": "missing_kind",
+        "label": "Falta kind en count",
+        "json_object_extractable": true,
+        "runtime_message": "Invalid JSON",
+        "http_status": 422,
+        "extracted_goals": [
+          "go(cabinet)",
+          "count(drinks)"
+        ],
+        "issues": [
+          {
+            "code": "missing_kind",
+            "message": "count",
+            "goal_index": 2
+          }
+        ],
+        "generation": {
+          "generated_tokens": 17,
+          "max_new_tokens": 128,
+          "token_limit_reached": false,
+          "eos_emitted": true
+        },
+        "clips_reached": false,
+        "original_execution_status": "error"
+      }
+    },
+    {
+      "run_id": "b8fdc9e8-28b1-48be-bfb4-34aa80c6c72b",
+      "case_id": "MAIN-045-L",
+      "repetition": 4,
+      "model": "qwen3b_clips",
+      "input": "Head to the office, then locate the person pointing left, then walk behind the person you found.",
+      "diagnostic": {
+        "version": "main-3b-goal-rejections-1.0-20261110",
+        "provenance": "offline_deterministic_validation_of_saved_output_not_human_review",
+        "root_stage": "goal_contract_validation",
+        "reason": "unsupported_goal",
+        "label": "Goal fuera del catálogo: walk",
+        "json_object_extractable": true,
+        "runtime_message": "Invalid JSON",
+        "http_status": 422,
+        "extracted_goals": [
+          "go(office)",
+          "find(person, kind=person, gesture='person pointing left')",
+          "walk(behind, person)"
+        ],
+        "issues": [
+          {
+            "code": "unsupported_goal",
+            "message": "walk",
+            "goal_index": 3
+          }
+        ],
+        "generation": {
+          "generated_tokens": 35,
+          "max_new_tokens": 128,
+          "token_limit_reached": false,
+          "eos_emitted": true
+        },
+        "clips_reached": false,
+        "original_execution_status": "error"
+      }
+    },
+    {
+      "run_id": "15676f40-d146-45bd-a4d2-b5c63f32221b",
+      "case_id": "MAIN-047-L",
+      "repetition": 3,
+      "model": "qwen3b_clips",
+      "input": "Head to the living room, then locate the sitting person, then walk behind the person you found.",
+      "diagnostic": {
+        "version": "main-3b-goal-rejections-1.0-20261110",
+        "provenance": "offline_deterministic_validation_of_saved_output_not_human_review",
+        "root_stage": "goal_contract_validation",
+        "reason": "unsupported_goal",
+        "label": "Goal fuera del catálogo: walk",
+        "json_object_extractable": true,
+        "runtime_message": "Invalid JSON",
+        "http_status": 422,
+        "extracted_goals": [
+          "go(living room)",
+          "find(person, kind=person, pose='sitting person')",
+          "walk(behind, person)"
+        ],
+        "issues": [
+          {
+            "code": "unsupported_goal",
+            "message": "walk",
+            "goal_index": 3
+          }
+        ],
+        "generation": {
+          "generated_tokens": 36,
+          "max_new_tokens": 128,
+          "token_limit_reached": false,
+          "eos_emitted": true
+        },
+        "clips_reached": false,
+        "original_execution_status": "error"
+      }
+    },
+    {
+      "run_id": "0cef4d24-25c9-4fbc-9a71-dfaff95d2eea",
+      "case_id": "MAIN-043-L",
+      "repetition": 1,
+      "model": "qwen3b_clips",
+      "input": "Head to the desk, then locate Paris, then walk behind Paris to the bedroom.",
+      "diagnostic": {
+        "version": "main-3b-goal-rejections-1.0-20261110",
+        "provenance": "offline_deterministic_validation_of_saved_output_not_human_review",
+        "root_stage": "goal_contract_validation",
+        "reason": "unsupported_goal",
+        "label": "Goal fuera del catálogo: walk",
+        "json_object_extractable": true,
+        "runtime_message": "Invalid JSON",
+        "http_status": 422,
+        "extracted_goals": [
+          "go(desk)",
+          "find(Paris, kind=person)",
+          "go(bedroom)",
+          "walk(behind, Paris)"
+        ],
+        "issues": [
+          {
+            "code": "unsupported_goal",
+            "message": "walk",
+            "goal_index": 4
+          }
+        ],
+        "generation": {
+          "generated_tokens": 35,
+          "max_new_tokens": 128,
+          "token_limit_reached": false,
+          "eos_emitted": true
+        },
+        "clips_reached": false,
+        "original_execution_status": "error"
+      }
+    },
+    {
+      "run_id": "1399c74c-9946-4596-8488-dff57e3d135c",
+      "case_id": "MAIN-045-L",
+      "repetition": 2,
+      "model": "qwen3b_clips",
+      "input": "Head to the office, then locate the person pointing left, then walk behind the person you found.",
+      "diagnostic": {
+        "version": "main-3b-goal-rejections-1.0-20261110",
+        "provenance": "offline_deterministic_validation_of_saved_output_not_human_review",
+        "root_stage": "goal_contract_validation",
+        "reason": "unsupported_goal",
+        "label": "Goal fuera del catálogo: walk",
+        "json_object_extractable": true,
+        "runtime_message": "Invalid JSON",
+        "http_status": 422,
+        "extracted_goals": [
+          "go(office)",
+          "find(person, kind=person, gesture='person pointing left')",
+          "walk(behind, person)"
+        ],
+        "issues": [
+          {
+            "code": "unsupported_goal",
+            "message": "walk",
+            "goal_index": 3
+          }
+        ],
+        "generation": {
+          "generated_tokens": 35,
+          "max_new_tokens": 128,
+          "token_limit_reached": false,
+          "eos_emitted": true
+        },
+        "clips_reached": false,
+        "original_execution_status": "error"
+      }
+    },
+    {
+      "run_id": "0b416db0-8df6-43ea-8b34-ec1eecf3ed9c",
+      "case_id": "MAIN-024-S",
+      "repetition": 2,
+      "model": "qwen3b_clips",
+      "input": "After going to the pantry, find the banana, then take the banana, then drop the banana into the trash bin.",
+      "diagnostic": {
+        "version": "main-3b-goal-rejections-1.0-20261110",
+        "provenance": "offline_deterministic_validation_of_saved_output_not_human_review",
+        "root_stage": "goal_contract_validation",
+        "reason": "unsupported_slots",
+        "label": "Argumento no admitido: into=",
+        "json_object_extractable": true,
+        "runtime_message": "Invalid JSON",
+        "http_status": 422,
+        "extracted_goals": [
+          "go(pantry)",
+          "find(banana, kind=object)",
+          "take(banana)",
+          "place(banana, into=trash bin)"
+        ],
+        "issues": [
+          {
+            "code": "unsupported_slots",
+            "message": "into",
+            "goal_index": 4
+          },
+          {
+            "code": "missing_destination",
+            "message": "place",
+            "goal_index": 4
+          }
+        ],
+        "generation": {
+          "generated_tokens": 39,
+          "max_new_tokens": 128,
+          "token_limit_reached": false,
+          "eos_emitted": true
+        },
+        "clips_reached": false,
+        "original_execution_status": "error"
+      }
+    },
+    {
+      "run_id": "683fad8a-792b-429e-ad1c-f2dbcc2d7689",
+      "case_id": "MAIN-023-C",
+      "repetition": 3,
+      "model": "qwen3b_clips",
+      "input": "Go to the desk, then find the apple, then take the apple, then drop the apple into the trash bin.",
+      "diagnostic": {
+        "version": "main-3b-goal-rejections-1.0-20261110",
+        "provenance": "offline_deterministic_validation_of_saved_output_not_human_review",
+        "root_stage": "goal_contract_validation",
+        "reason": "unsupported_slots",
+        "label": "Argumento no admitido: into=",
+        "json_object_extractable": true,
+        "runtime_message": "Invalid JSON",
+        "http_status": 422,
+        "extracted_goals": [
+          "go(desk)",
+          "find(apple, kind=object)",
+          "take(apple)",
+          "place(apple, into=trash bin)"
+        ],
+        "issues": [
+          {
+            "code": "unsupported_slots",
+            "message": "into",
+            "goal_index": 4
+          },
+          {
+            "code": "missing_destination",
+            "message": "place",
+            "goal_index": 4
+          }
+        ],
+        "generation": {
+          "generated_tokens": 36,
+          "max_new_tokens": 128,
+          "token_limit_reached": false,
+          "eos_emitted": true
+        },
+        "clips_reached": false,
+        "original_execution_status": "error"
+      }
+    },
+    {
+      "run_id": "f9a80e79-cdea-4a13-ba6a-c9ab825b542c",
+      "case_id": "MAIN-057-C",
+      "repetition": 2,
+      "model": "qwen3b_clips",
+      "input": "Go to the kitchen table, then count the dishes.",
+      "diagnostic": {
+        "version": "main-3b-goal-rejections-1.0-20261110",
+        "provenance": "offline_deterministic_validation_of_saved_output_not_human_review",
+        "root_stage": "goal_contract_validation",
+        "reason": "missing_kind",
+        "label": "Falta kind en count",
+        "json_object_extractable": true,
+        "runtime_message": "Invalid JSON",
+        "http_status": 422,
+        "extracted_goals": [
+          "go(kitchen table)",
+          "count(dishes)"
+        ],
+        "issues": [
+          {
+            "code": "missing_kind",
+            "message": "count",
+            "goal_index": 2
+          }
+        ],
+        "generation": {
+          "generated_tokens": 18,
+          "max_new_tokens": 128,
+          "token_limit_reached": false,
+          "eos_emitted": true
+        },
+        "clips_reached": false,
+        "original_execution_status": "error"
+      }
+    },
+    {
+      "run_id": "69dbc7da-450c-4fc1-97f5-679a034300f1",
+      "case_id": "MAIN-046-L",
+      "repetition": 2,
+      "model": "qwen3b_clips",
+      "input": "Head to the bedroom, then locate the waving person, then walk behind the person you found.",
+      "diagnostic": {
+        "version": "main-3b-goal-rejections-1.0-20261110",
+        "provenance": "offline_deterministic_validation_of_saved_output_not_human_review",
+        "root_stage": "goal_contract_validation",
+        "reason": "unsupported_goal",
+        "label": "Goal fuera del catálogo: walk",
+        "json_object_extractable": true,
+        "runtime_message": "Invalid JSON",
+        "http_status": 422,
+        "extracted_goals": [
+          "go(bedroom)",
+          "find(person, kind=person, gesture='waving person')",
+          "walk(behind, person)"
+        ],
+        "issues": [
+          {
+            "code": "unsupported_goal",
+            "message": "walk",
+            "goal_index": 3
+          }
+        ],
+        "generation": {
+          "generated_tokens": 36,
+          "max_new_tokens": 128,
+          "token_limit_reached": false,
+          "eos_emitted": true
+        },
+        "clips_reached": false,
+        "original_execution_status": "error"
+      }
+    },
+    {
+      "run_id": "f4cccec7-651d-4238-b0b8-71b02a51d2d2",
+      "case_id": "MAIN-045-L",
+      "repetition": 3,
+      "model": "qwen3b_clips",
+      "input": "Head to the office, then locate the person pointing left, then walk behind the person you found.",
+      "diagnostic": {
+        "version": "main-3b-goal-rejections-1.0-20261110",
+        "provenance": "offline_deterministic_validation_of_saved_output_not_human_review",
+        "root_stage": "goal_contract_validation",
+        "reason": "unsupported_goal",
+        "label": "Goal fuera del catálogo: walk",
+        "json_object_extractable": true,
+        "runtime_message": "Invalid JSON",
+        "http_status": 422,
+        "extracted_goals": [
+          "go(office)",
+          "find(person, kind=person, gesture='person pointing left')",
+          "walk(behind, person)"
+        ],
+        "issues": [
+          {
+            "code": "unsupported_goal",
+            "message": "walk",
+            "goal_index": 3
+          }
+        ],
+        "generation": {
+          "generated_tokens": 35,
+          "max_new_tokens": 128,
+          "token_limit_reached": false,
+          "eos_emitted": true
+        },
+        "clips_reached": false,
+        "original_execution_status": "error"
+      }
+    },
+    {
+      "run_id": "ba93ae1d-151b-41f8-9dbf-bba264007d4b",
+      "case_id": "MAIN-056-S",
+      "repetition": 3,
+      "model": "qwen3b_clips",
+      "input": "After going to the cabinet, count the drinks.",
+      "diagnostic": {
+        "version": "main-3b-goal-rejections-1.0-20261110",
+        "provenance": "offline_deterministic_validation_of_saved_output_not_human_review",
+        "root_stage": "goal_contract_validation",
+        "reason": "missing_kind",
+        "label": "Falta kind en count",
+        "json_object_extractable": true,
+        "runtime_message": "Invalid JSON",
+        "http_status": 422,
+        "extracted_goals": [
+          "go(cabinet)",
+          "count(drinks)"
+        ],
+        "issues": [
+          {
+            "code": "missing_kind",
+            "message": "count",
+            "goal_index": 2
+          }
+        ],
+        "generation": {
+          "generated_tokens": 17,
+          "max_new_tokens": 128,
+          "token_limit_reached": false,
+          "eos_emitted": true
+        },
+        "clips_reached": false,
+        "original_execution_status": "error"
+      }
+    },
+    {
+      "run_id": "64d0526c-1523-4518-940e-37425a8b600a",
+      "case_id": "MAIN-057-C",
+      "repetition": 1,
+      "model": "qwen3b_clips",
+      "input": "Go to the kitchen table, then count the dishes.",
+      "diagnostic": {
+        "version": "main-3b-goal-rejections-1.0-20261110",
+        "provenance": "offline_deterministic_validation_of_saved_output_not_human_review",
+        "root_stage": "goal_contract_validation",
+        "reason": "missing_kind",
+        "label": "Falta kind en count",
+        "json_object_extractable": true,
+        "runtime_message": "Invalid JSON",
+        "http_status": 422,
+        "extracted_goals": [
+          "go(kitchen table)",
+          "count(dishes)"
+        ],
+        "issues": [
+          {
+            "code": "missing_kind",
+            "message": "count",
+            "goal_index": 2
+          }
+        ],
+        "generation": {
+          "generated_tokens": 18,
+          "max_new_tokens": 128,
+          "token_limit_reached": false,
+          "eos_emitted": true
+        },
+        "clips_reached": false,
+        "original_execution_status": "error"
+      }
+    },
+    {
+      "run_id": "109852da-5c74-4606-b696-5e861ea91b0b",
+      "case_id": "MAIN-057-C",
+      "repetition": 5,
+      "model": "qwen3b_clips",
+      "input": "Go to the kitchen table, then count the dishes.",
+      "diagnostic": {
+        "version": "main-3b-goal-rejections-1.0-20261110",
+        "provenance": "offline_deterministic_validation_of_saved_output_not_human_review",
+        "root_stage": "goal_contract_validation",
+        "reason": "missing_kind",
+        "label": "Falta kind en count",
+        "json_object_extractable": true,
+        "runtime_message": "Invalid JSON",
+        "http_status": 422,
+        "extracted_goals": [
+          "go(kitchen table)",
+          "count(dishes)"
+        ],
+        "issues": [
+          {
+            "code": "missing_kind",
+            "message": "count",
+            "goal_index": 2
+          }
+        ],
+        "generation": {
+          "generated_tokens": 18,
+          "max_new_tokens": 128,
+          "token_limit_reached": false,
+          "eos_emitted": true
+        },
+        "clips_reached": false,
+        "original_execution_status": "error"
+      }
+    }
+  ]
+}

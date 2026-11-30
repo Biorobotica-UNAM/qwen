@@ -1,0 +1,1337 @@
+{
+  "diagnostic_version": "entities-1.1-20261110",
+  "date": "2026-11-10",
+  "authorization": "Usuario: para el análisis bedside table = side table",
+  "aliases": {
+    "bedside table": "side table",
+    "side table": "side table",
+    "side tables": "side table"
+  },
+  "plural_evidence": "qwen_gpsr/domain/command_normalizer.py: side table se normaliza a side tables",
+  "scope": "Solo argumentos de ubicación/destino, para los tres sistemas; no se infiere sinonimia general.",
+  "training_absence_status": "Informado por el usuario; esta corrección no certifica una auditoría del corpus de entrenamiento.",
+  "approved_data_and_raw_results_modified": false,
+  "semantic_verdicts_modified": false,
+  "changes": [
+    {
+      "run_id": "b919835e-e34e-4a55-b06a-0c3520a3adc0",
+      "model": "qwen3b_clips",
+      "case_id": "COMP-015-C",
+      "repetition": 1,
+      "before_alias_match": false,
+      "corrected_entity_match": true,
+      "goals_pred": [
+        "go(shelf)",
+        "find(sponge, kind=object)",
+        "take(sponge)",
+        "place(sponge, at=sink)",
+        "go(bookshelf)",
+        "find(rubiks cube, kind=object)",
+        "take(rubiks cube)",
+        "place(rubiks cube, at=side tables)"
+      ],
+      "goals_ref": [
+        "go(shelf)",
+        "find(sponge, kind=object)",
+        "take(sponge)",
+        "place(sponge, at=sink)",
+        "go(bookshelf)",
+        "find(rubiks_cube, kind=object)",
+        "take(rubiks_cube)",
+        "place(rubiks_cube, at=bedside_table)"
+      ]
+    },
+    {
+      "run_id": "f939be68-93cd-428b-9375-6aeeb6ef3d85",
+      "model": "qwen3b_clips",
+      "case_id": "COMP-015-C",
+      "repetition": 2,
+      "before_alias_match": false,
+      "corrected_entity_match": true,
+      "goals_pred": [
+        "go(shelf)",
+        "find(sponge, kind=object)",
+        "take(sponge)",
+        "place(sponge, at=sink)",
+        "go(bookshelf)",
+        "find(rubiks cube, kind=object)",
+        "take(rubiks cube)",
+        "place(rubiks cube, at=side tables)"
+      ],
+      "goals_ref": [
+        "go(shelf)",
+        "find(sponge, kind=object)",
+        "take(sponge)",
+        "place(sponge, at=sink)",
+        "go(bookshelf)",
+        "find(rubiks_cube, kind=object)",
+        "take(rubiks_cube)",
+        "place(rubiks_cube, at=bedside_table)"
+      ]
+    },
+    {
+      "run_id": "d24baec7-310b-4234-aa8a-ce31821295c5",
+      "model": "qwen3b_clips",
+      "case_id": "COMP-015-C",
+      "repetition": 3,
+      "before_alias_match": false,
+      "corrected_entity_match": true,
+      "goals_pred": [
+        "go(shelf)",
+        "find(sponge, kind=object)",
+        "take(sponge)",
+        "place(sponge, at=sink)",
+        "go(bookshelf)",
+        "find(rubiks cube, kind=object)",
+        "take(rubiks cube)",
+        "place(rubiks cube, at=side tables)"
+      ],
+      "goals_ref": [
+        "go(shelf)",
+        "find(sponge, kind=object)",
+        "take(sponge)",
+        "place(sponge, at=sink)",
+        "go(bookshelf)",
+        "find(rubiks_cube, kind=object)",
+        "take(rubiks_cube)",
+        "place(rubiks_cube, at=bedside_table)"
+      ]
+    },
+    {
+      "run_id": "5770bee0-80b4-474f-8723-5c621e4ba558",
+      "model": "qwen3b_clips",
+      "case_id": "COMP-015-C",
+      "repetition": 4,
+      "before_alias_match": false,
+      "corrected_entity_match": true,
+      "goals_pred": [
+        "go(shelf)",
+        "find(sponge, kind=object)",
+        "take(sponge)",
+        "place(sponge, at=sink)",
+        "go(bookshelf)",
+        "find(rubiks cube, kind=object)",
+        "take(rubiks cube)",
+        "place(rubiks cube, at=side tables)"
+      ],
+      "goals_ref": [
+        "go(shelf)",
+        "find(sponge, kind=object)",
+        "take(sponge)",
+        "place(sponge, at=sink)",
+        "go(bookshelf)",
+        "find(rubiks_cube, kind=object)",
+        "take(rubiks_cube)",
+        "place(rubiks_cube, at=bedside_table)"
+      ]
+    },
+    {
+      "run_id": "68011138-a236-4102-ba41-823fbe495bec",
+      "model": "qwen3b_clips",
+      "case_id": "COMP-015-C",
+      "repetition": 5,
+      "before_alias_match": false,
+      "corrected_entity_match": true,
+      "goals_pred": [
+        "go(shelf)",
+        "find(sponge, kind=object)",
+        "take(sponge)",
+        "place(sponge, at=sink)",
+        "go(bookshelf)",
+        "find(rubiks cube, kind=object)",
+        "take(rubiks cube)",
+        "place(rubiks cube, at=side tables)"
+      ],
+      "goals_ref": [
+        "go(shelf)",
+        "find(sponge, kind=object)",
+        "take(sponge)",
+        "place(sponge, at=sink)",
+        "go(bookshelf)",
+        "find(rubiks_cube, kind=object)",
+        "take(rubiks_cube)",
+        "place(rubiks_cube, at=bedside_table)"
+      ]
+    },
+    {
+      "run_id": "c5a15b7b-a156-4442-bd3b-f2610a97bf3c",
+      "model": "qwen7b_clips",
+      "case_id": "COMP-015-C",
+      "repetition": 1,
+      "before_alias_match": false,
+      "corrected_entity_match": true,
+      "goals_pred": [
+        "go(shelf)",
+        "find(sponge, kind=object)",
+        "take(sponge)",
+        "place(sponge, at=sink)",
+        "go(bookshelf)",
+        "find(rubiks cube, kind=object)",
+        "take(rubiks cube)",
+        "place(rubiks cube, at=side tables)"
+      ],
+      "goals_ref": [
+        "go(shelf)",
+        "find(sponge, kind=object)",
+        "take(sponge)",
+        "place(sponge, at=sink)",
+        "go(bookshelf)",
+        "find(rubiks_cube, kind=object)",
+        "take(rubiks_cube)",
+        "place(rubiks_cube, at=bedside_table)"
+      ]
+    },
+    {
+      "run_id": "ac73dcd6-8c06-4f91-a6ca-b296fafdcb9b",
+      "model": "qwen7b_clips",
+      "case_id": "COMP-015-C",
+      "repetition": 2,
+      "before_alias_match": false,
+      "corrected_entity_match": true,
+      "goals_pred": [
+        "go(shelf)",
+        "find(sponge, kind=object)",
+        "take(sponge)",
+        "place(sponge, at=sink)",
+        "go(bookshelf)",
+        "find(rubiks cube, kind=object)",
+        "take(rubiks cube)",
+        "place(rubiks cube, at=side tables)"
+      ],
+      "goals_ref": [
+        "go(shelf)",
+        "find(sponge, kind=object)",
+        "take(sponge)",
+        "place(sponge, at=sink)",
+        "go(bookshelf)",
+        "find(rubiks_cube, kind=object)",
+        "take(rubiks_cube)",
+        "place(rubiks_cube, at=bedside_table)"
+      ]
+    },
+    {
+      "run_id": "43ef55ee-7882-49e2-97b9-ab4b6bc37e24",
+      "model": "qwen7b_clips",
+      "case_id": "COMP-015-C",
+      "repetition": 3,
+      "before_alias_match": false,
+      "corrected_entity_match": true,
+      "goals_pred": [
+        "go(shelf)",
+        "find(sponge, kind=object)",
+        "take(sponge)",
+        "place(sponge, at=sink)",
+        "go(bookshelf)",
+        "find(rubiks cube, kind=object)",
+        "take(rubiks cube)",
+        "place(rubiks cube, at=side tables)"
+      ],
+      "goals_ref": [
+        "go(shelf)",
+        "find(sponge, kind=object)",
+        "take(sponge)",
+        "place(sponge, at=sink)",
+        "go(bookshelf)",
+        "find(rubiks_cube, kind=object)",
+        "take(rubiks_cube)",
+        "place(rubiks_cube, at=bedside_table)"
+      ]
+    },
+    {
+      "run_id": "e6004c59-2a16-4dea-a80c-4a4c81576131",
+      "model": "qwen7b_clips",
+      "case_id": "COMP-015-C",
+      "repetition": 4,
+      "before_alias_match": false,
+      "corrected_entity_match": true,
+      "goals_pred": [
+        "go(shelf)",
+        "find(sponge, kind=object)",
+        "take(sponge)",
+        "place(sponge, at=sink)",
+        "go(bookshelf)",
+        "find(rubiks cube, kind=object)",
+        "take(rubiks cube)",
+        "place(rubiks cube, at=side tables)"
+      ],
+      "goals_ref": [
+        "go(shelf)",
+        "find(sponge, kind=object)",
+        "take(sponge)",
+        "place(sponge, at=sink)",
+        "go(bookshelf)",
+        "find(rubiks_cube, kind=object)",
+        "take(rubiks_cube)",
+        "place(rubiks_cube, at=bedside_table)"
+      ]
+    },
+    {
+      "run_id": "7330bb36-04ec-45d5-97db-c408cb8612ec",
+      "model": "qwen7b_clips",
+      "case_id": "COMP-015-C",
+      "repetition": 5,
+      "before_alias_match": false,
+      "corrected_entity_match": true,
+      "goals_pred": [
+        "go(shelf)",
+        "find(sponge, kind=object)",
+        "take(sponge)",
+        "place(sponge, at=sink)",
+        "go(bookshelf)",
+        "find(rubiks cube, kind=object)",
+        "take(rubiks cube)",
+        "place(rubiks cube, at=side tables)"
+      ],
+      "goals_ref": [
+        "go(shelf)",
+        "find(sponge, kind=object)",
+        "take(sponge)",
+        "place(sponge, at=sink)",
+        "go(bookshelf)",
+        "find(rubiks_cube, kind=object)",
+        "take(rubiks_cube)",
+        "place(rubiks_cube, at=bedside_table)"
+      ]
+    },
+    {
+      "run_id": "c3381f75-cd0f-4eec-ad25-02a6a28366ef",
+      "model": "gpt_direct",
+      "case_id": "COMP-015-C",
+      "repetition": 1,
+      "before_alias_match": false,
+      "corrected_entity_match": true,
+      "goals_pred": [
+        "go(shelf)",
+        "find(sponge, kind=object)",
+        "take(sponge)",
+        "place(sponge, at=sink)",
+        "go(bookshelf)",
+        "find(rubiks cube, kind=object)",
+        "take(rubiks cube)",
+        "place(rubiks cube, at=side tables)"
+      ],
+      "goals_ref": [
+        "go(shelf)",
+        "find(sponge, kind=object)",
+        "take(sponge)",
+        "place(sponge, at=sink)",
+        "go(bookshelf)",
+        "find(rubiks_cube, kind=object)",
+        "take(rubiks_cube)",
+        "place(rubiks_cube, at=bedside_table)"
+      ]
+    },
+    {
+      "run_id": "594af3e6-19dc-474e-b262-7929601672e2",
+      "model": "gpt_direct",
+      "case_id": "COMP-015-C",
+      "repetition": 2,
+      "before_alias_match": false,
+      "corrected_entity_match": true,
+      "goals_pred": [
+        "go(shelf)",
+        "find(sponge, kind=object)",
+        "take(sponge)",
+        "place(sponge, at=sink)",
+        "go(bookshelf)",
+        "find(rubiks cube, kind=object)",
+        "take(rubiks cube)",
+        "place(rubiks cube, at=side tables)"
+      ],
+      "goals_ref": [
+        "go(shelf)",
+        "find(sponge, kind=object)",
+        "take(sponge)",
+        "place(sponge, at=sink)",
+        "go(bookshelf)",
+        "find(rubiks_cube, kind=object)",
+        "take(rubiks_cube)",
+        "place(rubiks_cube, at=bedside_table)"
+      ]
+    },
+    {
+      "run_id": "03e7469e-9b85-4f59-a17b-51252535bafb",
+      "model": "gpt_direct",
+      "case_id": "COMP-015-C",
+      "repetition": 3,
+      "before_alias_match": false,
+      "corrected_entity_match": true,
+      "goals_pred": [
+        "go(shelf)",
+        "find(sponge, kind=object)",
+        "take(sponge)",
+        "place(sponge, at=sink)",
+        "go(bookshelf)",
+        "find(rubiks cube, kind=object)",
+        "take(rubiks cube)",
+        "place(rubiks cube, at=side tables)"
+      ],
+      "goals_ref": [
+        "go(shelf)",
+        "find(sponge, kind=object)",
+        "take(sponge)",
+        "place(sponge, at=sink)",
+        "go(bookshelf)",
+        "find(rubiks_cube, kind=object)",
+        "take(rubiks_cube)",
+        "place(rubiks_cube, at=bedside_table)"
+      ]
+    },
+    {
+      "run_id": "084e024d-63b7-46c9-b65f-a6dec0c3e918",
+      "model": "gpt_direct",
+      "case_id": "COMP-015-C",
+      "repetition": 4,
+      "before_alias_match": false,
+      "corrected_entity_match": true,
+      "goals_pred": [
+        "go(shelf)",
+        "find(sponge, kind=object)",
+        "take(sponge)",
+        "place(sponge, at=sink)",
+        "go(bookshelf)",
+        "find(rubiks cube, kind=object)",
+        "take(rubiks cube)",
+        "place(rubiks cube, at=side tables)"
+      ],
+      "goals_ref": [
+        "go(shelf)",
+        "find(sponge, kind=object)",
+        "take(sponge)",
+        "place(sponge, at=sink)",
+        "go(bookshelf)",
+        "find(rubiks_cube, kind=object)",
+        "take(rubiks_cube)",
+        "place(rubiks_cube, at=bedside_table)"
+      ]
+    },
+    {
+      "run_id": "9a6f3c51-166f-4e21-b335-52f2dee2aad7",
+      "model": "gpt_direct",
+      "case_id": "COMP-015-C",
+      "repetition": 5,
+      "before_alias_match": false,
+      "corrected_entity_match": true,
+      "goals_pred": [
+        "go(shelf)",
+        "find(sponge, kind=object)",
+        "take(sponge)",
+        "place(sponge, at=sink)",
+        "go(bookshelf)",
+        "find(rubiks cube, kind=object)",
+        "take(rubiks cube)",
+        "place(rubiks cube, at=side tables)"
+      ],
+      "goals_ref": [
+        "go(shelf)",
+        "find(sponge, kind=object)",
+        "take(sponge)",
+        "place(sponge, at=sink)",
+        "go(bookshelf)",
+        "find(rubiks_cube, kind=object)",
+        "take(rubiks_cube)",
+        "place(rubiks_cube, at=bedside_table)"
+      ]
+    },
+    {
+      "run_id": "c01dbaa9-254c-40e4-80e2-138289b9e523",
+      "model": "qwen3b_clips",
+      "case_id": "MAIN-021-C",
+      "repetition": 1,
+      "before_alias_match": false,
+      "corrected_entity_match": true,
+      "goals_pred": [
+        "go(refrigerator)",
+        "find(milk, kind=object)",
+        "take(milk)",
+        "place(milk, at=side tables)"
+      ],
+      "goals_ref": [
+        "go(refrigerator)",
+        "find(milk, kind=object)",
+        "take(milk)",
+        "place(milk, at=bedside_table)"
+      ]
+    },
+    {
+      "run_id": "d303f376-f662-4db1-aec0-0ef6df15f204",
+      "model": "qwen3b_clips",
+      "case_id": "MAIN-021-C",
+      "repetition": 2,
+      "before_alias_match": false,
+      "corrected_entity_match": true,
+      "goals_pred": [
+        "go(refrigerator)",
+        "find(milk, kind=object)",
+        "take(milk)",
+        "place(milk, at=side tables)"
+      ],
+      "goals_ref": [
+        "go(refrigerator)",
+        "find(milk, kind=object)",
+        "take(milk)",
+        "place(milk, at=bedside_table)"
+      ]
+    },
+    {
+      "run_id": "b8220846-1838-427b-bf97-fedd1528b8a2",
+      "model": "qwen3b_clips",
+      "case_id": "MAIN-021-C",
+      "repetition": 3,
+      "before_alias_match": false,
+      "corrected_entity_match": true,
+      "goals_pred": [
+        "go(refrigerator)",
+        "find(milk, kind=object)",
+        "take(milk)",
+        "place(milk, at=side tables)"
+      ],
+      "goals_ref": [
+        "go(refrigerator)",
+        "find(milk, kind=object)",
+        "take(milk)",
+        "place(milk, at=bedside_table)"
+      ]
+    },
+    {
+      "run_id": "b11817c8-f2c6-46df-b42f-0577c6168be5",
+      "model": "qwen3b_clips",
+      "case_id": "MAIN-021-C",
+      "repetition": 4,
+      "before_alias_match": false,
+      "corrected_entity_match": true,
+      "goals_pred": [
+        "go(refrigerator)",
+        "find(milk, kind=object)",
+        "take(milk)",
+        "place(milk, at=side tables)"
+      ],
+      "goals_ref": [
+        "go(refrigerator)",
+        "find(milk, kind=object)",
+        "take(milk)",
+        "place(milk, at=bedside_table)"
+      ]
+    },
+    {
+      "run_id": "356732bf-6920-4acf-a7c5-1e1f9e164ef8",
+      "model": "qwen3b_clips",
+      "case_id": "MAIN-021-C",
+      "repetition": 5,
+      "before_alias_match": false,
+      "corrected_entity_match": true,
+      "goals_pred": [
+        "go(refrigerator)",
+        "find(milk, kind=object)",
+        "take(milk)",
+        "place(milk, at=side tables)"
+      ],
+      "goals_ref": [
+        "go(refrigerator)",
+        "find(milk, kind=object)",
+        "take(milk)",
+        "place(milk, at=bedside_table)"
+      ]
+    },
+    {
+      "run_id": "c10db6c3-3cad-464c-b7b5-9f177dd99414",
+      "model": "qwen7b_clips",
+      "case_id": "MAIN-021-C",
+      "repetition": 1,
+      "before_alias_match": false,
+      "corrected_entity_match": true,
+      "goals_pred": [
+        "go(refrigerator)",
+        "find(milk, kind=object)",
+        "take(milk)",
+        "place(milk, at=side tables)"
+      ],
+      "goals_ref": [
+        "go(refrigerator)",
+        "find(milk, kind=object)",
+        "take(milk)",
+        "place(milk, at=bedside_table)"
+      ]
+    },
+    {
+      "run_id": "9df991e7-633b-42ea-8612-6475b53ca614",
+      "model": "qwen7b_clips",
+      "case_id": "MAIN-021-C",
+      "repetition": 2,
+      "before_alias_match": false,
+      "corrected_entity_match": true,
+      "goals_pred": [
+        "go(refrigerator)",
+        "find(milk, kind=object)",
+        "take(milk)",
+        "place(milk, at=side tables)"
+      ],
+      "goals_ref": [
+        "go(refrigerator)",
+        "find(milk, kind=object)",
+        "take(milk)",
+        "place(milk, at=bedside_table)"
+      ]
+    },
+    {
+      "run_id": "bb4cc5a9-9743-4ad0-b67f-3144b83f320b",
+      "model": "qwen7b_clips",
+      "case_id": "MAIN-021-C",
+      "repetition": 3,
+      "before_alias_match": false,
+      "corrected_entity_match": true,
+      "goals_pred": [
+        "go(refrigerator)",
+        "find(milk, kind=object)",
+        "take(milk)",
+        "place(milk, at=side tables)"
+      ],
+      "goals_ref": [
+        "go(refrigerator)",
+        "find(milk, kind=object)",
+        "take(milk)",
+        "place(milk, at=bedside_table)"
+      ]
+    },
+    {
+      "run_id": "2e2b69e7-a4f8-473e-8ada-4f48061d540b",
+      "model": "qwen7b_clips",
+      "case_id": "MAIN-021-C",
+      "repetition": 4,
+      "before_alias_match": false,
+      "corrected_entity_match": true,
+      "goals_pred": [
+        "go(refrigerator)",
+        "find(milk, kind=object)",
+        "take(milk)",
+        "place(milk, at=side tables)"
+      ],
+      "goals_ref": [
+        "go(refrigerator)",
+        "find(milk, kind=object)",
+        "take(milk)",
+        "place(milk, at=bedside_table)"
+      ]
+    },
+    {
+      "run_id": "51d4aaaa-ebd5-4e50-80f7-22b057044ce5",
+      "model": "qwen7b_clips",
+      "case_id": "MAIN-021-C",
+      "repetition": 5,
+      "before_alias_match": false,
+      "corrected_entity_match": true,
+      "goals_pred": [
+        "go(refrigerator)",
+        "find(milk, kind=object)",
+        "take(milk)",
+        "place(milk, at=side tables)"
+      ],
+      "goals_ref": [
+        "go(refrigerator)",
+        "find(milk, kind=object)",
+        "take(milk)",
+        "place(milk, at=bedside_table)"
+      ]
+    },
+    {
+      "run_id": "31773034-addb-41a3-be13-88de9cc5e71b",
+      "model": "gpt_direct",
+      "case_id": "MAIN-021-C",
+      "repetition": 1,
+      "before_alias_match": false,
+      "corrected_entity_match": true,
+      "goals_pred": [
+        "go(refrigerator)",
+        "find(milk, kind=object)",
+        "take(milk)",
+        "place(milk, at=side tables)"
+      ],
+      "goals_ref": [
+        "go(refrigerator)",
+        "find(milk, kind=object)",
+        "take(milk)",
+        "place(milk, at=bedside_table)"
+      ]
+    },
+    {
+      "run_id": "ab0d4368-058b-4251-963d-2a06d187ac18",
+      "model": "gpt_direct",
+      "case_id": "MAIN-021-C",
+      "repetition": 2,
+      "before_alias_match": false,
+      "corrected_entity_match": true,
+      "goals_pred": [
+        "go(refrigerator)",
+        "find(milk, kind=object)",
+        "take(milk)",
+        "place(milk, at=side tables)"
+      ],
+      "goals_ref": [
+        "go(refrigerator)",
+        "find(milk, kind=object)",
+        "take(milk)",
+        "place(milk, at=bedside_table)"
+      ]
+    },
+    {
+      "run_id": "2f5e7879-95b1-4601-974f-cf53137c64a5",
+      "model": "gpt_direct",
+      "case_id": "MAIN-021-C",
+      "repetition": 3,
+      "before_alias_match": false,
+      "corrected_entity_match": true,
+      "goals_pred": [
+        "go(refrigerator)",
+        "find(milk, kind=object)",
+        "take(milk)",
+        "place(milk, at=side tables)"
+      ],
+      "goals_ref": [
+        "go(refrigerator)",
+        "find(milk, kind=object)",
+        "take(milk)",
+        "place(milk, at=bedside_table)"
+      ]
+    },
+    {
+      "run_id": "ca8843d1-402b-4b08-976a-f6e269ae6fbb",
+      "model": "gpt_direct",
+      "case_id": "MAIN-021-C",
+      "repetition": 4,
+      "before_alias_match": false,
+      "corrected_entity_match": true,
+      "goals_pred": [
+        "go(refrigerator)",
+        "find(milk, kind=object)",
+        "take(milk)",
+        "place(milk, at=side tables)"
+      ],
+      "goals_ref": [
+        "go(refrigerator)",
+        "find(milk, kind=object)",
+        "take(milk)",
+        "place(milk, at=bedside_table)"
+      ]
+    },
+    {
+      "run_id": "4736d102-fc48-4df1-8a6c-9c074b9b4c2a",
+      "model": "gpt_direct",
+      "case_id": "MAIN-021-C",
+      "repetition": 5,
+      "before_alias_match": false,
+      "corrected_entity_match": true,
+      "goals_pred": [
+        "go(refrigerator)",
+        "find(milk, kind=object)",
+        "take(milk)",
+        "place(milk, at=side tables)"
+      ],
+      "goals_ref": [
+        "go(refrigerator)",
+        "find(milk, kind=object)",
+        "take(milk)",
+        "place(milk, at=bedside_table)"
+      ]
+    },
+    {
+      "run_id": "3e7a57d1-7a18-4d66-ac6a-7ac1dd3a8956",
+      "model": "qwen3b_clips",
+      "case_id": "MAIN-021-L",
+      "repetition": 1,
+      "before_alias_match": false,
+      "corrected_entity_match": true,
+      "goals_pred": [
+        "go(refrigerator)",
+        "find(milk, kind=object)",
+        "take(milk)",
+        "place(milk, at=side tables)"
+      ],
+      "goals_ref": [
+        "go(refrigerator)",
+        "find(milk, kind=object)",
+        "take(milk)",
+        "place(milk, at=bedside_table)"
+      ]
+    },
+    {
+      "run_id": "6b0ac422-ba65-446e-b60f-4ced95826969",
+      "model": "qwen3b_clips",
+      "case_id": "MAIN-021-L",
+      "repetition": 2,
+      "before_alias_match": false,
+      "corrected_entity_match": true,
+      "goals_pred": [
+        "go(refrigerator)",
+        "find(milk, kind=object)",
+        "take(milk)",
+        "place(milk, at=side tables)"
+      ],
+      "goals_ref": [
+        "go(refrigerator)",
+        "find(milk, kind=object)",
+        "take(milk)",
+        "place(milk, at=bedside_table)"
+      ]
+    },
+    {
+      "run_id": "1732a5ac-09b8-4a64-afd0-511429283fa0",
+      "model": "qwen3b_clips",
+      "case_id": "MAIN-021-L",
+      "repetition": 3,
+      "before_alias_match": false,
+      "corrected_entity_match": true,
+      "goals_pred": [
+        "go(refrigerator)",
+        "find(milk, kind=object)",
+        "take(milk)",
+        "place(milk, at=side tables)"
+      ],
+      "goals_ref": [
+        "go(refrigerator)",
+        "find(milk, kind=object)",
+        "take(milk)",
+        "place(milk, at=bedside_table)"
+      ]
+    },
+    {
+      "run_id": "c32668d7-755a-44bb-ab90-ab91e8b70d68",
+      "model": "qwen3b_clips",
+      "case_id": "MAIN-021-L",
+      "repetition": 4,
+      "before_alias_match": false,
+      "corrected_entity_match": true,
+      "goals_pred": [
+        "go(refrigerator)",
+        "find(milk, kind=object)",
+        "take(milk)",
+        "place(milk, at=side tables)"
+      ],
+      "goals_ref": [
+        "go(refrigerator)",
+        "find(milk, kind=object)",
+        "take(milk)",
+        "place(milk, at=bedside_table)"
+      ]
+    },
+    {
+      "run_id": "72d80bb4-089c-4ee0-a824-8ff92008ea8c",
+      "model": "qwen3b_clips",
+      "case_id": "MAIN-021-L",
+      "repetition": 5,
+      "before_alias_match": false,
+      "corrected_entity_match": true,
+      "goals_pred": [
+        "go(refrigerator)",
+        "find(milk, kind=object)",
+        "take(milk)",
+        "place(milk, at=side tables)"
+      ],
+      "goals_ref": [
+        "go(refrigerator)",
+        "find(milk, kind=object)",
+        "take(milk)",
+        "place(milk, at=bedside_table)"
+      ]
+    },
+    {
+      "run_id": "1786bfa6-b780-4ee6-a9b8-6bbcee927c34",
+      "model": "qwen7b_clips",
+      "case_id": "MAIN-021-L",
+      "repetition": 1,
+      "before_alias_match": false,
+      "corrected_entity_match": true,
+      "goals_pred": [
+        "go(refrigerator)",
+        "find(milk, kind=object)",
+        "take(milk)",
+        "place(milk, at=side tables)"
+      ],
+      "goals_ref": [
+        "go(refrigerator)",
+        "find(milk, kind=object)",
+        "take(milk)",
+        "place(milk, at=bedside_table)"
+      ]
+    },
+    {
+      "run_id": "ee323570-6959-4292-beeb-3a27dcaab19d",
+      "model": "qwen7b_clips",
+      "case_id": "MAIN-021-L",
+      "repetition": 2,
+      "before_alias_match": false,
+      "corrected_entity_match": true,
+      "goals_pred": [
+        "go(refrigerator)",
+        "find(milk, kind=object)",
+        "take(milk)",
+        "place(milk, at=side tables)"
+      ],
+      "goals_ref": [
+        "go(refrigerator)",
+        "find(milk, kind=object)",
+        "take(milk)",
+        "place(milk, at=bedside_table)"
+      ]
+    },
+    {
+      "run_id": "53788ea8-1c70-486e-a322-e0f17765867e",
+      "model": "qwen7b_clips",
+      "case_id": "MAIN-021-L",
+      "repetition": 3,
+      "before_alias_match": false,
+      "corrected_entity_match": true,
+      "goals_pred": [
+        "go(refrigerator)",
+        "find(milk, kind=object)",
+        "take(milk)",
+        "place(milk, at=side tables)"
+      ],
+      "goals_ref": [
+        "go(refrigerator)",
+        "find(milk, kind=object)",
+        "take(milk)",
+        "place(milk, at=bedside_table)"
+      ]
+    },
+    {
+      "run_id": "78b00761-8cb4-4afc-b036-c3290b85250c",
+      "model": "qwen7b_clips",
+      "case_id": "MAIN-021-L",
+      "repetition": 4,
+      "before_alias_match": false,
+      "corrected_entity_match": true,
+      "goals_pred": [
+        "go(refrigerator)",
+        "find(milk, kind=object)",
+        "take(milk)",
+        "place(milk, at=side tables)"
+      ],
+      "goals_ref": [
+        "go(refrigerator)",
+        "find(milk, kind=object)",
+        "take(milk)",
+        "place(milk, at=bedside_table)"
+      ]
+    },
+    {
+      "run_id": "8a69f943-61eb-470c-969a-8545ecbd6af0",
+      "model": "qwen7b_clips",
+      "case_id": "MAIN-021-L",
+      "repetition": 5,
+      "before_alias_match": false,
+      "corrected_entity_match": true,
+      "goals_pred": [
+        "go(refrigerator)",
+        "find(milk, kind=object)",
+        "take(milk)",
+        "place(milk, at=side tables)"
+      ],
+      "goals_ref": [
+        "go(refrigerator)",
+        "find(milk, kind=object)",
+        "take(milk)",
+        "place(milk, at=bedside_table)"
+      ]
+    },
+    {
+      "run_id": "be459eae-3501-4a95-a342-1f4ffba4d482",
+      "model": "gpt_direct",
+      "case_id": "MAIN-021-L",
+      "repetition": 1,
+      "before_alias_match": false,
+      "corrected_entity_match": true,
+      "goals_pred": [
+        "go(refrigerator)",
+        "find(milk, kind=object)",
+        "take(milk)",
+        "place(milk, at=side tables)"
+      ],
+      "goals_ref": [
+        "go(refrigerator)",
+        "find(milk, kind=object)",
+        "take(milk)",
+        "place(milk, at=bedside_table)"
+      ]
+    },
+    {
+      "run_id": "bf3e0511-7717-4a2f-ba2a-5a3dc08777d7",
+      "model": "gpt_direct",
+      "case_id": "MAIN-021-L",
+      "repetition": 2,
+      "before_alias_match": false,
+      "corrected_entity_match": true,
+      "goals_pred": [
+        "go(refrigerator)",
+        "find(milk, kind=object)",
+        "take(milk)",
+        "place(milk, at=side tables)"
+      ],
+      "goals_ref": [
+        "go(refrigerator)",
+        "find(milk, kind=object)",
+        "take(milk)",
+        "place(milk, at=bedside_table)"
+      ]
+    },
+    {
+      "run_id": "76f39607-c0c6-4a41-91dc-9f0b4ea2cc7d",
+      "model": "gpt_direct",
+      "case_id": "MAIN-021-L",
+      "repetition": 3,
+      "before_alias_match": false,
+      "corrected_entity_match": true,
+      "goals_pred": [
+        "go(refrigerator)",
+        "find(milk, kind=object)",
+        "take(milk)",
+        "place(milk, at=side tables)"
+      ],
+      "goals_ref": [
+        "go(refrigerator)",
+        "find(milk, kind=object)",
+        "take(milk)",
+        "place(milk, at=bedside_table)"
+      ]
+    },
+    {
+      "run_id": "175f0cd3-96e1-463b-b1c2-8e1549a330ef",
+      "model": "gpt_direct",
+      "case_id": "MAIN-021-L",
+      "repetition": 4,
+      "before_alias_match": false,
+      "corrected_entity_match": true,
+      "goals_pred": [
+        "go(refrigerator)",
+        "find(milk, kind=object)",
+        "take(milk)",
+        "place(milk, at=side tables)"
+      ],
+      "goals_ref": [
+        "go(refrigerator)",
+        "find(milk, kind=object)",
+        "take(milk)",
+        "place(milk, at=bedside_table)"
+      ]
+    },
+    {
+      "run_id": "4b83e736-729f-4615-b89c-ae31dc3229c6",
+      "model": "gpt_direct",
+      "case_id": "MAIN-021-L",
+      "repetition": 5,
+      "before_alias_match": false,
+      "corrected_entity_match": true,
+      "goals_pred": [
+        "go(refrigerator)",
+        "find(milk, kind=object)",
+        "take(milk)",
+        "place(milk, at=side tables)"
+      ],
+      "goals_ref": [
+        "go(refrigerator)",
+        "find(milk, kind=object)",
+        "take(milk)",
+        "place(milk, at=bedside_table)"
+      ]
+    },
+    {
+      "run_id": "85d06dcd-fc73-4a86-80c4-7ddf7b2bef26",
+      "model": "qwen3b_clips",
+      "case_id": "MAIN-021-S",
+      "repetition": 1,
+      "before_alias_match": false,
+      "corrected_entity_match": true,
+      "goals_pred": [
+        "go(refrigerator)",
+        "find(milk, kind=object)",
+        "take(milk)",
+        "place(milk, at=side tables)"
+      ],
+      "goals_ref": [
+        "go(refrigerator)",
+        "find(milk, kind=object)",
+        "take(milk)",
+        "place(milk, at=bedside_table)"
+      ]
+    },
+    {
+      "run_id": "d29c46c1-7d8d-48f9-a12d-be62f92425cc",
+      "model": "qwen3b_clips",
+      "case_id": "MAIN-021-S",
+      "repetition": 2,
+      "before_alias_match": false,
+      "corrected_entity_match": true,
+      "goals_pred": [
+        "go(refrigerator)",
+        "find(milk, kind=object)",
+        "take(milk)",
+        "place(milk, at=side tables)"
+      ],
+      "goals_ref": [
+        "go(refrigerator)",
+        "find(milk, kind=object)",
+        "take(milk)",
+        "place(milk, at=bedside_table)"
+      ]
+    },
+    {
+      "run_id": "0dc39a89-792a-4ba5-bc61-f5ed1d31e5fa",
+      "model": "qwen3b_clips",
+      "case_id": "MAIN-021-S",
+      "repetition": 3,
+      "before_alias_match": false,
+      "corrected_entity_match": true,
+      "goals_pred": [
+        "go(refrigerator)",
+        "find(milk, kind=object)",
+        "take(milk)",
+        "place(milk, at=side tables)"
+      ],
+      "goals_ref": [
+        "go(refrigerator)",
+        "find(milk, kind=object)",
+        "take(milk)",
+        "place(milk, at=bedside_table)"
+      ]
+    },
+    {
+      "run_id": "010943c8-1468-4798-b377-a4a0dce951a2",
+      "model": "qwen3b_clips",
+      "case_id": "MAIN-021-S",
+      "repetition": 4,
+      "before_alias_match": false,
+      "corrected_entity_match": true,
+      "goals_pred": [
+        "go(refrigerator)",
+        "find(milk, kind=object)",
+        "take(milk)",
+        "place(milk, at=side tables)"
+      ],
+      "goals_ref": [
+        "go(refrigerator)",
+        "find(milk, kind=object)",
+        "take(milk)",
+        "place(milk, at=bedside_table)"
+      ]
+    },
+    {
+      "run_id": "72b31c59-498e-4038-91dd-7ce847b31c2a",
+      "model": "qwen3b_clips",
+      "case_id": "MAIN-021-S",
+      "repetition": 5,
+      "before_alias_match": false,
+      "corrected_entity_match": true,
+      "goals_pred": [
+        "go(refrigerator)",
+        "find(milk, kind=object)",
+        "take(milk)",
+        "place(milk, at=side tables)"
+      ],
+      "goals_ref": [
+        "go(refrigerator)",
+        "find(milk, kind=object)",
+        "take(milk)",
+        "place(milk, at=bedside_table)"
+      ]
+    },
+    {
+      "run_id": "f667dc17-b4f7-4089-8f20-65d1d34c0eb5",
+      "model": "qwen7b_clips",
+      "case_id": "MAIN-021-S",
+      "repetition": 1,
+      "before_alias_match": false,
+      "corrected_entity_match": true,
+      "goals_pred": [
+        "go(refrigerator)",
+        "find(milk, kind=object)",
+        "take(milk)",
+        "place(milk, at=side tables)"
+      ],
+      "goals_ref": [
+        "go(refrigerator)",
+        "find(milk, kind=object)",
+        "take(milk)",
+        "place(milk, at=bedside_table)"
+      ]
+    },
+    {
+      "run_id": "f5504a67-88a1-4957-aed0-1ee608e0c8dc",
+      "model": "qwen7b_clips",
+      "case_id": "MAIN-021-S",
+      "repetition": 2,
+      "before_alias_match": false,
+      "corrected_entity_match": true,
+      "goals_pred": [
+        "go(refrigerator)",
+        "find(milk, kind=object)",
+        "take(milk)",
+        "place(milk, at=side tables)"
+      ],
+      "goals_ref": [
+        "go(refrigerator)",
+        "find(milk, kind=object)",
+        "take(milk)",
+        "place(milk, at=bedside_table)"
+      ]
+    },
+    {
+      "run_id": "365fe9fe-1e2d-4025-9413-c643314b88c7",
+      "model": "qwen7b_clips",
+      "case_id": "MAIN-021-S",
+      "repetition": 3,
+      "before_alias_match": false,
+      "corrected_entity_match": true,
+      "goals_pred": [
+        "go(refrigerator)",
+        "find(milk, kind=object)",
+        "take(milk)",
+        "place(milk, at=side tables)"
+      ],
+      "goals_ref": [
+        "go(refrigerator)",
+        "find(milk, kind=object)",
+        "take(milk)",
+        "place(milk, at=bedside_table)"
+      ]
+    },
+    {
+      "run_id": "be162653-ef68-433e-91c7-8867a7375f0b",
+      "model": "qwen7b_clips",
+      "case_id": "MAIN-021-S",
+      "repetition": 4,
+      "before_alias_match": false,
+      "corrected_entity_match": true,
+      "goals_pred": [
+        "go(refrigerator)",
+        "find(milk, kind=object)",
+        "take(milk)",
+        "place(milk, at=side tables)"
+      ],
+      "goals_ref": [
+        "go(refrigerator)",
+        "find(milk, kind=object)",
+        "take(milk)",
+        "place(milk, at=bedside_table)"
+      ]
+    },
+    {
+      "run_id": "89de881a-4eef-4ca3-b1f0-c90c24fd5282",
+      "model": "qwen7b_clips",
+      "case_id": "MAIN-021-S",
+      "repetition": 5,
+      "before_alias_match": false,
+      "corrected_entity_match": true,
+      "goals_pred": [
+        "go(refrigerator)",
+        "find(milk, kind=object)",
+        "take(milk)",
+        "place(milk, at=side tables)"
+      ],
+      "goals_ref": [
+        "go(refrigerator)",
+        "find(milk, kind=object)",
+        "take(milk)",
+        "place(milk, at=bedside_table)"
+      ]
+    },
+    {
+      "run_id": "7d54d82b-6188-4086-b943-415756543541",
+      "model": "gpt_direct",
+      "case_id": "MAIN-021-S",
+      "repetition": 1,
+      "before_alias_match": false,
+      "corrected_entity_match": true,
+      "goals_pred": [
+        "go(refrigerator)",
+        "find(milk, kind=object)",
+        "take(milk)",
+        "place(milk, at=side tables)"
+      ],
+      "goals_ref": [
+        "go(refrigerator)",
+        "find(milk, kind=object)",
+        "take(milk)",
+        "place(milk, at=bedside_table)"
+      ]
+    },
+    {
+      "run_id": "0f74d532-0c34-43b4-9b3e-b8e24a851a6b",
+      "model": "gpt_direct",
+      "case_id": "MAIN-021-S",
+      "repetition": 2,
+      "before_alias_match": false,
+      "corrected_entity_match": true,
+      "goals_pred": [
+        "go(refrigerator)",
+        "find(milk, kind=object)",
+        "take(milk)",
+        "place(milk, at=side tables)"
+      ],
+      "goals_ref": [
+        "go(refrigerator)",
+        "find(milk, kind=object)",
+        "take(milk)",
+        "place(milk, at=bedside_table)"
+      ]
+    },
+    {
+      "run_id": "e19c7c50-25a1-456c-8247-6054ab404a9d",
+      "model": "gpt_direct",
+      "case_id": "MAIN-021-S",
+      "repetition": 3,
+      "before_alias_match": false,
+      "corrected_entity_match": true,
+      "goals_pred": [
+        "go(refrigerator)",
+        "find(milk, kind=object)",
+        "take(milk)",
+        "place(milk, at=side tables)"
+      ],
+      "goals_ref": [
+        "go(refrigerator)",
+        "find(milk, kind=object)",
+        "take(milk)",
+        "place(milk, at=bedside_table)"
+      ]
+    },
+    {
+      "run_id": "c89b8a44-46a5-4587-9e8a-bf51912c4ac0",
+      "model": "gpt_direct",
+      "case_id": "MAIN-021-S",
+      "repetition": 4,
+      "before_alias_match": false,
+      "corrected_entity_match": true,
+      "goals_pred": [
+        "go(refrigerator)",
+        "find(milk, kind=object)",
+        "take(milk)",
+        "place(milk, at=side tables)"
+      ],
+      "goals_ref": [
+        "go(refrigerator)",
+        "find(milk, kind=object)",
+        "take(milk)",
+        "place(milk, at=bedside_table)"
+      ]
+    },
+    {
+      "run_id": "8b3505de-c7ea-494e-9fc8-4873fe0c0d2c",
+      "model": "gpt_direct",
+      "case_id": "MAIN-021-S",
+      "repetition": 5,
+      "before_alias_match": false,
+      "corrected_entity_match": true,
+      "goals_pred": [
+        "go(refrigerator)",
+        "find(milk, kind=object)",
+        "take(milk)",
+        "place(milk, at=side tables)"
+      ],
+      "goals_ref": [
+        "go(refrigerator)",
+        "find(milk, kind=object)",
+        "take(milk)",
+        "place(milk, at=bedside_table)"
+      ]
+    }
+  ]
+}

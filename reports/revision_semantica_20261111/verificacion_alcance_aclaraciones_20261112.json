@@ -1,0 +1,15 @@
+{
+  "date_local": "2026-11-12",
+  "clarification_groups": 55,
+  "clarification_records": 155,
+  "other_groups_preserved": 924,
+  "selected_results": 4500,
+  "figures": 11,
+  "human_notes_preserved": true,
+  "nonverifiable_plan_verdicts_preserved": true,
+  "report_and_html_future_work_verified": true,
+  "source_and_output_hashes_verified": true,
+  "tests_passed": 7,
+  "review_csv_sha256": "50fdf3a6a236e9c6d05ae9f8c83a83ac7da60cab37ea1ba67ea0b0d8eb8b9559",
+  "scope_policy_sha256": "f93f16b19a4c882904d737095bc877f66180ca920c7afce9683c03a606ecb7c7"
+}

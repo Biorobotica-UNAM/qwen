@@ -73,3 +73,8 @@ archives/
 
 # Campañas locales con respuestas originales y diarios
 /reports/experiments/
+
+# Productos regenerables de la entrega; las fuentes y el inventario sí se conservan.
+/.venv-analisis/
+/reproducibilidad/salidas/
+/reproducibilidad/entrega/

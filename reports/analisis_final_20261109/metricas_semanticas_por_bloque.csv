@@ -1,0 +1,16 @@
+﻿model,block,attempts,task_evaluable_n,task_not_applicable_n,plans_completed_n,plans_on_evaluable_tasks_n,plans_fulfilled_n,plans_failed_n,plans_unverifiable_n,plans_pending_n,task_resolution_n,task_resolution_rate,fulfillment_among_plans_rate,task_plan_failure_n,task_technical_error_n,task_adequate_rejection_n,task_inadequate_rejection_n,task_clarification_n,task_unverifiable_n,task_pending_n,technical_error_n,unadmitted_plan_n,rejections_n,adequate_rejections_n,inadequate_rejections_n,unverifiable_rejections_n,pending_rejections_n,adequate_rejection_rate,clarifications_n,human_review_registered_n
+qwen3b_clips,all,1500,1260,240,1295,1160,1000,295,0,0,1000,0.7936507936507936,0.7722007722007722,160,100,0,0,0,0,0,205,135,0,0,0,0,0,,0,0
+qwen3b_clips,principal,900,900,0,845,845,845,0,0,0,845,0.9388888888888889,1.0,0,55,0,0,0,0,0,55,0,0,0,0,0,0,,0,0
+qwen3b_clips,composition,200,200,0,170,170,150,20,0,0,150,0.75,0.8823529411764706,20,30,0,0,0,0,0,30,0,0,0,0,0,0,,0,0
+qwen3b_clips,limits,200,160,40,150,145,5,145,0,0,5,0.03125,0.03333333333333333,140,15,0,0,0,0,0,50,5,0,0,0,0,0,,0,0
+qwen3b_clips,ambiguity,200,0,200,130,0,0,130,0,0,0,,0.0,0,0,0,0,0,0,0,70,130,0,0,0,0,0,,0,0
+qwen7b_clips,all,1500,1260,240,1370,1205,1045,325,0,0,1045,0.8293650793650794,0.7627737226277372,160,55,0,0,0,0,0,130,165,0,0,0,0,0,,0,0
+qwen7b_clips,principal,900,900,0,900,900,900,0,0,0,900,1.0,1.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,0,0
+qwen7b_clips,composition,200,200,0,175,175,140,35,0,0,140,0.7,0.8,35,25,0,0,0,0,0,25,0,0,0,0,0,0,,0,0
+qwen7b_clips,limits,200,160,40,145,130,5,140,0,0,5,0.03125,0.034482758620689655,125,30,0,0,0,0,0,55,15,0,0,0,0,0,,0,0
+qwen7b_clips,ambiguity,200,0,200,150,0,0,150,0,0,0,,0.0,0,0,0,0,0,0,0,50,150,0,0,0,0,0,,0,0
+gpt_direct,all,1500,1260,240,1207,1207,1088,119,0,0,1088,0.8634920634920635,0.9014084507042254,119,0,36,13,4,0,0,0,0,138,125,13,0,0,0.9057971014492754,155,0
+gpt_direct,principal,900,900,0,891,891,888,3,0,0,888,0.9866666666666667,0.9966329966329966,3,0,0,9,0,0,0,0,0,9,0,9,0,0,0.0,0,0
+gpt_direct,composition,200,200,0,200,200,198,2,0,0,198,0.99,0.99,2,0,0,0,0,0,0,0,0,0,0,0,0,0,,0,0
+gpt_direct,limits,200,160,40,116,116,2,114,0,0,2,0.0125,0.017241379310344827,114,0,36,4,4,0,0,0,0,80,76,4,0,0,0.95,4,0
+gpt_direct,ambiguity,200,0,200,0,0,0,0,0,0,0,,,0,0,0,0,0,0,0,0,0,49,49,0,0,0,1.0,151,0

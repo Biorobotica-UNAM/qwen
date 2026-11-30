@@ -216,7 +216,7 @@ class Backend:
             goals = reference.get('goals_ref')
             block['reference_version'] = reference.get('reference_version') or self.config['reference_version']
             block['goals_reference_input'] = goals
-            if goals is None:
+            if goals is None or reference.get('control_applicable') is False:
                 raise ExperimentError('ReferenceNotApplicable', 'No hay objetivos ejecutables aplicables para el control')
         with self.stage('adaptation'):
             gi = goals_issues(goals)

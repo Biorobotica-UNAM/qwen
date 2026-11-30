@@ -1,0 +1,241 @@
+{
+  "version": "final-config-1.0",
+  "status": "technical_configuration_frozen_campaigns_prepared_not_executed",
+  "final_execution_started": false,
+  "dataset": "data/final_v1_20261108",
+  "dataset_manifest_sha256": "c0f2d4377236e0e3291d3d86f7943bccf0bffad0ce9a8c1cd15c1ead16115afc",
+  "orders": 300,
+  "blocks": {
+    "principal": 180,
+    "composition": 40,
+    "limits": 40,
+    "ambiguity": 40
+  },
+  "repetitions": 5,
+  "primary_model_attempts": 4500,
+  "gpt_primary_requests": 1500,
+  "controls": {
+    "applicable_orders": 236,
+    "repetitions": 1,
+    "reason": "deterministic symbolic diagnostic; excluded from architecture comparison"
+  },
+  "timeouts_seconds": {
+    "model_request": 90,
+    "planning": 10,
+    "total": 105
+  },
+  "concurrency": 1,
+  "automatic_retries": 0,
+  "order_seed": 20261108,
+  "bootstrap": {
+    "replications": 10000,
+    "seed": 20261109,
+    "confidence": 0.95,
+    "primary_cluster": "scenario_id",
+    "sensitivity_cluster": "intent_id",
+    "paired": true
+  },
+  "secondary_review": {
+    "available": false,
+    "source": "explicit user confirmation in chat",
+    "inter_reviewer_agreement": "not_applicable",
+    "reason": "single reviewer; no independent second review"
+  },
+  "primary_reviewer": "Sergio",
+  "api_budget": {
+    "currency": "USD",
+    "maximum": 15,
+    "scope": "1500 primary GPT requests",
+    "source": "explicit user confirmation in chat",
+    "cost_estimate_not_guarantee": 11,
+    "automated_dollar_enforcement": false,
+    "monitoring": "GPT batches of at most 50 new requests; verify attributable provider Usage and remaining balance before each continuation; stop without margin"
+  },
+  "calendar": {
+    "start": "after_technical_closure_and_explicit_start_instruction",
+    "date": "not fixed; initiation is event-based after explicit launch instruction"
+  },
+  "gpt": {
+    "model": "gpt-5.6-terra",
+    "parameters": {
+      "max_output_tokens": 8192,
+      "store": false
+    },
+    "pause_seconds": 2,
+    "temperature": "provider default; omitted",
+    "reasoning": "provider default; omitted"
+  },
+  "qwen": {
+    "variants": [
+      "Qwen/Qwen2.5-3B",
+      "Qwen/Qwen2.5-7B"
+    ],
+    "do_sample": false,
+    "max_new_tokens": 128,
+    "repetition_penalty": 1.05,
+    "one_loaded_model_per_gpu": true,
+    "runtime": {
+      "device_map": "cuda:0",
+      "cpu_offload": false,
+      "cpu_threads": 16,
+      "allow_tf32": true
+    },
+    "updated_server_metadata_verified": {
+      "7b": true,
+      "3b": true
+    },
+    "effective_config_sha256": {
+      "3b": "1ba2975dd2e88fbbdf20d8fa58151f1af9e5eb81c0fefef62865f160191beacf",
+      "7b": "e20ddc3542bf99372ea8cb51febd23d819bb75c40705601b7ede9bebe60633f4"
+    }
+  },
+  "warmup": {
+    "requests_per_loaded_model": 1,
+    "command_id": "DEV-004",
+    "separate_campaign": true,
+    "gpt_note": "API preflight only; provider internal warmup unobservable"
+  },
+  "object_identity": {
+    "case_insensitive_for_typed_objects": true,
+    "literal_match_preserved": true,
+    "automatic_semantic_pass": false,
+    "evaluator_version": "2.1"
+  },
+  "remaining": [],
+  "frozen_at_utc": "2026-11-09T01:11:18.769905Z",
+  "campaigns": [
+    {
+      "path": "reports/experiments/final_tesis_v1_20261108",
+      "campaign_id": "2d0cef58-3619-4aff-9087-8e2c3f9c9998",
+      "manifest_sha256": "6cc4c7792241721a8f62c4a30905d07104d1e3f4b53acaf116f39c6f0a8877cf",
+      "orders": 300,
+      "repetitions": 5,
+      "conditions": [
+        "qwen3b_clips",
+        "qwen7b_clips",
+        "gpt_direct"
+      ],
+      "final_requests_started": 0
+    },
+    {
+      "path": "reports/experiments/final_control_v1_20261108",
+      "campaign_id": "2b0949b1-01f4-4f89-9aaf-c9f014bb287a",
+      "manifest_sha256": "8b1bcc32fd574484c4ba9f6d3a43d3840aa0a3698cd1ed47b9ed563ef6792d70",
+      "orders": 236,
+      "repetitions": 1,
+      "conditions": [
+        "reference_clips"
+      ],
+      "final_requests_started": 0
+    }
+  ],
+  "source_inventory": [
+    {
+      "path": "chatgpt_planner/response_schema.json",
+      "sha256": "57c7937fac45a54828f6e63625d70a4f04fc797e7246da8d85497ec9814e134b"
+    },
+    {
+      "path": "experiments/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "experiments/__main__.py",
+      "sha256": "bd045ddd5242d002f692dac452be9afba38deef5cde541a5fc074bfef5987b91"
+    },
+    {
+      "path": "experiments/backends.py",
+      "sha256": "87cb7df5cb248a2bccb59f511703f894d935e988b224c9ec92c21c3c263ba550"
+    },
+    {
+      "path": "experiments/campaign.py",
+      "sha256": "ceeca60021702ca12ae5319b2f6d7bd9803085d3e809c973d17af162ea0f5337"
+    },
+    {
+      "path": "experiments/cli.py",
+      "sha256": "6ed01f02a78fb46a4758a7a1872fb464816d249cdc4a8feeb690f6447acf8847"
+    },
+    {
+      "path": "experiments/common.py",
+      "sha256": "7d44331d56aed2a57ef6031655523563bf9f55bc0815fd8067e00b55a119587a"
+    },
+    {
+      "path": "experiments/evaluate.py",
+      "sha256": "bb224b36b709880a10f3ea3d543c62f8177974af0742c0bb2ffadd5f67e45a0c"
+    },
+    {
+      "path": "experiments/run_gpt.py",
+      "sha256": "fa9e10b8168c7ab2dfc3786d3b0d9d60b815ca22e2dde132bfab837f0c34f689"
+    },
+    {
+      "path": "experiments/run_qwen_clips.py",
+      "sha256": "3dd09263ed2b90dd177551d554b732b94f28af44a91e2542bd415f60a0d8746b"
+    },
+    {
+      "path": "experiments/runner.py",
+      "sha256": "e0e0b05721e576055d7ac18a892567a99fa31119f12ee6c1da443704a924843d"
+    },
+    {
+      "path": "experiments/schemas/evaluation.schema.json",
+      "sha256": "90d62eedca20bac59c6ec67b996aba00397e9c56359085f8052f6b34ad5117d0"
+    },
+    {
+      "path": "experiments/schemas/result.schema.json",
+      "sha256": "e3a1bef7776279c9a682f6da325a24c9a05c6720db1aa631a300f89b18f1fa60"
+    },
+    {
+      "path": "experiments/symbolic.py",
+      "sha256": "727bf9380657ef6a812883cfc2d65f00676c6bc8b5d2ee3cd3bf898a2a20e096"
+    },
+    {
+      "path": "experiments/validation.py",
+      "sha256": "f41212544d86ca8716676a28a4f21dd289e95f9bf5a3b29f6d88ba71f37ded87"
+    },
+    {
+      "path": "experiments/vendor/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "experiments/vendor/goal_adapter.py",
+      "sha256": "6fda131ba74b5a8b5ee5bc70a589449074ccce8d8f11b789d6d0b4ac0108a92a"
+    },
+    {
+      "path": "experiments/verify_justina.py",
+      "sha256": "6900490317f2dbedfb55f185b48162c871fd6c3f5d1d2ebe911575e78b56a35b"
+    },
+    {
+      "path": "experiments/view.py",
+      "sha256": "4018ba8024ff2fddc6ec396275dabac4a2259b09b657a53f8b82eb5a090e612e"
+    },
+    {
+      "path": "qwen_gpsr/domain/goal_schema.py",
+      "sha256": "21482ebc75c914b3cf689a993d4c8e6043fb581d5f2fc4be87b25fb4753c6627"
+    },
+    {
+      "path": "qwen_gpsr/runtime/resources.py",
+      "sha256": "6fb5fc2975c5314284bc961680cd0618f94921209f1acc71c4de2e3d5b1fe972"
+    }
+  ],
+  "client_packages": {
+    "httpx": "0.28.1",
+    "jsonschema": "4.25.1",
+    "clipspy": "1.0.5",
+    "openai": "2.8.1"
+  },
+  "phase_order": [
+    "reference_clips",
+    "qwen3b_clips",
+    "qwen7b_clips",
+    "gpt_direct"
+  ],
+  "pre_execution_requirements": [
+    "explicit instruction to start main experiment",
+    "verify matching loaded model and idle server",
+    "separate DEV-004 preflight before each model phase",
+    "verify actual remaining API balance and Usage monitoring before GPT"
+  ],
+  "documents": {
+    "docs/experiment/Acta_configuracion_final_v01.md": "31a678f1f9226d1d04b977cb5c9c31dc69b2594ef114f35fbf06321e33759df7",
+    "docs/experiment/Contexto_y_contrato_final_v01.md": "8227094ce4450d716d98a9705b956ada6cfd88faa61f69ea2ac3eda77f6ee837",
+    "docs/experiment/Protocolo_experimento_final_tesis.md": "302b7c6e572667138f61f2691f7b001872e184eb4b7e81bfeccb3adfe5fc32c8"
+  }
+}

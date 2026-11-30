@@ -1,0 +1,27 @@
+{
+  "local_date": "2026-11-12",
+  "confirmed_by": "Sergio",
+  "plan_results_resolved": {
+    "cumple": 260,
+    "incumple": 3
+  },
+  "rejection_results": {
+    "adecuada": 126,
+    "inadecuada": 11
+  },
+  "unverifiable_remaining": 0,
+  "changed_groups": 68,
+  "other_groups_preserved": 911,
+  "source_data_unchanged": true,
+  "source_and_output_hashes_verified": true,
+  "links_verified": 78,
+  "unit_tests_passed": 19,
+  "browser": {
+    "javascript_exceptions": 0,
+    "filters": "passed",
+    "detail_dialog": "passed",
+    "mobile_no_overflow": true,
+    "figures": 11
+  },
+  "review_csv_sha256": "bfd21e7f96c6096ee88bd833484b4aacec6530891c972bdd2176f189c78e2649"
+}

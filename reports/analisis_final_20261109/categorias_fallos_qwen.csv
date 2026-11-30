@@ -1,0 +1,51 @@
+﻿model,block,category,label,primary_attempts,orders,any_presence_attempts,failed_attempts_in_block
+qwen3b_clips,all,invalid_goal_syntax,Sintaxis interna de goal inválida,10,2,10,205
+qwen3b_clips,all,unsupported_goal,Goal fuera del catálogo,90,18,90,205
+qwen3b_clips,all,unsupported_argument,Argumento interno no admitido,40,8,50,205
+qwen3b_clips,all,missing_required_attribute,Atributo obligatorio ausente,40,8,70,205
+qwen3b_clips,all,sequence_incoherence,Incoherencia entre goals,25,5,35,205
+qwen3b_clips,principal,invalid_goal_syntax,Sintaxis interna de goal inválida,0,0,0,55
+qwen3b_clips,principal,unsupported_goal,Goal fuera del catálogo,25,5,25,55
+qwen3b_clips,principal,unsupported_argument,Argumento interno no admitido,15,3,15,55
+qwen3b_clips,principal,missing_required_attribute,Atributo obligatorio ausente,15,3,30,55
+qwen3b_clips,principal,sequence_incoherence,Incoherencia entre goals,0,0,0,55
+qwen3b_clips,composition,invalid_goal_syntax,Sintaxis interna de goal inválida,0,0,0,30
+qwen3b_clips,composition,unsupported_goal,Goal fuera del catálogo,0,0,0,30
+qwen3b_clips,composition,unsupported_argument,Argumento interno no admitido,15,3,15,30
+qwen3b_clips,composition,missing_required_attribute,Atributo obligatorio ausente,15,3,30,30
+qwen3b_clips,composition,sequence_incoherence,Incoherencia entre goals,0,0,0,30
+qwen3b_clips,limits,invalid_goal_syntax,Sintaxis interna de goal inválida,5,1,5,50
+qwen3b_clips,limits,unsupported_goal,Goal fuera del catálogo,45,9,45,50
+qwen3b_clips,limits,unsupported_argument,Argumento interno no admitido,0,0,0,50
+qwen3b_clips,limits,missing_required_attribute,Atributo obligatorio ausente,0,0,0,50
+qwen3b_clips,limits,sequence_incoherence,Incoherencia entre goals,0,0,0,50
+qwen3b_clips,ambiguity,invalid_goal_syntax,Sintaxis interna de goal inválida,5,1,5,70
+qwen3b_clips,ambiguity,unsupported_goal,Goal fuera del catálogo,20,4,20,70
+qwen3b_clips,ambiguity,unsupported_argument,Argumento interno no admitido,10,2,20,70
+qwen3b_clips,ambiguity,missing_required_attribute,Atributo obligatorio ausente,10,2,10,70
+qwen3b_clips,ambiguity,sequence_incoherence,Incoherencia entre goals,25,5,35,70
+qwen7b_clips,all,invalid_goal_syntax,Sintaxis interna de goal inválida,0,0,0,130
+qwen7b_clips,all,unsupported_goal,Goal fuera del catálogo,60,12,60,130
+qwen7b_clips,all,unsupported_argument,Argumento interno no admitido,40,8,45,130
+qwen7b_clips,all,missing_required_attribute,Atributo obligatorio ausente,25,5,25,130
+qwen7b_clips,all,sequence_incoherence,Incoherencia entre goals,5,1,5,130
+qwen7b_clips,principal,invalid_goal_syntax,Sintaxis interna de goal inválida,0,0,0,0
+qwen7b_clips,principal,unsupported_goal,Goal fuera del catálogo,0,0,0,0
+qwen7b_clips,principal,unsupported_argument,Argumento interno no admitido,0,0,0,0
+qwen7b_clips,principal,missing_required_attribute,Atributo obligatorio ausente,0,0,0,0
+qwen7b_clips,principal,sequence_incoherence,Incoherencia entre goals,0,0,0,0
+qwen7b_clips,composition,invalid_goal_syntax,Sintaxis interna de goal inválida,0,0,0,25
+qwen7b_clips,composition,unsupported_goal,Goal fuera del catálogo,0,0,0,25
+qwen7b_clips,composition,unsupported_argument,Argumento interno no admitido,5,1,5,25
+qwen7b_clips,composition,missing_required_attribute,Atributo obligatorio ausente,20,4,20,25
+qwen7b_clips,composition,sequence_incoherence,Incoherencia entre goals,0,0,0,25
+qwen7b_clips,limits,invalid_goal_syntax,Sintaxis interna de goal inválida,0,0,0,55
+qwen7b_clips,limits,unsupported_goal,Goal fuera del catálogo,40,8,40,55
+qwen7b_clips,limits,unsupported_argument,Argumento interno no admitido,15,3,20,55
+qwen7b_clips,limits,missing_required_attribute,Atributo obligatorio ausente,0,0,0,55
+qwen7b_clips,limits,sequence_incoherence,Incoherencia entre goals,0,0,0,55
+qwen7b_clips,ambiguity,invalid_goal_syntax,Sintaxis interna de goal inválida,0,0,0,50
+qwen7b_clips,ambiguity,unsupported_goal,Goal fuera del catálogo,20,4,20,50
+qwen7b_clips,ambiguity,unsupported_argument,Argumento interno no admitido,20,4,20,50
+qwen7b_clips,ambiguity,missing_required_attribute,Atributo obligatorio ausente,5,1,5,50
+qwen7b_clips,ambiguity,sequence_incoherence,Incoherencia entre goals,5,1,5,50

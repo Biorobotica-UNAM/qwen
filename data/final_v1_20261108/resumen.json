@@ -1,0 +1,47 @@
+{
+  "version": "final-data-1.0",
+  "human_reference_review_approved": true,
+  "campaign_frozen": false,
+  "execution_authorized": false,
+  "total_orders": 300,
+  "blocks": {
+    "principal": 180,
+    "composition": 40,
+    "limits": 40,
+    "ambiguity": 40
+  },
+  "principal_scenarios": 60,
+  "principal_goal_skeleton_groups": 29,
+  "reviewers": {
+    "Sergio": 300
+  },
+  "reference_controls_applicable": 236,
+  "reference_controls_not_applicable": 64,
+  "evaluable_plan_without_canonical_reference": [
+    "LIM-011",
+    "LIM-012",
+    "LIM-013",
+    "LIM-014",
+    "LIM-015",
+    "LIM-016",
+    "LIM-017",
+    "LIM-018",
+    "LIM-033",
+    "LIM-034",
+    "LIM-035",
+    "LIM-036",
+    "LIM-037",
+    "LIM-038",
+    "LIM-039",
+    "LIM-040"
+  ],
+  "multiple_admissible_response_classes": 42,
+  "planned_main_first_attempts": 4500,
+  "pending": [
+    "Revisar evaluador: goals_ref=null no equivale siempre a tarea no aplicable.",
+    "Fijar contexto común visible para los modelos y registrar contrato efectivo.",
+    "Cerrar evidencia de generadores/cobertura y declarar límites de independencia.",
+    "Ensayo técnico con datos de desarrollo y servidores reales.",
+    "Congelar configuraciones, análisis, responsables, presupuesto y calendario."
+  ]
+}

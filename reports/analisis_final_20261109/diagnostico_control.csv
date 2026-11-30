@@ -1,0 +1,9 @@
+﻿model,block,attempts_with_control,literal_control_plan_equal,operational_control_plan_equal,note
+qwen3b_clips,principal,900,680,745,Coincidencia estructural diagnóstica; no certifica semántica ni identifica por sí sola la causa del error
+qwen3b_clips,composition,200,145,145,Coincidencia estructural diagnóstica; no certifica semántica ni identifica por sí sola la causa del error
+qwen3b_clips,limits,80,60,80,Coincidencia estructural diagnóstica; no certifica semántica ni identifica por sí sola la causa del error
+qwen3b_clips,ambiguity,0,0,0,Coincidencia estructural diagnóstica; no certifica semántica ni identifica por sí sola la causa del error
+qwen7b_clips,principal,900,740,795,Coincidencia estructural diagnóstica; no certifica semántica ni identifica por sí sola la causa del error
+qwen7b_clips,composition,200,125,130,Coincidencia estructural diagnóstica; no certifica semántica ni identifica por sí sola la causa del error
+qwen7b_clips,limits,80,65,80,Coincidencia estructural diagnóstica; no certifica semántica ni identifica por sí sola la causa del error
+qwen7b_clips,ambiguity,0,0,0,Coincidencia estructural diagnóstica; no certifica semántica ni identifica por sí sola la causa del error

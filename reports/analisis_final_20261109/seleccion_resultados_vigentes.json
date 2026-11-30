@@ -1,0 +1,20 @@
+{
+  "version": "current-results-qwen-original-gpt-v1.9-20261126",
+  "selected_results": 4500,
+  "qwen_first_attempts": 3000,
+  "gpt_tasks": 1500,
+  "gpt_raw_attempts": 1500,
+  "gpt_credit_error_excluded_from_selected_results": 0,
+  "gpt_manual_recovery_included": 0,
+  "recovered_run_ids": [],
+  "historical_gpt_excluded": true,
+  "gpt_campaign": "reports/promt 1.9",
+  "gpt_prompt_version": "1.9-trash-destinations",
+  "post_observation_prompt_change_disclosed": true,
+  "manual_output_correction": {
+    "type": "original_model_inferences",
+    "affected_records": 0,
+    "corrected_place_goals": 0,
+    "plans_changed": false
+  }
+}

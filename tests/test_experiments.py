@@ -319,6 +319,19 @@ class RobustnessTests(CampaignFixture):
         evaluate_campaign(self.campaign)
         self.assertEqual(read_jsonl(self.campaign/'evaluaciones.jsonl')[0]['task_fulfillment'],'not_applicable')
 
+    def test_explicit_control_exclusion_keeps_model_task_evaluable(self):
+        ref=read_jsonl(self.refs)[0]
+        ref.update(expected_task_evaluable=True,control_applicable=False)
+        self.refs.write_text(json.dumps(ref)+'\n')
+        self.init_control();run_campaign(self.campaign)
+        row=read_jsonl(self.campaign/'resultados.jsonl')[0]
+        self.assertEqual(row['error']['type'],'ReferenceNotApplicable')
+        evaluate_campaign(self.campaign)
+        evaluation=read_jsonl(self.campaign/'evaluaciones.jsonl')[0]
+        self.assertTrue(evaluation['task_evaluable'])
+        self.assertFalse(evaluation['control_applicable'])
+        self.assertEqual(evaluation['response_outcome'],'control_not_submitted')
+
     def test_truncated_jsonl_is_not_overwritten(self):
         self.init_control()
         output=self.campaign/'resultados.jsonl'
