@@ -1,70 +1,114 @@
-# Reportes vigentes
+# Resultados finales del experimento GPSR
 
-Estado documental estable: **4 de noviembre de 2026**. El piloto está consolidado;
-el experimento final sigue pendiente. Esta carpeta reúne resultados vigentes,
-evidencia original y antecedentes necesarios para reproducir los dictámenes.
+[Volver al README principal](../README.md) · [Metodología y capítulos de tesis](reporte_tesis_20261112/Capitulos_6_y_7.md) · [Verificación y reproducción](../reproducibilidad/README.md)
 
-## Lectura principal
+Resultados cerrados el **26 de noviembre de 2026** y documentación de cierre del 29 de noviembre. Se compararon **300 órdenes, cinco repeticiones y tres sistemas: 4 500 intentos seleccionados**, con 236 controles CLIPS analizados por separado. GPT utiliza exclusivamente las **1 500 inferencias originales del prompt personalizado v1.9**, sin edición manual. Los otros 3 000 intentos corresponden a Qwen 3B–CLIPS y Qwen 7B–CLIPS.
 
-| Material | Uso |
+Esta página muestra las tablas y las 14 gráficas del análisis final directamente en GitHub. Las imágenes son los archivos finales existentes; no se recalcularon inferencias ni dictámenes para publicarlas.
+
+## Descargar los HTML interactivos
+
+**[Descargar resultados HTML y recursos (ZIP)](descargas/resultados_finales_html.zip?raw=true)**. Descomprimir el archivo completo y abrir `reports/concentrado_final/index.html` en el navegador. Desde allí se accede al explorador con filtros y al reporte de tesis. Las carpetas deben mantenerse juntas para conservar imágenes y enlaces.
+
+GitHub presenta el código de los HTML al abrirlos desde el repositorio. El ZIP es para consulta local y contiene los tres HTML, sus imágenes y archivos enlazados; para reproducir el análisis completo, utilizar la [guía de entrega](../reproducibilidad/README.md). Las referencias documentales adicionales se consultan en este repositorio.
+
+## Cumplimiento semántico
+
+Cada celda expresa **tareas cumplidas / intentos evaluables**. Los errores técnicos, rechazos y aclaraciones de tareas evaluables permanecen en el denominador. Generar un plan o coincidir con los objetivos de referencia no basta para cumplir la tarea.
+
+| Bloque | Qwen 3B + CLIPS | Qwen 7B + CLIPS | GPT v1.9 |
+|---|---:|---:|---:|
+| Principal | 845/900 (93,89 %) | 900/900 (100,00 %) | 888/900 (98,67 %) |
+| Composición | 150/200 (75,00 %) | 140/200 (70,00 %) | 198/200 (99,00 %) |
+| Límites: tareas evaluables | 5/160 (3,12 %) | 5/160 (3,12 %) | 2/160 (1,25 %) |
+
+El bloque de límites contiene 200 intentos por sistema; 160 tienen una tarea evaluable. La ambigüedad comprende otros 200 intentos por sistema y se analiza por tipo y adecuación de respuesta. No se mezcla con cumplimiento de planes. Qwen 7B–CLIPS obtuvo el mayor cumplimiento observado en el bloque principal y GPT en composición; los tres sistemas tuvieron bajo cumplimiento en límites.
+
+![Cumplimiento semántico por bloque y sistema](analisis_final_20261109/figuras/14_semantica_cumplimiento_bloque.png)
+
+Los desenlaces distinguen incumplimientos, errores y respuestas sin plan, incluidos los casos en que la tarea no resulta aplicable.
+
+![Desenlaces semánticos por bloque](analisis_final_20261109/figuras/15_semantica_desenlaces_bloque.png)
+
+## Tipos de respuesta y adecuación de rechazos
+
+| Sistema | Planes | Aclaraciones | Rechazos | Errores técnicos |
+|---|---:|---:|---:|---:|
+| Qwen 3B + CLIPS | 1295 | 0 | 0 | 205 |
+| Qwen 7B + CLIPS | 1370 | 0 | 0 | 130 |
+| GPT v1.9 | 1207 | 155 | 138 | 0 |
+
+Las 1 207 salidas GPT de tipo plan incluyen 1 206 con contrato válido y una con contrato inválido. Estas cifras describen el tipo de salida, no el cumplimiento semántico.
+
+![Tipos de respuesta observados](analisis_final_20261109/figuras/01_respuestas_por_bloque.png)
+
+GPT produjo 155 aclaraciones y 138 rechazos. De estos últimos, los dictámenes finales clasifican 125 como adecuados y 13 como inadecuados. En ambigüedad emitió 151 aclaraciones y 49 rechazos adecuados. Las aclaraciones se conservaron como respuestas observadas; no se evaluó su resolución mediante diálogo.
+
+![Adecuación semántica de los rechazos](analisis_final_20261109/figuras/16_semantica_adecuacion_rechazos.png)
+
+## Diagnóstico de errores
+
+Las causas generales agrupan fallos Qwen como atributos obligatorios ausentes, argumentos internos no admitidos, sintaxis inválida y objetivos fuera del catálogo. La clasificación técnica permite diagnosticar los errores, sin sustituir el dictamen semántico.
+
+![Causas generales de los errores Qwen](analisis_final_20261109/figuras/07_categorias_fallos_qwen.png)
+
+![Errores Qwen por bloque](analisis_final_20261109/figuras/08_fallos_qwen_por_bloque.png)
+
+Los motivos de aclaraciones y rechazos GPT describen referentes, información faltante, selección de candidatos, contradicciones y límites de capacidad. Reconocer un motivo no acredita por sí mismo que la respuesta sea adecuada.
+
+![Motivos de aclaraciones y rechazos GPT](analisis_final_20261109/figuras/09_motivos_aclaraciones_rechazos_gpt.png)
+
+## Objetivos de referencia y coherencia del plan
+
+La coincidencia de objetivos es un diagnóstico de interpretación. Una diferencia puede ser compatible con un plan válido y una coincidencia literal puede coexistir con incumplimiento. Se conservan las equivalencias autorizadas de entidades y la distinción entre `trash` y `trash bin`.
+
+![Diagnóstico de coincidencia de objetivos](analisis_final_20261109/figuras/03_objetivos_diagnostico.png)
+
+Las siguientes gráficas restringen la comparación a planes con contrato válido y detallan por qué difieren los objetivos.
+
+![Objetivos de los planes con contrato válido](analisis_final_20261109/figuras/12_objetivos_planes_validos.png)
+
+![Causas de diferencias entre objetivos](analisis_final_20261109/figuras/13_causas_objetivos_diferentes.png)
+
+## Robustez y consistencia
+
+Las cinco repeticiones permiten observar variación por orden. No equivalen a cinco órdenes independientes. El mapa del principal y la consistencia complementan el cumplimiento semántico; no lo sustituyen.
+
+![Mapa de resultados del bloque principal](analisis_final_20261109/figuras/04_mapa_principal.png)
+
+![Consistencia entre repeticiones](analisis_final_20261109/figuras/05_consistencia.png)
+
+## Latencia y costo observable
+
+| Sistema | Respuestas completadas incluidas | Mediana (s) | P95 (s) |
+|---|---:|---:|---:|
+| Qwen 3B + CLIPS | 1295 | 2.701 | 4.590 |
+| Qwen 7B + CLIPS | 1370 | 2.206 | 3.836 |
+| GPT v1.9 | 1500 | 4.634 | 10.148 |
+
+Los subconjuntos difieren: Qwen incluye sus respuestas completadas de tipo plan y GPT incluye también aclaraciones y rechazos completados. La comparación restringida a planes se presenta por separado. Estas mediciones no identifican un efecto causal de arquitectura. La pausa de 0,3 s entre consultas GPT queda fuera de la latencia individual.
+
+![Latencia por estado de respuesta](analisis_final_20261109/figuras/02_latencia_por_estado.png)
+
+![Latencia de respuestas de tipo plan](analisis_final_20261109/figuras/06_latencia_planes.png)
+
+El costo declarado de la campaña GPT v1.9 fue **US$10,75** por 1 500 intentos, aproximadamente US$0,00717 por intento. Las campañas previas costaron US$8,20 y US$10,45; el total comunicado de las tres fue US$29,40, sin pruebas internas de costo no comunicado. Los resultados de campañas previas no se incluyen en las tablas ni gráficas finales.
+
+## Tablas descargables y evidencia
+
+| Archivo | Contenido |
 |---|---|
-| [Piloto consolidado](comparativo_escenario_20261024/INFORME.md) · [reporte visual](comparativo_escenario_20261024/index.html) | Fuente principal: 60 órdenes, 28 intenciones, cinco repeticiones y tres sistemas, 900 primeros intentos |
-| [Análisis de consistencia](comparativo_escenario_20261024/ANALISIS_CONSISTENCIA.md) | Interpretación de variaciones, argumentos y redundancias |
-| [Decisión DEV-052](comparativo_escenario_20261024/decision_DEV052.json) | Condición de identidad y protocolo acordada para el escenario |
-| [Auditoría de cobertura](auditoria_cobertura_20261018/PROCEDENCIA.md) | Ámbito del generador, clasificación y aprobación |
-| [Auditoría de coincidencias v02](evaluation/auditoria_desarrollo_v02.json) | Comparación de las entradas de desarrollo con el corpus |
-| [Protocolo final](../docs/experiment/Protocolo_experimento_final_tesis.md) | Propuesta independiente, pendiente de aprobación y congelación |
+| [Resultados por intento](analisis_final_20261109/resultados_semanticos_por_intento.csv) | 4 500 filas con selección y dictámenes finales |
+| [Métricas por bloque](analisis_final_20261109/metricas_semanticas_por_bloque.csv) | Numeradores, denominadores y tasas |
+| [Diferencias e intervalos](analisis_final_20261109/diferencias_semanticas_emparejadas.csv) | Bootstrap emparejado y sensibilidad |
+| [Fallos técnicos Qwen](analisis_final_20261109/fallos_qwen_por_intento.csv) | Diagnóstico por intento |
+| [Aclaraciones y rechazos GPT](analisis_final_20261109/gpt_no_plan_por_intento.csv) | Mensajes y clasificación |
+| [Dictámenes vigentes](revision_semantica_gpt_v19_20261126/dictamenes_vigentes.csv) | 979 grupos, sin pendientes |
+| [Procedencia de dictámenes](analisis_final_20261109/procedencia_dictamenes.csv) | Origen de las decisiones |
+| [Control CLIPS](analisis_final_20261109/diagnostico_control.csv) | Comparación estructural auxiliar; no acredita semántica |
+| [Latencias](analisis_final_20261109/latencias.csv) · [recursos](analisis_final_20261109/recursos.csv) · [tokens](analisis_final_20261109/gpt_perfil_por_respuesta.csv) | Rendimiento computacional y uso observado |
+| [Informe técnico](analisis_final_20261109/INFORME.md) · [capítulos 6 y 7](reporte_tesis_20261112/Capitulos_6_y_7.md) | Interpretación detallada y metodología |
 
-## Evidencia y reproducción
+## Alcance de las conclusiones
 
-- `experiments/`: campañas originales, manifiestos, respuestas y diarios. Se conservan intactos, incluso los intentos preliminares. No reanudar campañas históricas con fuentes nuevas.
-- `evaluation/`, `training/`, `figures/`: auditorías, resultados de entrenamiento y figuras utilizadas en la documentación.
-- `comparativo_revision_investigador_20261022/`: sus dictámenes y decisiones son entradas directas del generador del informe consolidado.
-- `comparativo_bloques_20261021/` y `revision_cumplimiento_20261018/`: antecedentes de esos dictámenes y de su reproducción. No sustituyen al informe consolidado.
-- `comparativo_piloto60_20261017/`: primera pasada R1, citada por la guía histórica; sus 180 intentos están incluidos en los 900.
-- `repeticiones_20261023/`: vínculo entre R1 y R2–R5 y política GPT de las campañas adicionales.
-- `diagnostics/`: evidencia de diagnóstico de CLIPS. Los avisos de memoria siguen siendo una limitación documentada.
-
-Para reproducir el informe sin alterar la evidencia publicada, copiar primero el
-repositorio a una carpeta de trabajo. Los scripts `generar_reporte.py` y
-`completar_analisis.py` escriben en su propia carpeta. El segundo inspecciona
-además fuentes del workspace Justina externo. La reproducción de resultados
-históricos no consiste en volver a consultar modelos con el código actual.
-
-## Artículos y documentos conservados
-
-| Carpeta | Contenido |
-|---|---|
-| [alinear_tutor_20261029](alinear_tutor_20261029/README.md) | Últimas copias locales identificadas de artículos en español e inglés, fuentes, figuras y PDF |
-| [envio_icaart_2027_20261029](envio_icaart_2027_20261029/LEEME_ENVIO.md) | Paquete preparado de revisión anónima y su procedencia; no acredita envío ni vigencia de plazos |
-| `tdp_qwen_clips_20261029/` | Sección descriptiva de Qwen–CLIPS y procedencia |
-
-Los scripts editoriales `preparar.py` y `publicar.py` son registros de operaciones
-históricas sobre carpetas externas; no son comandos del experimento final.
-El paquete estable permite consultar los documentos sin ejecutar esos scripts.
-
-## Archivo histórico
-
-Se archivaron **16 carpetas**, **1,076 archivos** (418,259,297 bytes sin comprimir),
-conservando rutas relativas y contenido verificado por SHA-256:
-
-- Archivo local: [reportes_historicos.tar.gz](../archives/estabilizacion_20261104/reportes_historicos.tar.gz).
-- [Inventario completo](../archives/estabilizacion_20261104/inventario_reportes.json).
-- [Resumen y huella del archivo](../archives/estabilizacion_20261104/resumen_reportes.json).
-
-Incluye etapas editoriales de artículos y los comparativos
-`comparativo_5_repeticiones_20261023` y `comparativo_criterios_20261023`, sustituidos
-por el consolidado del 24 de octubre. Archivar no cambia su condición histórica.
-
-Para recuperar una carpeta, desde la raíz del repositorio y comprobando antes que
-no exista el destino:
-
-```bash
-tar -xzf archives/estabilizacion_20261104/reportes_historicos.tar.gz \
-  reports/comparativo_criterios_20261023
-```
-
-`archives/` y las campañas de `reports/experiments/` están excluidos de Git.
-Conservar el respaldo local al trasladar el proyecto; un clon de Git por sí solo
-no contiene toda la evidencia. La [base estable](../docs/Estado_estable_20261104.md)
-describe el respaldo de esta entrega y los pendientes para retomar el experimento.
+La evaluación fue computacional, sin ejecución física en el robot. Se conservaron inferencias originales y la procedencia de los dictámenes. La revisión semántica asistida está cerrada, sin segunda revisión humana independiente ni estimación de acuerdo entre revisores. El desarrollo iterativo y las condiciones declaradas del escenario limitan la independencia y generalización de la evaluación. Los intervalos describen estos dictámenes, no un efecto causal de arquitectura. El trabajo futuro contempla diálogo de aclaración y validación física.

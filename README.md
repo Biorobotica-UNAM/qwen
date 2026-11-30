@@ -8,8 +8,17 @@ Este README reúne el flujo completo: construcción y validación del dataset,
 entrenamiento QLoRA, evaluación, inferencia HTTP e integración con Justina.
 Los comandos se ejecutan desde la raíz del repositorio salvo indicación expresa.
 
+**Resultados visibles en GitHub:** [tablas y todas las gráficas](reports/README.md) · [descargar HTML y recursos](reports/descargas/resultados_finales_html.zip?raw=true). Descomprimir y abrir `reports/concentrado_final/index.html` para usar los filtros y consultar los HTML localmente.
+
+**Experimento final cerrado:** [concentrado](reports/concentrado_final/index.html) · [reproducir y verificar](reproducibilidad/README.md) · [limpieza y archivo](docs/Limpieza_repositorio.md).
+
+**Entrega de tesis actualizada al 29 de noviembre de 2026:** [reproducir y verificar el material](reproducibilidad/README.md) · [capítulos y tablas finales](reports/reporte_tesis_20261112/Reporte_tesis.html) · [explorador de resultados](reports/analisis_final_20261109/Resultados_experimento_final.html). La selección reúne 3 000 primeros intentos Qwen y 1 500 inferencias originales GPT con prompt personalizado v1.9. La revisión asistida está cerrada; conserva su procedencia y no se presenta como una segunda revisión humana independiente.
+
 ## Contenido
 
+- [Resultados del experimento final](#resultados-del-experimento-final)
+- [Material reproducible de entrega](#material-reproducible-de-entrega)
+- [Descarga de adaptadores 3B y 7B](#descarga-de-adaptadores-3b-y-7b)
 - [Arquitecturas y estado experimental](#arquitecturas-y-estado-experimental)
 - [Organización](#organización)
 - [Comandos principales](#comandos-principales)
@@ -33,9 +42,79 @@ Los comandos se ejecutan desde la raíz del repositorio salvo indicación expres
 - [15.2 Qwen2.5-3B para la comparación experimental](#entrenamiento-qwen3b)
 - [Documentación complementaria](#documentación-complementaria)
 
+## Resultados del experimento final
+
+Se evaluaron **300 órdenes con cinco repeticiones por sistema**: 4 500 intentos entre Qwen 3B–CLIPS, Qwen 7B–CLIPS y GPT directo con prompt personalizado v1.9. Los 236 controles CLIPS se analizaron por separado. El cumplimiento se determinó mediante los dictámenes semánticos finales; producir un plan o coincidir literalmente con los objetivos de referencia no basta para cumplir la tarea.
+
+| Bloque | Qwen 3B + CLIPS | Qwen 7B + CLIPS | GPT v1.9 |
+|---|---:|---:|---:|
+| Principal | 845/900 (93,89 %) | 900/900 (100,00 %) | 888/900 (98,67 %) |
+| Composición | 150/200 (75,00 %) | 140/200 (70,00 %) | 198/200 (99,00 %) |
+| Límites: tareas evaluables | 5/160 (3,12 %) | 5/160 (3,12 %) | 2/160 (1,25 %) |
+
+Cada celda expresa **tareas cumplidas / intentos evaluables**. Los errores técnicos, rechazos y aclaraciones de esas tareas permanecen en el denominador. El bloque de límites contiene 200 intentos por sistema, de los cuales 160 tienen una tarea evaluable. La ambigüedad se analiza mediante el tipo y la adecuación de la respuesta, sin sumarla al cumplimiento de planes.
+
+Qwen 7B–CLIPS obtuvo el mayor cumplimiento observado en el bloque principal; GPT, en composición. Los tres sistemas tuvieron bajo cumplimiento en las tareas evaluables de límites. GPT emitió 1 207 planes, 155 aclaraciones y 138 rechazos, sin errores técnicos; Qwen 3B y 7B registraron 205 y 130 errores técnicos, respectivamente. El costo declarado de la campaña GPT v1.9 fue **US$10,75**.
+
+La evaluación fue computacional, sin ejecución física en el robot. Las repeticiones no equivalen a nuevas órdenes independientes; la revisión asistida y el desarrollo iterativo limitan el alcance de las conclusiones. Las aclaraciones no se evaluaron como un diálogo resuelto. El [reporte de tesis](reports/reporte_tesis_20261112/Reporte_tesis.html) documenta criterios, procedencia de los dictámenes, intervalos y limitaciones. Los [resultados completos en GitHub](reports/README.md) reúnen tablas y gráficas. La [descarga de HTML y recursos](reports/descargas/resultados_finales_html.zip?raw=true) permite abrir el concentrado y el explorador con filtros en el navegador local.
+
+## Material reproducible de entrega
+
+La [guía de entrega](reproducibilidad/README.md) distingue la reproducción del análisis sobre registros guardados de una nueva ejecución de modelos. Las tablas finales se apoyan en 300 órdenes, cinco repeticiones por sistema, 4 500 intentos y 236 controles auxiliares. GPT utiliza exclusivamente el **prompt personalizado v1.9** (`1.9-trash-destinations` en el manifiesto); las campañas v1.7/v1.8 y sus ediciones o recuperaciones quedan excluidas.
+
+Para comprobar archivos, inferencias originales y su vínculo con las evaluaciones, sin GPU, API ni pesos:
+
+```bash
+python3 reproducibilidad/material.py verificar
+```
+
+Para recalcular cumplimiento, intervalos, robustez, consistencia, latencia y tokens desde las inferencias y los dictámenes conservados, escribiendo en una carpeta nueva:
+
+```bash
+python3 -m venv .venv-analisis
+source .venv-analisis/bin/activate
+python3 -m pip install -r reproducibilidad/requirements-analisis.txt
+python3 reproducibilidad/material.py reproducir --salida reproducibilidad/salidas/analisis_01
+```
+
+El programa contrasta las métricas recalculadas con las fuentes finales y genera CSV, resumen JSON y una gráfica de cumplimiento. No consulta modelos ni modifica inferencias, referencias o dictámenes. Las figuras originales del reporte también forman parte de la entrega.
+
+Para preparar un archivo transportable, incluidos los registros necesarios que Git ignora, y su SHA-256:
+
+```bash
+python3 reproducibilidad/material.py empaquetar --salida reproducibilidad/entrega/qwen-clips-tesis-v19.tar.gz
+```
+
+Una clonación del repositorio puede carecer de campañas locales o estados de entrenamiento pequeños almacenados bajo rutas ignoradas por Git. El paquete de entrega incluye las fuentes inventariadas; los pesos grandes se descargan por separado. El [inventario](reproducibilidad/manifest_entrega.json) identifica cada archivo entregado. La [guía](reproducibilidad/README.md) explica instalación, comprobaciones y límites.
+
+## Descarga de adaptadores 3B y 7B
+
+Los enlaces corresponden a los adaptadores especializados; la inferencia también requiere el modelo base indicado en la configuración.
+
+| Variante | Descarga | Directorio esperado | Modelo base |
+|---|---|---|---|
+| Qwen2.5-3B | [MEGA: adaptador 3B](https://mega.nz/file/KkQ0FZTa#oiXJRGEYMkFXcPazJ0XPq60R9l-j4iBLms83vv_lyhw) | `models/nl2cd_qwen3b/` | `Qwen/Qwen2.5-3B` |
+| Qwen2.5-7B | [MEGA: adaptador 7B](https://mega.nz/file/jxAHxBIB#CskENnEcBXkA56ifCHOi_ej1x5nLOSYUJCEok6Ott6A) | `models/nl2cd_qwen7b/` | `Qwen/Qwen2.5-7B` |
+
+Tras descargar, extraer si corresponde y colocar `adapter_model.safetensors` en el directorio de su variante. Conservar la configuración y el tokenizer incluidos en el material; evitar duplicar directorios al extraer. Los checkpoints intermedios y estados del optimizador no son necesarios para inferencia.
+
+```bash
+python3 reproducibilidad/material.py verificar --modelos
+```
+
+Las huellas y tamaños de los pesos locales seleccionados están en [modelos.json](reproducibilidad/modelos.json). Los archivos pesan aproximadamente 239,5 MB para 3B y 323,0 MB para 7B; el tamaño de una descarga con checkpoints puede ser mayor. Los enlaces remotos no se descargaron durante la preparación: la comprobación SHA-256 valida los archivos una vez descargados.
+
+Para una **nueva** campaña GPT se utilizó esta selección de modelo:
+
+```bash
+export OPENAI_MODEL='gpt-5.6-terra'
+```
+
+Las 1 500 respuestas originales de v1.9 registran `gpt-5.6-terra` tanto en `gpt.requested_model` como en `gpt.returned_model` y `gpt.provider_response.model`. Esto identifica lo solicitado e informado por el servicio, sin acreditar un snapshot inmutable ni una equivalencia con otro nombre comercial. La clave `OPENAI_API_KEY` se configura aparte, fuera de los archivos de entrega. Las instrucciones de [campañas nuevas](experiments/README.md) requieren especificar el modelo y congelar el prompt; no reanudar las campañas históricas con fuentes modificadas.
+
 ## Arquitecturas y estado experimental
 
-Base documental organizada el **4 de noviembre de 2026**. Véanse el
+La base documental histórica se organizó el **4 de noviembre de 2026**. Véanse el
 [estado estable y los pendientes](docs/Estado_estable_20261104.md) y el
 [índice de reportes vigentes](reports/README.md).
 
@@ -60,19 +139,26 @@ cumplimiento semántico.
 **Piloto realizado:** 60 órdenes en inglés, 28 intenciones, cinco repeticiones y
 las tres condiciones: 900 primeros intentos. Es desarrollo; repetir las órdenes
 no aumenta su diversidad. La fuente consolidada es el
-[informe del 24 de octubre](reports/comparativo_escenario_20261024/INFORME.md),
+[informe del 24 de octubre](docs/Limpieza_repositorio.md#cierre-final-20261129),
 que conserva los supuestos del escenario, las excepciones y la procedencia de
 los dictámenes. Las versiones actuales del prompt y las reglas pueden diferir
 de las copias congeladas de esas campañas; no se atribuyen al piloto cambios
 posteriores.
 
-**Experimento final propuesto:** el
+**Experimento final realizado:** el
 [protocolo de tesis](docs/experiment/Protocolo_experimento_final_tesis.md)
-describe un conjunto independiente de 300 órdenes y cinco repeticiones por
+describe 300 órdenes y cinco repeticiones por
 condición (4,500 ejecuciones principales), con controles y reintentos aparte.
-El tamaño, las cuotas y las configuraciones siguen pendientes de aprobación y
-congelación. El protocolo no acredita que el conjunto exista ni que se haya
-ejecutado. No se reutilizarán las 60 órdenes de desarrollo como prueba final.
+Las 300 fichas y sus cuotas fueron aprobadas por Sergio el 8 de noviembre;
+la entrega es `data/final_v1_20261108/`. El [acta de configuración](docs/experiment/Acta_configuracion_final_v01.md)
+documenta el cierre técnico original. La [corrección v2](docs/Limpieza_repositorio.md#cierre-final-20261129)
+incorpora `align` y conserva los resultados 3B. La selección final actual combina
+los 3 000 primeros intentos Qwen con las 1 500 inferencias originales GPT de la
+campaña del 25 de noviembre, con prompt personalizado v1.9. Los 236 controles se
+cuentan aparte. El cierre semántico asistido del 26 de noviembre resolvió las
+285 variantes nuevas, sin dictámenes pendientes. No se reutilizan las 60 órdenes
+de desarrollo como prueba final. El desarrollo iterativo y la revisión asistida
+limitan la independencia de la evaluación; se documentan en el reporte.
 
 La [guía experimental](docs/experiment/Guia_del_experimento.md) distingue las
 etapas históricas y los pendientes. Los [comandos de campañas](experiments/README.md)
@@ -1332,8 +1418,8 @@ es común a ambos ajustes según la declaración de procedencia del investigador
 Los scripts utilizan una partición del 10 % con semilla 42; los registros
 confirman 36,000 muestras de entrenamiento y 4,000 de validación. No se
 conservaron los índices históricos de esas particiones. El holdout de
-entrenamiento es distinto del conjunto independiente propuesto para el
-experimento final.
+entrenamiento es distinto del conjunto de 300 órdenes de la evaluación final;
+los límites de independencia se documentan en el reporte.
 
 <a id="entrenamiento-qwen7b"></a>
 
@@ -1382,7 +1468,7 @@ holdout y se ejecutó sobre el mejor modelo restaurado:
 | esquema válido | 50/50 (100%) |
 | planificable en CLIPS | 50/50 (100%) |
 
-Esta muestra aleatoria cubrió 21 de las 29 familias. No sustituye al benchmark
+Esta comprobación de 50 ejemplos cubrió 21 de las 29 familias. No sustituye al benchmark
 fijo de `data/benchmarks/model_evaluation_cases.jsonl`, que debe ejecutarse nuevamente antes de
 atribuir al adaptador vigente los resultados históricos de otro checkpoint.
 
@@ -1503,11 +1589,11 @@ adaptador conservado.
 El exact match de 50 muestras es una comprobación limitada del holdout; no
 acredita cumplimiento simbólico completo ni sustituye las pruebas de campaña.
 Las pérdidas y los tiempos de entrenamiento tampoco determinan por sí solos
-qué sistema planifica mejor. Para el experimento final deberán registrarse el
-adaptador efectivo, la revisión de la base, la configuración de inferencia y
-los demás componentes congelados, según el
-[protocolo](docs/experiment/Protocolo_experimento_final_tesis.md). La elección
-actual del checkpoint no constituye esa congelación.
+qué sistema planifica mejor. Los manifiestos de las campañas finales registran
+el adaptador efectivo, la revisión observada de la base, la configuración de
+inferencia y los demás componentes utilizados, según el
+[protocolo](docs/experiment/Protocolo_experimento_final_tesis.md). La entrega
+conserva esos registros por separado de la selección del checkpoint.
 
 ## Documentación complementaria
 

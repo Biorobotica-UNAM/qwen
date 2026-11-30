@@ -1,0 +1,21 @@
+{
+  "version": "final-data-1.0",
+  "scope": "approved_dataset_not_experiment_freeze",
+  "reference_review_approved": true,
+  "campaign_frozen": false,
+  "execution_authorized": false,
+  "sources": {
+    "data/final_draft_v01/referencias_borrador.jsonl": "6fc17fae801cbabe8d7030f0bbbeb1a34d95a8387d1c899c71d3c7b2fde94eba",
+    "docs/experiment/revision_comandos_2026-11-08.json": "08021ff428916966dcd652e286d9cb21cd9ea2f3b386a64a58eff3278e36d8d2",
+    "docs/experiment/incorporar_revision_final.py": "5cf3cb35de5d85015491e7e02460848339bd2c7cf7ec2bfeaab10f20145c59b9"
+  },
+  "files": {
+    "README.md": "73bf247b3f0dafea83c10363663b58525eff1b90d8519ef133b0bc6c8ba09e38",
+    "controles_aplicables.jsonl": "08a03fc10920c3d0762761f10170dd9a7f5086844d0b02a36f17e96f07a616cf",
+    "entradas.jsonl": "76c01063c7fe8c2a7da4e6e381d339d27261119ff52110ad194403b119fba58f",
+    "indice_casos.jsonl": "6e74265e8cdfd84f34f6b778792e9f00f67518f624bfec9b21356b6ef6ad80ed",
+    "referencias.jsonl": "dfae056721193826bf19c46832c4274d57aab675f9319ed332fa903d273912d8",
+    "resumen.json": "611d5b8475aa954da1df7e2c5e892c488988133c97598fa404050a475deafec0",
+    "revision_humana_original.json": "08021ff428916966dcd652e286d9cb21cd9ea2f3b386a64a58eff3278e36d8d2"
+  }
+}

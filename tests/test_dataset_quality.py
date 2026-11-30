@@ -15,6 +15,13 @@ from qwen_gpsr.domain.knowledge import parse_data
 
 
 class GoalSchemaTests(unittest.TestCase):
+    def test_retired_semantic_goals_are_rejected(self):
+        for goal in ('drop(apple, in=trash)', 'talk(about_yourself)'):
+            with self.subTest(goal=goal):
+                self.assertIn('unsupported_goal', {i.code for i in validate_goals([goal])})
+        self.assertEqual(validate_goals(['tell(about_yourself)']), [])
+        self.assertEqual(validate_goals(['find(apple, kind=object)', 'take(apple)', 'place(apple, in=trash)']), [])
+
     def test_explicit_kind_distinguishes_capitalized_object(self):
         goal = parse_goal("find(Water, kind=object)")
         self.assertEqual(goal.explicit_kind, "object")

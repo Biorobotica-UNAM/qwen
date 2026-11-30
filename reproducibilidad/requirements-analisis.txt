@@ -1,0 +1,3 @@
+# Entorno comprobado para el recálculo sin GPU, API ni ROS.
+numpy==1.26.4
+matplotlib==3.10.7

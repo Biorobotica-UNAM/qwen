@@ -1,0 +1,41 @@
+{
+  "date": "2026-11-26",
+  "status": "closed_assisted_semantic_review",
+  "tests_passed": 45,
+  "browser": {
+    "pending": 0,
+    "gpt": 1500,
+    "dialog": true
+  },
+  "reviewed_new_attempts": 285,
+  "new_plan_verdicts": {
+    "cumple": 205,
+    "incumple": 20
+  },
+  "new_rejection_verdicts": {
+    "adecuada": 56,
+    "inadecuada": 4
+  },
+  "totals": {
+    "selected_results": 4500,
+    "groups": 979,
+    "actual_plans": 3872,
+    "fulfilled_plans": 3133,
+    "failed_plans": 739,
+    "technical_errors": 335,
+    "unadmitted_plans": 300,
+    "task_evaluable": 3780,
+    "task_not_applicable": 720,
+    "clarifications_out_of_scope": 155,
+    "adequate_rejections": 125,
+    "inadequate_rejections": 13,
+    "unverifiable": 0,
+    "pending": 0,
+    "human_review_registered": 0
+  },
+  "raw_gpt_results_unchanged": true,
+  "historical_qwen_and_review_sources_unchanged": true,
+  "human_signatures_imputed": false,
+  "literal_goal_match_is_not_approval": true,
+  "source_closure_sha256": "f2041341daf26f2a6e298bd19a5e4d63d164f3b45222710300c72774f02b2b20"
+}

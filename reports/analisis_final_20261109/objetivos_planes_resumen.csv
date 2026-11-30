@@ -1,0 +1,16 @@
+﻿model,block,valid_contract_plans,comparable_plans,goals_match,goals_differ,no_canonical_reference,differing_unique_orders,differing_resolved_by_adapter,differing_with_same_operational_projection,matching_with_different_operational_projection
+qwen3b_clips,all,1295,1095,865,230,200,46,75,155,50
+qwen3b_clips,principal,845,845,680,165,0,33,45,110,45
+qwen3b_clips,composition,170,170,125,45,0,9,30,25,5
+qwen3b_clips,limits,150,80,60,20,70,4,0,20,0
+qwen3b_clips,ambiguity,130,0,0,0,130,0,0,0,0
+qwen7b_clips,all,1370,1155,915,240,215,48,70,140,50
+qwen7b_clips,principal,900,900,740,160,0,32,45,100,45
+qwen7b_clips,composition,175,175,110,65,0,13,25,25,5
+qwen7b_clips,limits,145,80,65,15,65,3,0,15,0
+qwen7b_clips,ambiguity,150,0,0,0,150,0,0,0,0
+gpt_direct,all,1206,1171,1042,129,35,31,0,127,81
+gpt_direct,principal,891,891,807,84,0,22,0,82,50
+gpt_direct,composition,200,200,200,0,0,0,0,0,23
+gpt_direct,limits,115,80,35,45,35,9,0,45,8
+gpt_direct,ambiguity,0,0,0,0,0,0,0,0,0

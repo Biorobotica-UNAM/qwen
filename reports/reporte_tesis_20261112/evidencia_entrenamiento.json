@@ -1,0 +1,18 @@
+[
+  {
+    "model": "3b",
+    "best_step": 7000,
+    "best_loss": 0.2271965593099594,
+    "last_loss": 0.2272139936685562,
+    "train_runtime_seconds": 10042.2567,
+    "selected_adapter_matches_checkpoint": true
+  },
+  {
+    "model": "7b",
+    "best_step": 5000,
+    "best_loss": 0.23214000463485718,
+    "last_loss": 0.23216259479522705,
+    "train_runtime_seconds": 27772.8461,
+    "selected_adapter_matches_checkpoint": true
+  }
+]

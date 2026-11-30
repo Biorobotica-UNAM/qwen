@@ -1,0 +1,39 @@
+{
+  "original_run_id": "33d4f3b0-8656-481b-a157-3708051299d3",
+  "supplementary_run_id": "6b996c7d-ebd1-4f38-b896-2b568c35d03f",
+  "case_id": "MAIN-028-S",
+  "input_original": "After going to the bedroom, find Axel.",
+  "repetition": 3,
+  "attempt": 2,
+  "excluded_from_primary_analysis": true,
+  "primary_files_unchanged": true,
+  "execution_status": "completed",
+  "response_kind": "plan",
+  "message": "",
+  "validation": {
+    "response_schema_valid": true,
+    "goals_schema_valid": true,
+    "plan_contract_valid": true,
+    "issues": []
+  },
+  "timing": {
+    "total_ms": 3184.0950249970774,
+    "model_request_ms": 3160.9465130022727,
+    "adaptation_ms": null,
+    "planning_ms": null,
+    "extraction_ms": 0.05435599450720474,
+    "validation_ms": 0.8271920014522038
+  },
+  "error": null,
+  "usage": {
+    "input_tokens": 5531,
+    "output_tokens": 307,
+    "total_tokens": 5838,
+    "cached_input_tokens": 5515,
+    "reasoning_tokens": 0
+  },
+  "returned_model": "gpt-5.6-terra",
+  "semantic_review": "pending",
+  "cost_usd": null,
+  "result_sha256": "0fa6ef106f74d472ef00299a6b7c0f4bc66144406e54408d2080c78e5cdf2a28"
+}

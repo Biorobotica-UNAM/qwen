@@ -1,0 +1,12 @@
+﻿nombre,ruta_desde_concentrado,contenido,bytes,sha256
+Resultados por intento (4.500 filas),../analisis_final_20261109/resultados_semanticos_por_intento.csv,"Base para filtrar por modelo, bloque, caso y dictamen.",1656079,39ee82dd0d396490f6063b768ccebca58e34d82362c4ffd54422c71adfcc6049
+Métricas semánticas por bloque,../analisis_final_20261109/metricas_semanticas_por_bloque.csv,"Numeradores, denominadores y tasas.",2334,48799de8d747b75ad404ae704316a5a681c13b647d83e6b3d4ec942a019396fc
+Diferencias e intervalos,../analisis_final_20261109/diferencias_semanticas_emparejadas.csv,Bootstrap emparejado por escenario y sensibilidad.,3802,a209f9548f7c12a3809a9c011bb0d5b902aea3722e7085be09028e978a615f25
+Errores Qwen por intento,../analisis_final_20261109/fallos_qwen_por_intento.csv,Diagnóstico técnico por causa general.,78855,fe86b2e392e172e1a0ad3eac2fc9c4e30fcc0ef8d6a77d91459883dd521ffc37
+Aclaraciones y rechazos GPT,../analisis_final_20261109/gpt_no_plan_por_intento.csv,Mensajes y clasificación.,62095,8e330853d583a73993a412fd569517c9755484e805a789d1121949bff9940708
+Latencias,../analisis_final_20261109/latencias.csv,Medianas y percentiles por condición.,30156,1ca65d9c31bd5de26941d16afdfdaa16492158622185af6d1fb15c4c08f8b7cf
+Recursos,../analisis_final_20261109/recursos.csv,Cliente y proceso local separados.,2903,a9629c13b18b03c4468a620e3218fd7a7209ed9e9a02bb87f1e507458acba901
+Consistencia,../analisis_final_20261109/consistencia_por_orden.csv,Variación entre cinco repeticiones.,56344,89ccb0d1bf2c160efb99779fe66a5ee9b7427c235ca627ad058e4e9dbf2f83ec
+Procedencia de dictámenes,../analisis_final_20261109/procedencia_dictamenes.csv,Origen de las decisiones semánticas.,7562,ba38b383d85a08f2984318d38f6342f00401fa567aa3922a7cd3ed734be6be54
+Revisión agrupada,../revision_semantica_gpt_v19_20261126/dictamenes_vigentes.csv,"Revisión asistida cerrada, con evidencia por grupo.",548658,b0dd6ffa25b34029c0771feaae92860e3773c4b3f2688790e3256939c92b17de
+Tokens GPT,../analisis_final_20261109/gpt_perfil_por_respuesta.csv,Uso observado por tipo de respuesta.,637,8da90994eb471de249844c6b1aa897537e11745443f0822d15c6cc1159264b8e

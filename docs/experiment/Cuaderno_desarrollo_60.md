@@ -10,7 +10,7 @@ Las 60 referencias fueron aprobadas sin cambios por el investigador el **17 de o
 
 El piloto ya reúne 900 primeros intentos (60 órdenes × cinco repeticiones × tres
 condiciones); véanse la [guía actualizada](Guia_del_experimento.md) y el
-[informe consolidado](../../reports/comparativo_escenario_20261024/INFORME.md).
+[informe consolidado](../Limpieza_repositorio.md#cierre-final-20261129).
 La preparación de 180 ejecuciones y las instrucciones siguientes describen la
 etapa inicial de desarrollo. No indican ensayos todavía pendientes. Este conjunto
 permanece excluido de la [prueba final propuesta](Protocolo_experimento_final_tesis.md).

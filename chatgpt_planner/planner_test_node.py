@@ -38,6 +38,8 @@ def validate_result(result, schema):
         raise ValueError("Marcadores de inicio/fin incorrectos")
     issues = validate_goals(result["goals"])
     if issues:
+        if any(issue.code == "unsupported_goal" and issue.message in {"drop", "talk"} for issue in issues):
+            raise ValueError("Goals obsoletos: usa place en lugar de drop y tell en lugar de talk")
         raise ValueError(f"Goals inválidos: {issues}")
     if any(parse_goal(goal).name in {"drop", "talk"} for goal in result["goals"]):
         raise ValueError("Goals obsoletos: usa place en lugar de drop y tell en lugar de talk")

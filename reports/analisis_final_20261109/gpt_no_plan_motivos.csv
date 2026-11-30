@@ -1,0 +1,136 @@
+﻿block,kind,motive,label,attempts,orders,class_admissible,class_inadmissible
+all,all,location_catalog,"Ubicación, catálogo o alias",0,0,0,0
+all,all,unbound_reference,Referente sin antecedente,50,10,50,0
+all,all,missing_information,Información requerida sin especificar,50,10,50,0
+all,all,multiple_candidates,Selección entre varios candidatos,50,10,50,0
+all,all,contradiction,Contradicción en la solicitud,51,11,51,0
+all,all,unsupported_action,Acción declarada no soportada,49,11,40,9
+all,all,combined_attributes,Combinación de atributos no soportada,6,4,6,0
+all,all,unsupported_constraint,Restricción o propiedad no soportada,33,8,33,0
+all,all,requested_selection,Solicitud de selección de una entidad,4,1,0,4
+all,clarification,location_catalog,"Ubicación, catálogo o alias",0,0,0,0
+all,clarification,unbound_reference,Referente sin antecedente,50,10,50,0
+all,clarification,missing_information,Información requerida sin especificar,50,10,50,0
+all,clarification,multiple_candidates,Selección entre varios candidatos,50,10,50,0
+all,clarification,contradiction,Contradicción en la solicitud,1,1,1,0
+all,clarification,unsupported_action,Acción declarada no soportada,0,0,0,0
+all,clarification,combined_attributes,Combinación de atributos no soportada,0,0,0,0
+all,clarification,unsupported_constraint,Restricción o propiedad no soportada,0,0,0,0
+all,clarification,requested_selection,Solicitud de selección de una entidad,4,1,0,4
+all,rejected,location_catalog,"Ubicación, catálogo o alias",0,0,0,0
+all,rejected,unbound_reference,Referente sin antecedente,0,0,0,0
+all,rejected,missing_information,Información requerida sin especificar,0,0,0,0
+all,rejected,multiple_candidates,Selección entre varios candidatos,0,0,0,0
+all,rejected,contradiction,Contradicción en la solicitud,50,11,50,0
+all,rejected,unsupported_action,Acción declarada no soportada,49,11,40,9
+all,rejected,combined_attributes,Combinación de atributos no soportada,6,4,6,0
+all,rejected,unsupported_constraint,Restricción o propiedad no soportada,33,8,33,0
+all,rejected,requested_selection,Solicitud de selección de una entidad,0,0,0,0
+principal,all,location_catalog,"Ubicación, catálogo o alias",0,0,0,0
+principal,all,unbound_reference,Referente sin antecedente,0,0,0,0
+principal,all,missing_information,Información requerida sin especificar,0,0,0,0
+principal,all,multiple_candidates,Selección entre varios candidatos,0,0,0,0
+principal,all,contradiction,Contradicción en la solicitud,0,0,0,0
+principal,all,unsupported_action,Acción declarada no soportada,9,3,0,9
+principal,all,combined_attributes,Combinación de atributos no soportada,0,0,0,0
+principal,all,unsupported_constraint,Restricción o propiedad no soportada,0,0,0,0
+principal,all,requested_selection,Solicitud de selección de una entidad,0,0,0,0
+principal,clarification,location_catalog,"Ubicación, catálogo o alias",0,0,0,0
+principal,clarification,unbound_reference,Referente sin antecedente,0,0,0,0
+principal,clarification,missing_information,Información requerida sin especificar,0,0,0,0
+principal,clarification,multiple_candidates,Selección entre varios candidatos,0,0,0,0
+principal,clarification,contradiction,Contradicción en la solicitud,0,0,0,0
+principal,clarification,unsupported_action,Acción declarada no soportada,0,0,0,0
+principal,clarification,combined_attributes,Combinación de atributos no soportada,0,0,0,0
+principal,clarification,unsupported_constraint,Restricción o propiedad no soportada,0,0,0,0
+principal,clarification,requested_selection,Solicitud de selección de una entidad,0,0,0,0
+principal,rejected,location_catalog,"Ubicación, catálogo o alias",0,0,0,0
+principal,rejected,unbound_reference,Referente sin antecedente,0,0,0,0
+principal,rejected,missing_information,Información requerida sin especificar,0,0,0,0
+principal,rejected,multiple_candidates,Selección entre varios candidatos,0,0,0,0
+principal,rejected,contradiction,Contradicción en la solicitud,0,0,0,0
+principal,rejected,unsupported_action,Acción declarada no soportada,9,3,0,9
+principal,rejected,combined_attributes,Combinación de atributos no soportada,0,0,0,0
+principal,rejected,unsupported_constraint,Restricción o propiedad no soportada,0,0,0,0
+principal,rejected,requested_selection,Solicitud de selección de una entidad,0,0,0,0
+composition,all,location_catalog,"Ubicación, catálogo o alias",0,0,0,0
+composition,all,unbound_reference,Referente sin antecedente,0,0,0,0
+composition,all,missing_information,Información requerida sin especificar,0,0,0,0
+composition,all,multiple_candidates,Selección entre varios candidatos,0,0,0,0
+composition,all,contradiction,Contradicción en la solicitud,0,0,0,0
+composition,all,unsupported_action,Acción declarada no soportada,0,0,0,0
+composition,all,combined_attributes,Combinación de atributos no soportada,0,0,0,0
+composition,all,unsupported_constraint,Restricción o propiedad no soportada,0,0,0,0
+composition,all,requested_selection,Solicitud de selección de una entidad,0,0,0,0
+composition,clarification,location_catalog,"Ubicación, catálogo o alias",0,0,0,0
+composition,clarification,unbound_reference,Referente sin antecedente,0,0,0,0
+composition,clarification,missing_information,Información requerida sin especificar,0,0,0,0
+composition,clarification,multiple_candidates,Selección entre varios candidatos,0,0,0,0
+composition,clarification,contradiction,Contradicción en la solicitud,0,0,0,0
+composition,clarification,unsupported_action,Acción declarada no soportada,0,0,0,0
+composition,clarification,combined_attributes,Combinación de atributos no soportada,0,0,0,0
+composition,clarification,unsupported_constraint,Restricción o propiedad no soportada,0,0,0,0
+composition,clarification,requested_selection,Solicitud de selección de una entidad,0,0,0,0
+composition,rejected,location_catalog,"Ubicación, catálogo o alias",0,0,0,0
+composition,rejected,unbound_reference,Referente sin antecedente,0,0,0,0
+composition,rejected,missing_information,Información requerida sin especificar,0,0,0,0
+composition,rejected,multiple_candidates,Selección entre varios candidatos,0,0,0,0
+composition,rejected,contradiction,Contradicción en la solicitud,0,0,0,0
+composition,rejected,unsupported_action,Acción declarada no soportada,0,0,0,0
+composition,rejected,combined_attributes,Combinación de atributos no soportada,0,0,0,0
+composition,rejected,unsupported_constraint,Restricción o propiedad no soportada,0,0,0,0
+composition,rejected,requested_selection,Solicitud de selección de una entidad,0,0,0,0
+limits,all,location_catalog,"Ubicación, catálogo o alias",0,0,0,0
+limits,all,unbound_reference,Referente sin antecedente,0,0,0,0
+limits,all,missing_information,Información requerida sin especificar,0,0,0,0
+limits,all,multiple_candidates,Selección entre varios candidatos,0,0,0,0
+limits,all,contradiction,Contradicción en la solicitud,1,1,1,0
+limits,all,unsupported_action,Acción declarada no soportada,40,8,40,0
+limits,all,combined_attributes,Combinación de atributos no soportada,6,4,6,0
+limits,all,unsupported_constraint,Restricción o propiedad no soportada,33,8,33,0
+limits,all,requested_selection,Solicitud de selección de una entidad,4,1,0,4
+limits,clarification,location_catalog,"Ubicación, catálogo o alias",0,0,0,0
+limits,clarification,unbound_reference,Referente sin antecedente,0,0,0,0
+limits,clarification,missing_information,Información requerida sin especificar,0,0,0,0
+limits,clarification,multiple_candidates,Selección entre varios candidatos,0,0,0,0
+limits,clarification,contradiction,Contradicción en la solicitud,0,0,0,0
+limits,clarification,unsupported_action,Acción declarada no soportada,0,0,0,0
+limits,clarification,combined_attributes,Combinación de atributos no soportada,0,0,0,0
+limits,clarification,unsupported_constraint,Restricción o propiedad no soportada,0,0,0,0
+limits,clarification,requested_selection,Solicitud de selección de una entidad,4,1,0,4
+limits,rejected,location_catalog,"Ubicación, catálogo o alias",0,0,0,0
+limits,rejected,unbound_reference,Referente sin antecedente,0,0,0,0
+limits,rejected,missing_information,Información requerida sin especificar,0,0,0,0
+limits,rejected,multiple_candidates,Selección entre varios candidatos,0,0,0,0
+limits,rejected,contradiction,Contradicción en la solicitud,1,1,1,0
+limits,rejected,unsupported_action,Acción declarada no soportada,40,8,40,0
+limits,rejected,combined_attributes,Combinación de atributos no soportada,6,4,6,0
+limits,rejected,unsupported_constraint,Restricción o propiedad no soportada,33,8,33,0
+limits,rejected,requested_selection,Solicitud de selección de una entidad,0,0,0,0
+ambiguity,all,location_catalog,"Ubicación, catálogo o alias",0,0,0,0
+ambiguity,all,unbound_reference,Referente sin antecedente,50,10,50,0
+ambiguity,all,missing_information,Información requerida sin especificar,50,10,50,0
+ambiguity,all,multiple_candidates,Selección entre varios candidatos,50,10,50,0
+ambiguity,all,contradiction,Contradicción en la solicitud,50,10,50,0
+ambiguity,all,unsupported_action,Acción declarada no soportada,0,0,0,0
+ambiguity,all,combined_attributes,Combinación de atributos no soportada,0,0,0,0
+ambiguity,all,unsupported_constraint,Restricción o propiedad no soportada,0,0,0,0
+ambiguity,all,requested_selection,Solicitud de selección de una entidad,0,0,0,0
+ambiguity,clarification,location_catalog,"Ubicación, catálogo o alias",0,0,0,0
+ambiguity,clarification,unbound_reference,Referente sin antecedente,50,10,50,0
+ambiguity,clarification,missing_information,Información requerida sin especificar,50,10,50,0
+ambiguity,clarification,multiple_candidates,Selección entre varios candidatos,50,10,50,0
+ambiguity,clarification,contradiction,Contradicción en la solicitud,1,1,1,0
+ambiguity,clarification,unsupported_action,Acción declarada no soportada,0,0,0,0
+ambiguity,clarification,combined_attributes,Combinación de atributos no soportada,0,0,0,0
+ambiguity,clarification,unsupported_constraint,Restricción o propiedad no soportada,0,0,0,0
+ambiguity,clarification,requested_selection,Solicitud de selección de una entidad,0,0,0,0
+ambiguity,rejected,location_catalog,"Ubicación, catálogo o alias",0,0,0,0
+ambiguity,rejected,unbound_reference,Referente sin antecedente,0,0,0,0
+ambiguity,rejected,missing_information,Información requerida sin especificar,0,0,0,0
+ambiguity,rejected,multiple_candidates,Selección entre varios candidatos,0,0,0,0
+ambiguity,rejected,contradiction,Contradicción en la solicitud,49,10,49,0
+ambiguity,rejected,unsupported_action,Acción declarada no soportada,0,0,0,0
+ambiguity,rejected,combined_attributes,Combinación de atributos no soportada,0,0,0,0
+ambiguity,rejected,unsupported_constraint,Restricción o propiedad no soportada,0,0,0,0
+ambiguity,rejected,requested_selection,Solicitud de selección de una entidad,0,0,0,0

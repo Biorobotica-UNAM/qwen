@@ -361,22 +361,30 @@ def generation_eos_ids(tokenizer):
     return eos_ids[0] if len(eos_ids) == 1 else eos_ids
 
 
-def translate(command, model, tokenizer, normalizer=None, return_normalized=False):
+def translate(command, model, tokenizer, normalizer=None, return_normalized=False, *, max_new_tokens=None):
+    token_limit = MAX_NEW_TOKENS if max_new_tokens is None else max_new_tokens
+    if not isinstance(token_limit, int) or isinstance(token_limit, bool) or token_limit < 1:
+        raise ValueError("max_new_tokens must be a positive integer")
     normalized_command = normalizer.normalize(command) if normalizer else command
     prompt = build_prompt(tokenizer, normalized_command)
     inputs = tokenizer(prompt, return_tensors="pt", add_special_tokens=False).to(model_input_device(model))
+    eos_ids = generation_eos_ids(tokenizer)
 
     with torch.no_grad():
         outputs = model.generate(
             **inputs,
-            max_new_tokens=MAX_NEW_TOKENS,
+            max_new_tokens=token_limit,
             do_sample=False,
             repetition_penalty=1.05,
-            eos_token_id=generation_eos_ids(tokenizer),
+            eos_token_id=eos_ids,
             pad_token_id=tokenizer.pad_token_id or tokenizer.eos_token_id,
         )
 
     generated_ids = outputs[0][inputs["input_ids"].shape[-1] :]
+    eos_values = eos_ids if isinstance(eos_ids, list) else [eos_ids]
+    generation = {"generated_tokens": len(generated_ids), "max_new_tokens": token_limit,
+                  "token_limit_reached": len(generated_ids) >= token_limit,
+                  "eos_emitted": bool(len(generated_ids) and int(generated_ids[-1]) in eos_values)}
     assistant_part = tokenizer.decode(generated_ids, skip_special_tokens=False)
     assistant_part = assistant_part.split("<|im_end|>")[0]
     if tokenizer.eos_token:
@@ -386,9 +394,10 @@ def translate(command, model, tokenizer, normalizer=None, return_normalized=Fals
     parsed = extract_json(assistant_part)
     if parsed and validate_goals(parsed):
         if return_normalized:
-            return {"normalized_input": normalized_command, "prediction": parsed}
+            return {"normalized_input": normalized_command, "prediction": parsed,
+                    "generation": generation}
         return parsed
-    error = {"error": "Invalid JSON", "raw": assistant_part[:200]}
+    error = {"error": "Invalid JSON", "raw": assistant_part[:200], "generation": generation}
     if return_normalized:
         error["normalized_input"] = normalized_command
     return error

@@ -1,0 +1,17 @@
+{
+  "review_date_local": "2026-11-12",
+  "source_hashes_verified": 8,
+  "review_groups": 230,
+  "reviewed_plan_records": 956,
+  "other_groups_preserved": 749,
+  "prior_ambiguity_review_chain_verified": true,
+  "unittests_passed": 7,
+  "human_confirmation": "pending",
+  "output_hashes": {
+    "dictamenes_sergio.csv": "6b22796b18bdd7d38c8807aa5e17424c02823f66b7180a7d5d9885d7888d37f8",
+    "auditoria_composiciones_limites_20261112.json": "bae93417fa9fd9d10c955b435b0415cb1118126a976e561740856e53207c6e74",
+    "revision_composiciones_limites_por_grupo.csv": "c3202f3a1a125f38d25e055134d6700d12d2a8f9e1b11c3bd45862a3f631fd49",
+    "VERIFICACION_COMPOSICIONES_LIMITES.md": "006a0f59d4e6f7c331b5ec2abc3735a53af3b47ba6d0a72305820653727ab63c",
+    "test_verificar_composiciones_limites.py": "70d30c56adf6c3f258b95e57ed5b7f6a7f1ee3b61797b689155edaa7bcf9d36e"
+  }
+}

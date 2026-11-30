@@ -1,0 +1,31 @@
+{
+  "version": "assisted-review-with-scenario-confirmations-20261112",
+  "local_date": "2026-11-12",
+  "origin": "revision_asistida_por_IA_con_condiciones_confirmadas_por_Sergio",
+  "groups": 162,
+  "records": 400,
+  "human_review_claimed": false,
+  "scenario_confirmed_by": "Sergio",
+  "scenario_confirmation_version": "scenario-executor-confirmations-20261112",
+  "post_observation_scenario_confirmation": true,
+  "rejections": {
+    "adecuada": 126,
+    "inadecuada": 11,
+    "no_verificable": 0
+  },
+  "previously_unverifiable_plans": 263,
+  "resolved_plans": {
+    "cumple": 260,
+    "incumple": 3,
+    "no_verificable": 0
+  },
+  "unverifiable_plans": 0,
+  "previous_dependencies": {
+    "verificacion_identidad_nominal": 195,
+    "ubicacion_destinatario_entrega": 1,
+    "persistencia_memoria": 35,
+    "resolucion_informacion_postura": 20,
+    "consulta_visual_compuesta_sin_contrato": 2,
+    "restriccion_ruta_sin_evidencia": 10
+  }
+}

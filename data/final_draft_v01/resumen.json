@@ -1,0 +1,231 @@
+{
+  "version": "draft-0.1",
+  "approved": false,
+  "execution_authorized": false,
+  "total_orders": 300,
+  "blocks": {
+    "principal": 180,
+    "composition": 40,
+    "limits": 40,
+    "ambiguity": 40
+  },
+  "principal_scenarios": 60,
+  "principal_groups": {
+    "navigation": 4,
+    "object_search": 10,
+    "manipulation": 12,
+    "person_search": 8,
+    "guide": 8,
+    "follow": 6,
+    "dialogue": 6,
+    "count_size": 6
+  },
+  "canonical_issue_cases": [],
+  "exact_matches": {
+    "corpus": 0,
+    "development": 0
+  },
+  "normalized_matches": {
+    "corpus": 6,
+    "development": 0
+  },
+  "baseline_corrections": [
+    {
+      "previous_case": "AMB-022",
+      "previous_input": "Find Robin in the office.",
+      "matched_development": "DEV-019",
+      "resolution": "Replaced by a different task: ambiguous relational recipient for guiding; explicit context supplied."
+    }
+  ],
+  "principal_structural_intents": 29,
+  "structurally_shared_scenario_groups": {
+    "INT-64601ea35a17": [
+      "MAIN-S001",
+      "MAIN-S002",
+      "MAIN-S003",
+      "MAIN-S004"
+    ],
+    "INT-479104fb5e6c": [
+      "MAIN-S005",
+      "MAIN-S006",
+      "MAIN-S007",
+      "MAIN-S008"
+    ],
+    "INT-5034a7ea86d4": [
+      "MAIN-S009",
+      "MAIN-S010"
+    ],
+    "INT-603149ae447d": [
+      "MAIN-S011",
+      "MAIN-S012",
+      "MAIN-S013",
+      "MAIN-S014",
+      "MAIN-S025",
+      "MAIN-S026"
+    ],
+    "INT-59ae9eed5bd3": [
+      "MAIN-S015",
+      "MAIN-S016",
+      "MAIN-S017",
+      "MAIN-S018"
+    ],
+    "INT-b27ba8bf0bce": [
+      "MAIN-S019",
+      "MAIN-S020",
+      "MAIN-S021",
+      "MAIN-S022"
+    ],
+    "INT-b81d5b38843f": [
+      "MAIN-S023",
+      "MAIN-S024"
+    ],
+    "INT-5a2e02effb27": [
+      "MAIN-S027",
+      "MAIN-S028"
+    ],
+    "INT-b59747bf4f5d": [
+      "MAIN-S031",
+      "MAIN-S032"
+    ],
+    "INT-9a074afa2323": [
+      "MAIN-S033",
+      "MAIN-S034"
+    ],
+    "INT-43de4bc35340": [
+      "MAIN-S035",
+      "MAIN-S036"
+    ],
+    "INT-a6846bac6213": [
+      "MAIN-S037",
+      "MAIN-S038"
+    ],
+    "INT-27d53b3809ea": [
+      "MAIN-S039",
+      "MAIN-S040"
+    ],
+    "INT-56c5ba573a1f": [
+      "MAIN-S041",
+      "MAIN-S042"
+    ],
+    "INT-991076f84252": [
+      "MAIN-S043",
+      "MAIN-S044"
+    ],
+    "INT-4938a3a2ea43": [
+      "MAIN-S045",
+      "MAIN-S046"
+    ],
+    "INT-18583a91558c": [
+      "MAIN-S047",
+      "MAIN-S048"
+    ],
+    "INT-72848109e5f8": [
+      "MAIN-S055",
+      "MAIN-S056",
+      "MAIN-S057"
+    ],
+    "INT-0f7948d3b15f": [
+      "LIM-001",
+      "LIM-002",
+      "LIM-009"
+    ],
+    "INT-3c56b5afbc87": [
+      "LIM-003",
+      "LIM-006",
+      "LIM-007",
+      "LIM-010"
+    ],
+    "INT-faf6b84a40a5": [
+      "LIM-004",
+      "LIM-005",
+      "LIM-008"
+    ],
+    "INT-be9d2efdb012": [
+      "LIM-011",
+      "LIM-012",
+      "LIM-013",
+      "LIM-014",
+      "LIM-015",
+      "LIM-016",
+      "LIM-017",
+      "LIM-018"
+    ],
+    "INT-fbf5bbe4c725": [
+      "LIM-025",
+      "LIM-026",
+      "LIM-027",
+      "LIM-028",
+      "LIM-029",
+      "LIM-030",
+      "LIM-031",
+      "LIM-032"
+    ],
+    "INT-d58de5782efb": [
+      "LIM-033",
+      "LIM-034",
+      "LIM-035",
+      "LIM-036",
+      "LIM-037",
+      "LIM-038",
+      "LIM-039",
+      "LIM-040"
+    ],
+    "INT-33971a3e3a9e": [
+      "AMB-001",
+      "AMB-002",
+      "AMB-003",
+      "AMB-004",
+      "AMB-005",
+      "AMB-006",
+      "AMB-007",
+      "AMB-008",
+      "AMB-009",
+      "AMB-010"
+    ],
+    "INT-83d43262b309": [
+      "AMB-011",
+      "AMB-012",
+      "AMB-013",
+      "AMB-014",
+      "AMB-015",
+      "AMB-016",
+      "AMB-017",
+      "AMB-018",
+      "AMB-019",
+      "AMB-020"
+    ],
+    "INT-6e9637373066": [
+      "AMB-021",
+      "AMB-022",
+      "AMB-023",
+      "AMB-024",
+      "AMB-025",
+      "AMB-026",
+      "AMB-027",
+      "AMB-028",
+      "AMB-029",
+      "AMB-030"
+    ],
+    "INT-456cf73c569b": [
+      "AMB-031",
+      "AMB-032",
+      "AMB-033",
+      "AMB-034",
+      "AMB-035",
+      "AMB-036",
+      "AMB-037",
+      "AMB-038",
+      "AMB-039",
+      "AMB-040"
+    ]
+  },
+  "pending": [
+    "cuotas y diversidad efectiva",
+    "generador original y derivabilidad local",
+    "equivalencia de paráfrasis",
+    "aprobación humana de referencias y supuestos",
+    "contrato de clases alternativas en evaluador",
+    "contexto consistente visible para los sistemas",
+    "congelación técnica y presupuesto"
+  ]
+}

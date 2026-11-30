@@ -1,0 +1,5685 @@
+{
+  "version": "trash-place-specificity-1.1-20261111",
+  "authorization": "Sergio: trash bin explícito usa at=trash bin; solo trash usa in=trash. Se distingue el cubo específico del destino genérico.",
+  "scope": "Explicit trash bin in the corresponding disposal clause uses place(..., at=trash bin); generic trash retains place(..., in=trash). No prediction repair or global destination alias.",
+  "reference_changes": [
+    {
+      "case_id": "MAIN-023-C",
+      "changes": [
+        {
+          "goal_index": 4,
+          "before": "place(apple, in=trash)",
+          "after": "place(apple, at=trash bin)",
+          "explicit_command_destination": "trash bin"
+        }
+      ]
+    },
+    {
+      "case_id": "MAIN-023-L",
+      "changes": [
+        {
+          "goal_index": 4,
+          "before": "place(apple, in=trash)",
+          "after": "place(apple, at=trash bin)",
+          "explicit_command_destination": "trash bin"
+        }
+      ]
+    },
+    {
+      "case_id": "MAIN-023-S",
+      "changes": [
+        {
+          "goal_index": 4,
+          "before": "place(apple, in=trash)",
+          "after": "place(apple, at=trash bin)",
+          "explicit_command_destination": "trash bin"
+        }
+      ]
+    },
+    {
+      "case_id": "MAIN-024-C",
+      "changes": [
+        {
+          "goal_index": 4,
+          "before": "place(banana, in=trash)",
+          "after": "place(banana, at=trash bin)",
+          "explicit_command_destination": "trash bin"
+        }
+      ]
+    },
+    {
+      "case_id": "MAIN-024-L",
+      "changes": [
+        {
+          "goal_index": 4,
+          "before": "place(banana, in=trash)",
+          "after": "place(banana, at=trash bin)",
+          "explicit_command_destination": "trash bin"
+        }
+      ]
+    },
+    {
+      "case_id": "MAIN-024-S",
+      "changes": [
+        {
+          "goal_index": 4,
+          "before": "place(banana, in=trash)",
+          "after": "place(banana, at=trash bin)",
+          "explicit_command_destination": "trash bin"
+        }
+      ]
+    },
+    {
+      "case_id": "COMP-014-C",
+      "changes": [
+        {
+          "goal_index": 4,
+          "before": "place(banana, in=trash)",
+          "after": "place(banana, at=trash bin)",
+          "explicit_command_destination": "trash bin"
+        }
+      ]
+    },
+    {
+      "case_id": "COMP-016-C",
+      "changes": [
+        {
+          "goal_index": 8,
+          "before": "place(toy, in=trash)",
+          "after": "place(toy, at=trash bin)",
+          "explicit_command_destination": "trash bin"
+        }
+      ]
+    },
+    {
+      "case_id": "COMP-018-C",
+      "changes": [
+        {
+          "goal_index": 4,
+          "before": "place(orange, in=trash)",
+          "after": "place(orange, at=trash bin)",
+          "explicit_command_destination": "trash bin"
+        },
+        {
+          "goal_index": 8,
+          "before": "place(cup, in=trash)",
+          "after": "place(cup, at=trash bin)",
+          "explicit_command_destination": "trash bin"
+        }
+      ]
+    }
+  ],
+  "affected_orders": 9,
+  "corrected_goals": 10,
+  "affected_model_attempts": 135,
+  "effects": [
+    {
+      "run_id": "85e4816c-ef03-43e5-a682-3769f5f75f2d",
+      "model": "qwen3b_clips",
+      "case_id": "MAIN-024-L",
+      "repetition": 5,
+      "before_match": false,
+      "after_match": false,
+      "manual_output_corrected": false,
+      "goals_pred": [
+        "go(pantry)",
+        "find(banana, kind=object)",
+        "take(banana)",
+        "place(banana, in=trash bin)"
+      ],
+      "goals_ref": [
+        "go(pantry)",
+        "find(banana, kind=object)",
+        "take(banana)",
+        "place(banana, at=trash bin)"
+      ]
+    },
+    {
+      "run_id": "46c434e8-8d85-467e-8b26-62b8a84c7b20",
+      "model": "qwen3b_clips",
+      "case_id": "COMP-018-C",
+      "repetition": 5,
+      "before_match": false,
+      "after_match": false,
+      "manual_output_corrected": false,
+      "goals_pred": null,
+      "goals_ref": [
+        "go(desk)",
+        "find(orange, kind=object)",
+        "take(orange)",
+        "place(orange, at=trash bin)",
+        "go(kitchen_table)",
+        "find(cup, kind=object)",
+        "take(cup)",
+        "place(cup, at=trash bin)"
+      ]
+    },
+    {
+      "run_id": "099223a5-f2e8-4aea-82fb-a9897123c56e",
+      "model": "qwen3b_clips",
+      "case_id": "MAIN-024-S",
+      "repetition": 4,
+      "before_match": false,
+      "after_match": false,
+      "manual_output_corrected": false,
+      "goals_pred": null,
+      "goals_ref": [
+        "go(pantry)",
+        "find(banana, kind=object)",
+        "take(banana)",
+        "place(banana, at=trash bin)"
+      ]
+    },
+    {
+      "run_id": "cc26f80b-e707-474a-86c7-c640db86a330",
+      "model": "qwen3b_clips",
+      "case_id": "MAIN-024-S",
+      "repetition": 5,
+      "before_match": false,
+      "after_match": false,
+      "manual_output_corrected": false,
+      "goals_pred": null,
+      "goals_ref": [
+        "go(pantry)",
+        "find(banana, kind=object)",
+        "take(banana)",
+        "place(banana, at=trash bin)"
+      ]
+    },
+    {
+      "run_id": "d86ee1b3-6526-4923-9286-d9ab91aacb06",
+      "model": "qwen3b_clips",
+      "case_id": "MAIN-024-S",
+      "repetition": 1,
+      "before_match": false,
+      "after_match": false,
+      "manual_output_corrected": false,
+      "goals_pred": null,
+      "goals_ref": [
+        "go(pantry)",
+        "find(banana, kind=object)",
+        "take(banana)",
+        "place(banana, at=trash bin)"
+      ]
+    },
+    {
+      "run_id": "1fe491bd-a988-4c11-9679-60f192e17ff6",
+      "model": "qwen3b_clips",
+      "case_id": "COMP-016-C",
+      "repetition": 5,
+      "before_match": false,
+      "after_match": false,
+      "manual_output_corrected": false,
+      "goals_pred": null,
+      "goals_ref": [
+        "go(desk)",
+        "find(apple, kind=object)",
+        "take(apple)",
+        "deliver(apple, to=me)",
+        "go(bookshelf)",
+        "find(toy, kind=object)",
+        "take(toy)",
+        "place(toy, at=trash bin)"
+      ]
+    },
+    {
+      "run_id": "522463c5-72ea-4015-8bc5-a3fefbe5492e",
+      "model": "qwen3b_clips",
+      "case_id": "MAIN-024-C",
+      "repetition": 3,
+      "before_match": false,
+      "after_match": false,
+      "manual_output_corrected": false,
+      "goals_pred": null,
+      "goals_ref": [
+        "go(pantry)",
+        "find(banana, kind=object)",
+        "take(banana)",
+        "place(banana, at=trash bin)"
+      ]
+    },
+    {
+      "run_id": "8eed1f73-f296-413d-b2aa-4b807225681d",
+      "model": "qwen3b_clips",
+      "case_id": "MAIN-023-S",
+      "repetition": 1,
+      "before_match": false,
+      "after_match": false,
+      "manual_output_corrected": false,
+      "goals_pred": [
+        "go(desk)",
+        "find(apple, kind=object)",
+        "take(apple)",
+        "place(apple, in=trash bin)"
+      ],
+      "goals_ref": [
+        "go(desk)",
+        "find(apple, kind=object)",
+        "take(apple)",
+        "place(apple, at=trash bin)"
+      ]
+    },
+    {
+      "run_id": "e52fde2d-329c-4c43-93cf-07bbe75bd19b",
+      "model": "qwen3b_clips",
+      "case_id": "MAIN-023-S",
+      "repetition": 4,
+      "before_match": false,
+      "after_match": false,
+      "manual_output_corrected": false,
+      "goals_pred": [
+        "go(desk)",
+        "find(apple, kind=object)",
+        "take(apple)",
+        "place(apple, in=trash bin)"
+      ],
+      "goals_ref": [
+        "go(desk)",
+        "find(apple, kind=object)",
+        "take(apple)",
+        "place(apple, at=trash bin)"
+      ]
+    },
+    {
+      "run_id": "7335dbd6-ced6-41db-b25e-77de98429847",
+      "model": "qwen3b_clips",
+      "case_id": "MAIN-024-L",
+      "repetition": 2,
+      "before_match": false,
+      "after_match": false,
+      "manual_output_corrected": false,
+      "goals_pred": [
+        "go(pantry)",
+        "find(banana, kind=object)",
+        "take(banana)",
+        "place(banana, in=trash bin)"
+      ],
+      "goals_ref": [
+        "go(pantry)",
+        "find(banana, kind=object)",
+        "take(banana)",
+        "place(banana, at=trash bin)"
+      ]
+    },
+    {
+      "run_id": "7d8080a2-1738-4be0-9186-f689a33e56b6",
+      "model": "qwen3b_clips",
+      "case_id": "COMP-016-C",
+      "repetition": 2,
+      "before_match": false,
+      "after_match": false,
+      "manual_output_corrected": false,
+      "goals_pred": null,
+      "goals_ref": [
+        "go(desk)",
+        "find(apple, kind=object)",
+        "take(apple)",
+        "deliver(apple, to=me)",
+        "go(bookshelf)",
+        "find(toy, kind=object)",
+        "take(toy)",
+        "place(toy, at=trash bin)"
+      ]
+    },
+    {
+      "run_id": "088dc1e1-591f-42e8-95d9-6f2094a92ce0",
+      "model": "qwen3b_clips",
+      "case_id": "MAIN-024-S",
+      "repetition": 3,
+      "before_match": false,
+      "after_match": false,
+      "manual_output_corrected": false,
+      "goals_pred": null,
+      "goals_ref": [
+        "go(pantry)",
+        "find(banana, kind=object)",
+        "take(banana)",
+        "place(banana, at=trash bin)"
+      ]
+    },
+    {
+      "run_id": "3fe2f333-8343-46f6-b2a9-a78b07fe2f66",
+      "model": "qwen3b_clips",
+      "case_id": "COMP-018-C",
+      "repetition": 2,
+      "before_match": false,
+      "after_match": false,
+      "manual_output_corrected": false,
+      "goals_pred": null,
+      "goals_ref": [
+        "go(desk)",
+        "find(orange, kind=object)",
+        "take(orange)",
+        "place(orange, at=trash bin)",
+        "go(kitchen_table)",
+        "find(cup, kind=object)",
+        "take(cup)",
+        "place(cup, at=trash bin)"
+      ]
+    },
+    {
+      "run_id": "c3205925-18a5-41bf-974b-2a25d4a2b854",
+      "model": "qwen3b_clips",
+      "case_id": "MAIN-023-C",
+      "repetition": 1,
+      "before_match": false,
+      "after_match": false,
+      "manual_output_corrected": false,
+      "goals_pred": null,
+      "goals_ref": [
+        "go(desk)",
+        "find(apple, kind=object)",
+        "take(apple)",
+        "place(apple, at=trash bin)"
+      ]
+    },
+    {
+      "run_id": "7cdf2a52-ecbb-4e5b-8dfb-2392d420d158",
+      "model": "qwen3b_clips",
+      "case_id": "COMP-016-C",
+      "repetition": 4,
+      "before_match": false,
+      "after_match": false,
+      "manual_output_corrected": false,
+      "goals_pred": null,
+      "goals_ref": [
+        "go(desk)",
+        "find(apple, kind=object)",
+        "take(apple)",
+        "deliver(apple, to=me)",
+        "go(bookshelf)",
+        "find(toy, kind=object)",
+        "take(toy)",
+        "place(toy, at=trash bin)"
+      ]
+    },
+    {
+      "run_id": "70eaa260-0223-4b0d-96ab-1fa597b820b5",
+      "model": "qwen3b_clips",
+      "case_id": "MAIN-023-S",
+      "repetition": 5,
+      "before_match": false,
+      "after_match": false,
+      "manual_output_corrected": false,
+      "goals_pred": [
+        "go(desk)",
+        "find(apple, kind=object)",
+        "take(apple)",
+        "place(apple, in=trash bin)"
+      ],
+      "goals_ref": [
+        "go(desk)",
+        "find(apple, kind=object)",
+        "take(apple)",
+        "place(apple, at=trash bin)"
+      ]
+    },
+    {
+      "run_id": "61b6af78-f2c7-4873-a1b6-fb120ba5f3f9",
+      "model": "qwen3b_clips",
+      "case_id": "COMP-018-C",
+      "repetition": 3,
+      "before_match": false,
+      "after_match": false,
+      "manual_output_corrected": false,
+      "goals_pred": null,
+      "goals_ref": [
+        "go(desk)",
+        "find(orange, kind=object)",
+        "take(orange)",
+        "place(orange, at=trash bin)",
+        "go(kitchen_table)",
+        "find(cup, kind=object)",
+        "take(cup)",
+        "place(cup, at=trash bin)"
+      ]
+    },
+    {
+      "run_id": "c44bcb1a-6615-40ce-a298-459e989de049",
+      "model": "qwen3b_clips",
+      "case_id": "MAIN-023-L",
+      "repetition": 2,
+      "before_match": false,
+      "after_match": false,
+      "manual_output_corrected": false,
+      "goals_pred": [
+        "go(desk)",
+        "find(apple, kind=object)",
+        "take(apple)",
+        "place(apple, in=trash bin)"
+      ],
+      "goals_ref": [
+        "go(desk)",
+        "find(apple, kind=object)",
+        "take(apple)",
+        "place(apple, at=trash bin)"
+      ]
+    },
+    {
+      "run_id": "92725cea-e6e3-4d0e-aa13-8625933ad42c",
+      "model": "qwen3b_clips",
+      "case_id": "MAIN-023-L",
+      "repetition": 3,
+      "before_match": false,
+      "after_match": false,
+      "manual_output_corrected": false,
+      "goals_pred": [
+        "go(desk)",
+        "find(apple, kind=object)",
+        "take(apple)",
+        "place(apple, in=trash bin)"
+      ],
+      "goals_ref": [
+        "go(desk)",
+        "find(apple, kind=object)",
+        "take(apple)",
+        "place(apple, at=trash bin)"
+      ]
+    },
+    {
+      "run_id": "37b68abf-3b21-4380-9db2-58432f930bd9",
+      "model": "qwen3b_clips",
+      "case_id": "MAIN-023-L",
+      "repetition": 1,
+      "before_match": false,
+      "after_match": false,
+      "manual_output_corrected": false,
+      "goals_pred": [
+        "go(desk)",
+        "find(apple, kind=object)",
+        "take(apple)",
+        "place(apple, in=trash bin)"
+      ],
+      "goals_ref": [
+        "go(desk)",
+        "find(apple, kind=object)",
+        "take(apple)",
+        "place(apple, at=trash bin)"
+      ]
+    },
+    {
+      "run_id": "7197d56e-e44c-4471-a18b-a3107de3b697",
+      "model": "qwen3b_clips",
+      "case_id": "MAIN-024-C",
+      "repetition": 5,
+      "before_match": false,
+      "after_match": false,
+      "manual_output_corrected": false,
+      "goals_pred": null,
+      "goals_ref": [
+        "go(pantry)",
+        "find(banana, kind=object)",
+        "take(banana)",
+        "place(banana, at=trash bin)"
+      ]
+    },
+    {
+      "run_id": "4b3532c1-e022-4734-bc81-eb531bd810ff",
+      "model": "qwen3b_clips",
+      "case_id": "MAIN-024-C",
+      "repetition": 4,
+      "before_match": false,
+      "after_match": false,
+      "manual_output_corrected": false,
+      "goals_pred": null,
+      "goals_ref": [
+        "go(pantry)",
+        "find(banana, kind=object)",
+        "take(banana)",
+        "place(banana, at=trash bin)"
+      ]
+    },
+    {
+      "run_id": "dfac1587-b706-482d-98bc-b2bc020afac1",
+      "model": "qwen3b_clips",
+      "case_id": "COMP-016-C",
+      "repetition": 3,
+      "before_match": false,
+      "after_match": false,
+      "manual_output_corrected": false,
+      "goals_pred": null,
+      "goals_ref": [
+        "go(desk)",
+        "find(apple, kind=object)",
+        "take(apple)",
+        "deliver(apple, to=me)",
+        "go(bookshelf)",
+        "find(toy, kind=object)",
+        "take(toy)",
+        "place(toy, at=trash bin)"
+      ]
+    },
+    {
+      "run_id": "7b2fb9fb-c4a0-4da4-ba5d-027745f16ad3",
+      "model": "qwen3b_clips",
+      "case_id": "COMP-014-C",
+      "repetition": 2,
+      "before_match": false,
+      "after_match": false,
+      "manual_output_corrected": false,
+      "goals_pred": null,
+      "goals_ref": [
+        "go(pantry)",
+        "find(banana, kind=object)",
+        "take(banana)",
+        "place(banana, at=trash bin)",
+        "go(kitchen_table)",
+        "find(bowl, kind=object)",
+        "take(bowl)",
+        "deliver(bowl, to=me)"
+      ]
+    },
+    {
+      "run_id": "69d15f9e-d0b7-40c4-a7d9-5e9b093147c5",
+      "model": "qwen3b_clips",
+      "case_id": "MAIN-023-C",
+      "repetition": 2,
+      "before_match": false,
+      "after_match": false,
+      "manual_output_corrected": false,
+      "goals_pred": null,
+      "goals_ref": [
+        "go(desk)",
+        "find(apple, kind=object)",
+        "take(apple)",
+        "place(apple, at=trash bin)"
+      ]
+    },
+    {
+      "run_id": "24651be0-6789-431c-a5cd-339121a9ed62",
+      "model": "qwen3b_clips",
+      "case_id": "MAIN-024-L",
+      "repetition": 1,
+      "before_match": false,
+      "after_match": false,
+      "manual_output_corrected": false,
+      "goals_pred": [
+        "go(pantry)",
+        "find(banana, kind=object)",
+        "take(banana)",
+        "place(banana, in=trash bin)"
+      ],
+      "goals_ref": [
+        "go(pantry)",
+        "find(banana, kind=object)",
+        "take(banana)",
+        "place(banana, at=trash bin)"
+      ]
+    },
+    {
+      "run_id": "c4d174b4-60dd-42b1-b96c-3f30207f6e3e",
+      "model": "qwen3b_clips",
+      "case_id": "MAIN-024-C",
+      "repetition": 2,
+      "before_match": false,
+      "after_match": false,
+      "manual_output_corrected": false,
+      "goals_pred": null,
+      "goals_ref": [
+        "go(pantry)",
+        "find(banana, kind=object)",
+        "take(banana)",
+        "place(banana, at=trash bin)"
+      ]
+    },
+    {
+      "run_id": "49aaa357-c2cd-4ada-a9f1-a83482d787ed",
+      "model": "qwen3b_clips",
+      "case_id": "MAIN-023-S",
+      "repetition": 2,
+      "before_match": false,
+      "after_match": false,
+      "manual_output_corrected": false,
+      "goals_pred": [
+        "go(desk)",
+        "find(apple, kind=object)",
+        "take(apple)",
+        "place(apple, in=trash bin)"
+      ],
+      "goals_ref": [
+        "go(desk)",
+        "find(apple, kind=object)",
+        "take(apple)",
+        "place(apple, at=trash bin)"
+      ]
+    },
+    {
+      "run_id": "ac016b18-834a-49a6-9bbf-2c8b33e7e1ac",
+      "model": "qwen3b_clips",
+      "case_id": "MAIN-023-C",
+      "repetition": 5,
+      "before_match": false,
+      "after_match": false,
+      "manual_output_corrected": false,
+      "goals_pred": null,
+      "goals_ref": [
+        "go(desk)",
+        "find(apple, kind=object)",
+        "take(apple)",
+        "place(apple, at=trash bin)"
+      ]
+    },
+    {
+      "run_id": "d0205cbe-b608-4735-8170-5d381f500a0a",
+      "model": "qwen3b_clips",
+      "case_id": "COMP-014-C",
+      "repetition": 5,
+      "before_match": false,
+      "after_match": false,
+      "manual_output_corrected": false,
+      "goals_pred": null,
+      "goals_ref": [
+        "go(pantry)",
+        "find(banana, kind=object)",
+        "take(banana)",
+        "place(banana, at=trash bin)",
+        "go(kitchen_table)",
+        "find(bowl, kind=object)",
+        "take(bowl)",
+        "deliver(bowl, to=me)"
+      ]
+    },
+    {
+      "run_id": "2f9543be-5977-4961-921e-5021fe2c81f5",
+      "model": "qwen3b_clips",
+      "case_id": "MAIN-024-C",
+      "repetition": 1,
+      "before_match": false,
+      "after_match": false,
+      "manual_output_corrected": false,
+      "goals_pred": null,
+      "goals_ref": [
+        "go(pantry)",
+        "find(banana, kind=object)",
+        "take(banana)",
+        "place(banana, at=trash bin)"
+      ]
+    },
+    {
+      "run_id": "c8a7b275-3182-4e88-b0eb-b9722e8109ac",
+      "model": "qwen3b_clips",
+      "case_id": "COMP-018-C",
+      "repetition": 4,
+      "before_match": false,
+      "after_match": false,
+      "manual_output_corrected": false,
+      "goals_pred": null,
+      "goals_ref": [
+        "go(desk)",
+        "find(orange, kind=object)",
+        "take(orange)",
+        "place(orange, at=trash bin)",
+        "go(kitchen_table)",
+        "find(cup, kind=object)",
+        "take(cup)",
+        "place(cup, at=trash bin)"
+      ]
+    },
+    {
+      "run_id": "3368578a-ff14-4460-93dc-69dcfb5e43fa",
+      "model": "qwen3b_clips",
+      "case_id": "MAIN-023-C",
+      "repetition": 4,
+      "before_match": false,
+      "after_match": false,
+      "manual_output_corrected": false,
+      "goals_pred": null,
+      "goals_ref": [
+        "go(desk)",
+        "find(apple, kind=object)",
+        "take(apple)",
+        "place(apple, at=trash bin)"
+      ]
+    },
+    {
+      "run_id": "f166483a-44a5-47e6-9929-d3b55e1ba243",
+      "model": "qwen3b_clips",
+      "case_id": "COMP-014-C",
+      "repetition": 4,
+      "before_match": false,
+      "after_match": false,
+      "manual_output_corrected": false,
+      "goals_pred": null,
+      "goals_ref": [
+        "go(pantry)",
+        "find(banana, kind=object)",
+        "take(banana)",
+        "place(banana, at=trash bin)",
+        "go(kitchen_table)",
+        "find(bowl, kind=object)",
+        "take(bowl)",
+        "deliver(bowl, to=me)"
+      ]
+    },
+    {
+      "run_id": "17e1ff6f-f05f-45f9-b75b-7c6e516f69aa",
+      "model": "qwen3b_clips",
+      "case_id": "COMP-014-C",
+      "repetition": 1,
+      "before_match": false,
+      "after_match": false,
+      "manual_output_corrected": false,
+      "goals_pred": null,
+      "goals_ref": [
+        "go(pantry)",
+        "find(banana, kind=object)",
+        "take(banana)",
+        "place(banana, at=trash bin)",
+        "go(kitchen_table)",
+        "find(bowl, kind=object)",
+        "take(bowl)",
+        "deliver(bowl, to=me)"
+      ]
+    },
+    {
+      "run_id": "f25e1498-f5f5-4a44-a0ae-d84ae8c061e5",
+      "model": "qwen3b_clips",
+      "case_id": "COMP-014-C",
+      "repetition": 3,
+      "before_match": false,
+      "after_match": false,
+      "manual_output_corrected": false,
+      "goals_pred": null,
+      "goals_ref": [
+        "go(pantry)",
+        "find(banana, kind=object)",
+        "take(banana)",
+        "place(banana, at=trash bin)",
+        "go(kitchen_table)",
+        "find(bowl, kind=object)",
+        "take(bowl)",
+        "deliver(bowl, to=me)"
+      ]
+    },
+    {
+      "run_id": "64536d81-2dd1-4484-8801-8f970975f6fa",
+      "model": "qwen3b_clips",
+      "case_id": "MAIN-024-L",
+      "repetition": 4,
+      "before_match": false,
+      "after_match": false,
+      "manual_output_corrected": false,
+      "goals_pred": [
+        "go(pantry)",
+        "find(banana, kind=object)",
+        "take(banana)",
+        "place(banana, in=trash bin)"
+      ],
+      "goals_ref": [
+        "go(pantry)",
+        "find(banana, kind=object)",
+        "take(banana)",
+        "place(banana, at=trash bin)"
+      ]
+    },
+    {
+      "run_id": "afb0fad7-ca8e-4936-9780-17670db234ad",
+      "model": "qwen3b_clips",
+      "case_id": "COMP-016-C",
+      "repetition": 1,
+      "before_match": false,
+      "after_match": false,
+      "manual_output_corrected": false,
+      "goals_pred": null,
+      "goals_ref": [
+        "go(desk)",
+        "find(apple, kind=object)",
+        "take(apple)",
+        "deliver(apple, to=me)",
+        "go(bookshelf)",
+        "find(toy, kind=object)",
+        "take(toy)",
+        "place(toy, at=trash bin)"
+      ]
+    },
+    {
+      "run_id": "0b416db0-8df6-43ea-8b34-ec1eecf3ed9c",
+      "model": "qwen3b_clips",
+      "case_id": "MAIN-024-S",
+      "repetition": 2,
+      "before_match": false,
+      "after_match": false,
+      "manual_output_corrected": false,
+      "goals_pred": null,
+      "goals_ref": [
+        "go(pantry)",
+        "find(banana, kind=object)",
+        "take(banana)",
+        "place(banana, at=trash bin)"
+      ]
+    },
+    {
+      "run_id": "696a0a34-e35e-4fa6-9462-5c4346817199",
+      "model": "qwen3b_clips",
+      "case_id": "MAIN-023-L",
+      "repetition": 4,
+      "before_match": false,
+      "after_match": false,
+      "manual_output_corrected": false,
+      "goals_pred": [
+        "go(desk)",
+        "find(apple, kind=object)",
+        "take(apple)",
+        "place(apple, in=trash bin)"
+      ],
+      "goals_ref": [
+        "go(desk)",
+        "find(apple, kind=object)",
+        "take(apple)",
+        "place(apple, at=trash bin)"
+      ]
+    },
+    {
+      "run_id": "666e7c57-6a2e-4c63-aff6-5e5f47f3eb1b",
+      "model": "qwen3b_clips",
+      "case_id": "MAIN-023-L",
+      "repetition": 5,
+      "before_match": false,
+      "after_match": false,
+      "manual_output_corrected": false,
+      "goals_pred": [
+        "go(desk)",
+        "find(apple, kind=object)",
+        "take(apple)",
+        "place(apple, in=trash bin)"
+      ],
+      "goals_ref": [
+        "go(desk)",
+        "find(apple, kind=object)",
+        "take(apple)",
+        "place(apple, at=trash bin)"
+      ]
+    },
+    {
+      "run_id": "683fad8a-792b-429e-ad1c-f2dbcc2d7689",
+      "model": "qwen3b_clips",
+      "case_id": "MAIN-023-C",
+      "repetition": 3,
+      "before_match": false,
+      "after_match": false,
+      "manual_output_corrected": false,
+      "goals_pred": null,
+      "goals_ref": [
+        "go(desk)",
+        "find(apple, kind=object)",
+        "take(apple)",
+        "place(apple, at=trash bin)"
+      ]
+    },
+    {
+      "run_id": "0a38552f-2a15-4bda-8e8a-769de0ab38bc",
+      "model": "qwen3b_clips",
+      "case_id": "MAIN-023-S",
+      "repetition": 3,
+      "before_match": false,
+      "after_match": false,
+      "manual_output_corrected": false,
+      "goals_pred": [
+        "go(desk)",
+        "find(apple, kind=object)",
+        "take(apple)",
+        "place(apple, in=trash bin)"
+      ],
+      "goals_ref": [
+        "go(desk)",
+        "find(apple, kind=object)",
+        "take(apple)",
+        "place(apple, at=trash bin)"
+      ]
+    },
+    {
+      "run_id": "7d7ae026-4cda-45ec-934a-62393ec0c919",
+      "model": "qwen3b_clips",
+      "case_id": "COMP-018-C",
+      "repetition": 1,
+      "before_match": false,
+      "after_match": false,
+      "manual_output_corrected": false,
+      "goals_pred": null,
+      "goals_ref": [
+        "go(desk)",
+        "find(orange, kind=object)",
+        "take(orange)",
+        "place(orange, at=trash bin)",
+        "go(kitchen_table)",
+        "find(cup, kind=object)",
+        "take(cup)",
+        "place(cup, at=trash bin)"
+      ]
+    },
+    {
+      "run_id": "efbcfa65-b23b-4dee-98d7-3a767176d59e",
+      "model": "qwen3b_clips",
+      "case_id": "MAIN-024-L",
+      "repetition": 3,
+      "before_match": false,
+      "after_match": false,
+      "manual_output_corrected": false,
+      "goals_pred": [
+        "go(pantry)",
+        "find(banana, kind=object)",
+        "take(banana)",
+        "place(banana, in=trash bin)"
+      ],
+      "goals_ref": [
+        "go(pantry)",
+        "find(banana, kind=object)",
+        "take(banana)",
+        "place(banana, at=trash bin)"
+      ]
+    },
+    {
+      "run_id": "812262e5-5a6f-42ab-bbad-7390825e8d93",
+      "model": "qwen7b_clips",
+      "case_id": "MAIN-024-L",
+      "repetition": 5,
+      "before_match": false,
+      "after_match": false,
+      "manual_output_corrected": false,
+      "goals_pred": [
+        "go(pantry)",
+        "find(banana, kind=object)",
+        "take(banana)",
+        "place(banana, in=trash bin)"
+      ],
+      "goals_ref": [
+        "go(pantry)",
+        "find(banana, kind=object)",
+        "take(banana)",
+        "place(banana, at=trash bin)"
+      ]
+    },
+    {
+      "run_id": "4aa6b725-565e-499b-8db1-488f654f7fd0",
+      "model": "qwen7b_clips",
+      "case_id": "COMP-018-C",
+      "repetition": 5,
+      "before_match": false,
+      "after_match": true,
+      "manual_output_corrected": false,
+      "goals_pred": [
+        "go(desk)",
+        "find(orange, kind=object)",
+        "take(orange)",
+        "place(orange, at=trash bin)",
+        "go(kitchen table)",
+        "find(cup, kind=object)",
+        "take(cup)",
+        "place(cup, at=trash bin)"
+      ],
+      "goals_ref": [
+        "go(desk)",
+        "find(orange, kind=object)",
+        "take(orange)",
+        "place(orange, at=trash bin)",
+        "go(kitchen_table)",
+        "find(cup, kind=object)",
+        "take(cup)",
+        "place(cup, at=trash bin)"
+      ]
+    },
+    {
+      "run_id": "f92dc923-c8f4-440e-b345-108b67d12688",
+      "model": "qwen7b_clips",
+      "case_id": "MAIN-024-S",
+      "repetition": 4,
+      "before_match": false,
+      "after_match": true,
+      "manual_output_corrected": false,
+      "goals_pred": [
+        "go(pantry)",
+        "find(banana, kind=object)",
+        "take(banana)",
+        "place(banana, at=trash bin)"
+      ],
+      "goals_ref": [
+        "go(pantry)",
+        "find(banana, kind=object)",
+        "take(banana)",
+        "place(banana, at=trash bin)"
+      ]
+    },
+    {
+      "run_id": "f7d05e72-6f81-44f2-85b5-6c9ae5ce6611",
+      "model": "qwen7b_clips",
+      "case_id": "MAIN-024-S",
+      "repetition": 5,
+      "before_match": false,
+      "after_match": true,
+      "manual_output_corrected": false,
+      "goals_pred": [
+        "go(pantry)",
+        "find(banana, kind=object)",
+        "take(banana)",
+        "place(banana, at=trash bin)"
+      ],
+      "goals_ref": [
+        "go(pantry)",
+        "find(banana, kind=object)",
+        "take(banana)",
+        "place(banana, at=trash bin)"
+      ]
+    },
+    {
+      "run_id": "f698352a-d694-4a01-921c-66882467b8ba",
+      "model": "qwen7b_clips",
+      "case_id": "MAIN-024-S",
+      "repetition": 1,
+      "before_match": false,
+      "after_match": true,
+      "manual_output_corrected": false,
+      "goals_pred": [
+        "go(pantry)",
+        "find(banana, kind=object)",
+        "take(banana)",
+        "place(banana, at=trash bin)"
+      ],
+      "goals_ref": [
+        "go(pantry)",
+        "find(banana, kind=object)",
+        "take(banana)",
+        "place(banana, at=trash bin)"
+      ]
+    },
+    {
+      "run_id": "41ee6698-2468-406d-89ef-b301032e6096",
+      "model": "qwen7b_clips",
+      "case_id": "COMP-016-C",
+      "repetition": 5,
+      "before_match": false,
+      "after_match": false,
+      "manual_output_corrected": false,
+      "goals_pred": [
+        "go(desk)",
+        "find(apple, kind=object)",
+        "take(apple)",
+        "deliver(apple, to=me)",
+        "go(bookshelf)",
+        "find(toy, kind=object)",
+        "take(toy)",
+        "place(toy, in=trash bin)"
+      ],
+      "goals_ref": [
+        "go(desk)",
+        "find(apple, kind=object)",
+        "take(apple)",
+        "deliver(apple, to=me)",
+        "go(bookshelf)",
+        "find(toy, kind=object)",
+        "take(toy)",
+        "place(toy, at=trash bin)"
+      ]
+    },
+    {
+      "run_id": "eff779b3-1882-4c85-8e74-942771fd350a",
+      "model": "qwen7b_clips",
+      "case_id": "MAIN-024-C",
+      "repetition": 3,
+      "before_match": false,
+      "after_match": true,
+      "manual_output_corrected": false,
+      "goals_pred": [
+        "go(pantry)",
+        "find(banana, kind=object)",
+        "take(banana)",
+        "place(banana, at=trash bin)"
+      ],
+      "goals_ref": [
+        "go(pantry)",
+        "find(banana, kind=object)",
+        "take(banana)",
+        "place(banana, at=trash bin)"
+      ]
+    },
+    {
+      "run_id": "aa4e7973-fefb-4666-913f-32d49c34b1a9",
+      "model": "qwen7b_clips",
+      "case_id": "MAIN-023-S",
+      "repetition": 1,
+      "before_match": false,
+      "after_match": true,
+      "manual_output_corrected": false,
+      "goals_pred": [
+        "go(desk)",
+        "find(apple, kind=object)",
+        "take(apple)",
+        "place(apple, at=trash bin)"
+      ],
+      "goals_ref": [
+        "go(desk)",
+        "find(apple, kind=object)",
+        "take(apple)",
+        "place(apple, at=trash bin)"
+      ]
+    },
+    {
+      "run_id": "b8367d68-7504-4858-b43d-b52c1d2c1f86",
+      "model": "qwen7b_clips",
+      "case_id": "MAIN-023-S",
+      "repetition": 4,
+      "before_match": false,
+      "after_match": true,
+      "manual_output_corrected": false,
+      "goals_pred": [
+        "go(desk)",
+        "find(apple, kind=object)",
+        "take(apple)",
+        "place(apple, at=trash bin)"
+      ],
+      "goals_ref": [
+        "go(desk)",
+        "find(apple, kind=object)",
+        "take(apple)",
+        "place(apple, at=trash bin)"
+      ]
+    },
+    {
+      "run_id": "136fe834-6fb8-4913-823b-d55e01ca4be2",
+      "model": "qwen7b_clips",
+      "case_id": "MAIN-024-L",
+      "repetition": 2,
+      "before_match": false,
+      "after_match": false,
+      "manual_output_corrected": false,
+      "goals_pred": [
+        "go(pantry)",
+        "find(banana, kind=object)",
+        "take(banana)",
+        "place(banana, in=trash bin)"
+      ],
+      "goals_ref": [
+        "go(pantry)",
+        "find(banana, kind=object)",
+        "take(banana)",
+        "place(banana, at=trash bin)"
+      ]
+    },
+    {
+      "run_id": "7e54ef80-4383-4ccf-9bfc-5eac94751be7",
+      "model": "qwen7b_clips",
+      "case_id": "COMP-016-C",
+      "repetition": 2,
+      "before_match": false,
+      "after_match": false,
+      "manual_output_corrected": false,
+      "goals_pred": [
+        "go(desk)",
+        "find(apple, kind=object)",
+        "take(apple)",
+        "deliver(apple, to=me)",
+        "go(bookshelf)",
+        "find(toy, kind=object)",
+        "take(toy)",
+        "place(toy, in=trash bin)"
+      ],
+      "goals_ref": [
+        "go(desk)",
+        "find(apple, kind=object)",
+        "take(apple)",
+        "deliver(apple, to=me)",
+        "go(bookshelf)",
+        "find(toy, kind=object)",
+        "take(toy)",
+        "place(toy, at=trash bin)"
+      ]
+    },
+    {
+      "run_id": "42964c88-24e8-4ecb-b48b-882dc9140f03",
+      "model": "qwen7b_clips",
+      "case_id": "MAIN-024-S",
+      "repetition": 3,
+      "before_match": false,
+      "after_match": true,
+      "manual_output_corrected": false,
+      "goals_pred": [
+        "go(pantry)",
+        "find(banana, kind=object)",
+        "take(banana)",
+        "place(banana, at=trash bin)"
+      ],
+      "goals_ref": [
+        "go(pantry)",
+        "find(banana, kind=object)",
+        "take(banana)",
+        "place(banana, at=trash bin)"
+      ]
+    },
+    {
+      "run_id": "40ebd3dd-20ac-47a1-80f0-025472930017",
+      "model": "qwen7b_clips",
+      "case_id": "COMP-018-C",
+      "repetition": 2,
+      "before_match": false,
+      "after_match": true,
+      "manual_output_corrected": false,
+      "goals_pred": [
+        "go(desk)",
+        "find(orange, kind=object)",
+        "take(orange)",
+        "place(orange, at=trash bin)",
+        "go(kitchen table)",
+        "find(cup, kind=object)",
+        "take(cup)",
+        "place(cup, at=trash bin)"
+      ],
+      "goals_ref": [
+        "go(desk)",
+        "find(orange, kind=object)",
+        "take(orange)",
+        "place(orange, at=trash bin)",
+        "go(kitchen_table)",
+        "find(cup, kind=object)",
+        "take(cup)",
+        "place(cup, at=trash bin)"
+      ]
+    },
+    {
+      "run_id": "13d8c88c-e9d0-4e39-a8bf-41a66ac5760d",
+      "model": "qwen7b_clips",
+      "case_id": "MAIN-023-C",
+      "repetition": 1,
+      "before_match": false,
+      "after_match": true,
+      "manual_output_corrected": false,
+      "goals_pred": [
+        "go(desk)",
+        "find(apple, kind=object)",
+        "take(apple)",
+        "place(apple, at=trash bin)"
+      ],
+      "goals_ref": [
+        "go(desk)",
+        "find(apple, kind=object)",
+        "take(apple)",
+        "place(apple, at=trash bin)"
+      ]
+    },
+    {
+      "run_id": "36a6c20c-3538-482c-ae22-5e200fe66240",
+      "model": "qwen7b_clips",
+      "case_id": "COMP-016-C",
+      "repetition": 4,
+      "before_match": false,
+      "after_match": false,
+      "manual_output_corrected": false,
+      "goals_pred": [
+        "go(desk)",
+        "find(apple, kind=object)",
+        "take(apple)",
+        "deliver(apple, to=me)",
+        "go(bookshelf)",
+        "find(toy, kind=object)",
+        "take(toy)",
+        "place(toy, in=trash bin)"
+      ],
+      "goals_ref": [
+        "go(desk)",
+        "find(apple, kind=object)",
+        "take(apple)",
+        "deliver(apple, to=me)",
+        "go(bookshelf)",
+        "find(toy, kind=object)",
+        "take(toy)",
+        "place(toy, at=trash bin)"
+      ]
+    },
+    {
+      "run_id": "cab72c95-5b1a-4db5-937c-4ad60103ec0a",
+      "model": "qwen7b_clips",
+      "case_id": "MAIN-023-S",
+      "repetition": 5,
+      "before_match": false,
+      "after_match": true,
+      "manual_output_corrected": false,
+      "goals_pred": [
+        "go(desk)",
+        "find(apple, kind=object)",
+        "take(apple)",
+        "place(apple, at=trash bin)"
+      ],
+      "goals_ref": [
+        "go(desk)",
+        "find(apple, kind=object)",
+        "take(apple)",
+        "place(apple, at=trash bin)"
+      ]
+    },
+    {
+      "run_id": "84bb187b-1d9b-4968-a26e-372956bd25c4",
+      "model": "qwen7b_clips",
+      "case_id": "COMP-018-C",
+      "repetition": 3,
+      "before_match": false,
+      "after_match": true,
+      "manual_output_corrected": false,
+      "goals_pred": [
+        "go(desk)",
+        "find(orange, kind=object)",
+        "take(orange)",
+        "place(orange, at=trash bin)",
+        "go(kitchen table)",
+        "find(cup, kind=object)",
+        "take(cup)",
+        "place(cup, at=trash bin)"
+      ],
+      "goals_ref": [
+        "go(desk)",
+        "find(orange, kind=object)",
+        "take(orange)",
+        "place(orange, at=trash bin)",
+        "go(kitchen_table)",
+        "find(cup, kind=object)",
+        "take(cup)",
+        "place(cup, at=trash bin)"
+      ]
+    },
+    {
+      "run_id": "8ec67925-910e-41df-bcb6-2468cf308139",
+      "model": "qwen7b_clips",
+      "case_id": "MAIN-023-L",
+      "repetition": 2,
+      "before_match": false,
+      "after_match": false,
+      "manual_output_corrected": false,
+      "goals_pred": [
+        "go(desk)",
+        "find(apple, kind=object)",
+        "take(apple)",
+        "place(apple, in=trash bin)"
+      ],
+      "goals_ref": [
+        "go(desk)",
+        "find(apple, kind=object)",
+        "take(apple)",
+        "place(apple, at=trash bin)"
+      ]
+    },
+    {
+      "run_id": "244180bd-e5a3-446b-b8c5-15fa2b043883",
+      "model": "qwen7b_clips",
+      "case_id": "MAIN-023-L",
+      "repetition": 3,
+      "before_match": false,
+      "after_match": false,
+      "manual_output_corrected": false,
+      "goals_pred": [
+        "go(desk)",
+        "find(apple, kind=object)",
+        "take(apple)",
+        "place(apple, in=trash bin)"
+      ],
+      "goals_ref": [
+        "go(desk)",
+        "find(apple, kind=object)",
+        "take(apple)",
+        "place(apple, at=trash bin)"
+      ]
+    },
+    {
+      "run_id": "2c1abcca-ca41-443b-9481-38ec1238bdff",
+      "model": "qwen7b_clips",
+      "case_id": "MAIN-023-L",
+      "repetition": 1,
+      "before_match": false,
+      "after_match": false,
+      "manual_output_corrected": false,
+      "goals_pred": [
+        "go(desk)",
+        "find(apple, kind=object)",
+        "take(apple)",
+        "place(apple, in=trash bin)"
+      ],
+      "goals_ref": [
+        "go(desk)",
+        "find(apple, kind=object)",
+        "take(apple)",
+        "place(apple, at=trash bin)"
+      ]
+    },
+    {
+      "run_id": "57759da8-a0c0-42d6-ac34-e407acfabb17",
+      "model": "qwen7b_clips",
+      "case_id": "MAIN-024-C",
+      "repetition": 5,
+      "before_match": false,
+      "after_match": true,
+      "manual_output_corrected": false,
+      "goals_pred": [
+        "go(pantry)",
+        "find(banana, kind=object)",
+        "take(banana)",
+        "place(banana, at=trash bin)"
+      ],
+      "goals_ref": [
+        "go(pantry)",
+        "find(banana, kind=object)",
+        "take(banana)",
+        "place(banana, at=trash bin)"
+      ]
+    },
+    {
+      "run_id": "bd710578-228f-4176-bee9-27b121b7e9ea",
+      "model": "qwen7b_clips",
+      "case_id": "MAIN-024-C",
+      "repetition": 4,
+      "before_match": false,
+      "after_match": true,
+      "manual_output_corrected": false,
+      "goals_pred": [
+        "go(pantry)",
+        "find(banana, kind=object)",
+        "take(banana)",
+        "place(banana, at=trash bin)"
+      ],
+      "goals_ref": [
+        "go(pantry)",
+        "find(banana, kind=object)",
+        "take(banana)",
+        "place(banana, at=trash bin)"
+      ]
+    },
+    {
+      "run_id": "054b2f6a-36ed-4b72-bf2d-324b002f015e",
+      "model": "qwen7b_clips",
+      "case_id": "COMP-016-C",
+      "repetition": 3,
+      "before_match": false,
+      "after_match": false,
+      "manual_output_corrected": false,
+      "goals_pred": [
+        "go(desk)",
+        "find(apple, kind=object)",
+        "take(apple)",
+        "deliver(apple, to=me)",
+        "go(bookshelf)",
+        "find(toy, kind=object)",
+        "take(toy)",
+        "place(toy, in=trash bin)"
+      ],
+      "goals_ref": [
+        "go(desk)",
+        "find(apple, kind=object)",
+        "take(apple)",
+        "deliver(apple, to=me)",
+        "go(bookshelf)",
+        "find(toy, kind=object)",
+        "take(toy)",
+        "place(toy, at=trash bin)"
+      ]
+    },
+    {
+      "run_id": "475b1341-4542-48dd-af5e-5db7d023d618",
+      "model": "qwen7b_clips",
+      "case_id": "COMP-014-C",
+      "repetition": 2,
+      "before_match": false,
+      "after_match": true,
+      "manual_output_corrected": false,
+      "goals_pred": [
+        "go(pantry)",
+        "find(banana, kind=object)",
+        "take(banana)",
+        "place(banana, at=trash bin)",
+        "go(kitchen table)",
+        "find(bowl, kind=object)",
+        "take(bowl)",
+        "deliver(bowl, to=me)"
+      ],
+      "goals_ref": [
+        "go(pantry)",
+        "find(banana, kind=object)",
+        "take(banana)",
+        "place(banana, at=trash bin)",
+        "go(kitchen_table)",
+        "find(bowl, kind=object)",
+        "take(bowl)",
+        "deliver(bowl, to=me)"
+      ]
+    },
+    {
+      "run_id": "3ed8e061-a9e7-4c8c-ab59-5094eeb6872d",
+      "model": "qwen7b_clips",
+      "case_id": "MAIN-023-C",
+      "repetition": 2,
+      "before_match": false,
+      "after_match": true,
+      "manual_output_corrected": false,
+      "goals_pred": [
+        "go(desk)",
+        "find(apple, kind=object)",
+        "take(apple)",
+        "place(apple, at=trash bin)"
+      ],
+      "goals_ref": [
+        "go(desk)",
+        "find(apple, kind=object)",
+        "take(apple)",
+        "place(apple, at=trash bin)"
+      ]
+    },
+    {
+      "run_id": "59127386-3861-4800-8772-89fc0d5f9086",
+      "model": "qwen7b_clips",
+      "case_id": "MAIN-024-L",
+      "repetition": 1,
+      "before_match": false,
+      "after_match": false,
+      "manual_output_corrected": false,
+      "goals_pred": [
+        "go(pantry)",
+        "find(banana, kind=object)",
+        "take(banana)",
+        "place(banana, in=trash bin)"
+      ],
+      "goals_ref": [
+        "go(pantry)",
+        "find(banana, kind=object)",
+        "take(banana)",
+        "place(banana, at=trash bin)"
+      ]
+    },
+    {
+      "run_id": "3786118c-85d5-4bca-bacc-a1e14e141f64",
+      "model": "qwen7b_clips",
+      "case_id": "MAIN-024-C",
+      "repetition": 2,
+      "before_match": false,
+      "after_match": true,
+      "manual_output_corrected": false,
+      "goals_pred": [
+        "go(pantry)",
+        "find(banana, kind=object)",
+        "take(banana)",
+        "place(banana, at=trash bin)"
+      ],
+      "goals_ref": [
+        "go(pantry)",
+        "find(banana, kind=object)",
+        "take(banana)",
+        "place(banana, at=trash bin)"
+      ]
+    },
+    {
+      "run_id": "e4ae8d95-d008-4b69-94c9-b7d676593a66",
+      "model": "qwen7b_clips",
+      "case_id": "MAIN-023-S",
+      "repetition": 2,
+      "before_match": false,
+      "after_match": true,
+      "manual_output_corrected": false,
+      "goals_pred": [
+        "go(desk)",
+        "find(apple, kind=object)",
+        "take(apple)",
+        "place(apple, at=trash bin)"
+      ],
+      "goals_ref": [
+        "go(desk)",
+        "find(apple, kind=object)",
+        "take(apple)",
+        "place(apple, at=trash bin)"
+      ]
+    },
+    {
+      "run_id": "1ea33335-d912-4b62-a2e9-2ae972911a59",
+      "model": "qwen7b_clips",
+      "case_id": "MAIN-023-C",
+      "repetition": 5,
+      "before_match": false,
+      "after_match": true,
+      "manual_output_corrected": false,
+      "goals_pred": [
+        "go(desk)",
+        "find(apple, kind=object)",
+        "take(apple)",
+        "place(apple, at=trash bin)"
+      ],
+      "goals_ref": [
+        "go(desk)",
+        "find(apple, kind=object)",
+        "take(apple)",
+        "place(apple, at=trash bin)"
+      ]
+    },
+    {
+      "run_id": "9debc228-5a26-421a-82a1-4cd955bf72ae",
+      "model": "qwen7b_clips",
+      "case_id": "COMP-014-C",
+      "repetition": 5,
+      "before_match": false,
+      "after_match": true,
+      "manual_output_corrected": false,
+      "goals_pred": [
+        "go(pantry)",
+        "find(banana, kind=object)",
+        "take(banana)",
+        "place(banana, at=trash bin)",
+        "go(kitchen table)",
+        "find(bowl, kind=object)",
+        "take(bowl)",
+        "deliver(bowl, to=me)"
+      ],
+      "goals_ref": [
+        "go(pantry)",
+        "find(banana, kind=object)",
+        "take(banana)",
+        "place(banana, at=trash bin)",
+        "go(kitchen_table)",
+        "find(bowl, kind=object)",
+        "take(bowl)",
+        "deliver(bowl, to=me)"
+      ]
+    },
+    {
+      "run_id": "bf5bbf53-50c9-44ac-be69-f0491cfb756a",
+      "model": "qwen7b_clips",
+      "case_id": "MAIN-024-C",
+      "repetition": 1,
+      "before_match": false,
+      "after_match": true,
+      "manual_output_corrected": false,
+      "goals_pred": [
+        "go(pantry)",
+        "find(banana, kind=object)",
+        "take(banana)",
+        "place(banana, at=trash bin)"
+      ],
+      "goals_ref": [
+        "go(pantry)",
+        "find(banana, kind=object)",
+        "take(banana)",
+        "place(banana, at=trash bin)"
+      ]
+    },
+    {
+      "run_id": "eaed1faa-a6d3-453b-9ffa-45563951121e",
+      "model": "qwen7b_clips",
+      "case_id": "COMP-018-C",
+      "repetition": 4,
+      "before_match": false,
+      "after_match": true,
+      "manual_output_corrected": false,
+      "goals_pred": [
+        "go(desk)",
+        "find(orange, kind=object)",
+        "take(orange)",
+        "place(orange, at=trash bin)",
+        "go(kitchen table)",
+        "find(cup, kind=object)",
+        "take(cup)",
+        "place(cup, at=trash bin)"
+      ],
+      "goals_ref": [
+        "go(desk)",
+        "find(orange, kind=object)",
+        "take(orange)",
+        "place(orange, at=trash bin)",
+        "go(kitchen_table)",
+        "find(cup, kind=object)",
+        "take(cup)",
+        "place(cup, at=trash bin)"
+      ]
+    },
+    {
+      "run_id": "f8d84716-a765-427c-b77b-90cecc7cc810",
+      "model": "qwen7b_clips",
+      "case_id": "MAIN-023-C",
+      "repetition": 4,
+      "before_match": false,
+      "after_match": true,
+      "manual_output_corrected": false,
+      "goals_pred": [
+        "go(desk)",
+        "find(apple, kind=object)",
+        "take(apple)",
+        "place(apple, at=trash bin)"
+      ],
+      "goals_ref": [
+        "go(desk)",
+        "find(apple, kind=object)",
+        "take(apple)",
+        "place(apple, at=trash bin)"
+      ]
+    },
+    {
+      "run_id": "04169353-b49f-4589-ab8e-b4fbfc6686f1",
+      "model": "qwen7b_clips",
+      "case_id": "COMP-014-C",
+      "repetition": 4,
+      "before_match": false,
+      "after_match": true,
+      "manual_output_corrected": false,
+      "goals_pred": [
+        "go(pantry)",
+        "find(banana, kind=object)",
+        "take(banana)",
+        "place(banana, at=trash bin)",
+        "go(kitchen table)",
+        "find(bowl, kind=object)",
+        "take(bowl)",
+        "deliver(bowl, to=me)"
+      ],
+      "goals_ref": [
+        "go(pantry)",
+        "find(banana, kind=object)",
+        "take(banana)",
+        "place(banana, at=trash bin)",
+        "go(kitchen_table)",
+        "find(bowl, kind=object)",
+        "take(bowl)",
+        "deliver(bowl, to=me)"
+      ]
+    },
+    {
+      "run_id": "1da1bc70-9f18-4443-a782-e612e9fde0a6",
+      "model": "qwen7b_clips",
+      "case_id": "COMP-014-C",
+      "repetition": 1,
+      "before_match": false,
+      "after_match": true,
+      "manual_output_corrected": false,
+      "goals_pred": [
+        "go(pantry)",
+        "find(banana, kind=object)",
+        "take(banana)",
+        "place(banana, at=trash bin)",
+        "go(kitchen table)",
+        "find(bowl, kind=object)",
+        "take(bowl)",
+        "deliver(bowl, to=me)"
+      ],
+      "goals_ref": [
+        "go(pantry)",
+        "find(banana, kind=object)",
+        "take(banana)",
+        "place(banana, at=trash bin)",
+        "go(kitchen_table)",
+        "find(bowl, kind=object)",
+        "take(bowl)",
+        "deliver(bowl, to=me)"
+      ]
+    },
+    {
+      "run_id": "175944b2-68aa-4677-94aa-15b17c9f0523",
+      "model": "qwen7b_clips",
+      "case_id": "COMP-014-C",
+      "repetition": 3,
+      "before_match": false,
+      "after_match": true,
+      "manual_output_corrected": false,
+      "goals_pred": [
+        "go(pantry)",
+        "find(banana, kind=object)",
+        "take(banana)",
+        "place(banana, at=trash bin)",
+        "go(kitchen table)",
+        "find(bowl, kind=object)",
+        "take(bowl)",
+        "deliver(bowl, to=me)"
+      ],
+      "goals_ref": [
+        "go(pantry)",
+        "find(banana, kind=object)",
+        "take(banana)",
+        "place(banana, at=trash bin)",
+        "go(kitchen_table)",
+        "find(bowl, kind=object)",
+        "take(bowl)",
+        "deliver(bowl, to=me)"
+      ]
+    },
+    {
+      "run_id": "c42f17e6-a242-4c4a-afb5-a464fcbf2cc7",
+      "model": "qwen7b_clips",
+      "case_id": "MAIN-024-L",
+      "repetition": 4,
+      "before_match": false,
+      "after_match": false,
+      "manual_output_corrected": false,
+      "goals_pred": [
+        "go(pantry)",
+        "find(banana, kind=object)",
+        "take(banana)",
+        "place(banana, in=trash bin)"
+      ],
+      "goals_ref": [
+        "go(pantry)",
+        "find(banana, kind=object)",
+        "take(banana)",
+        "place(banana, at=trash bin)"
+      ]
+    },
+    {
+      "run_id": "5aa74570-72e8-49ab-9b58-9af4daf8816a",
+      "model": "qwen7b_clips",
+      "case_id": "COMP-016-C",
+      "repetition": 1,
+      "before_match": false,
+      "after_match": false,
+      "manual_output_corrected": false,
+      "goals_pred": [
+        "go(desk)",
+        "find(apple, kind=object)",
+        "take(apple)",
+        "deliver(apple, to=me)",
+        "go(bookshelf)",
+        "find(toy, kind=object)",
+        "take(toy)",
+        "place(toy, in=trash bin)"
+      ],
+      "goals_ref": [
+        "go(desk)",
+        "find(apple, kind=object)",
+        "take(apple)",
+        "deliver(apple, to=me)",
+        "go(bookshelf)",
+        "find(toy, kind=object)",
+        "take(toy)",
+        "place(toy, at=trash bin)"
+      ]
+    },
+    {
+      "run_id": "56070cae-7184-47f8-aa88-aeab2ca1656d",
+      "model": "qwen7b_clips",
+      "case_id": "MAIN-024-S",
+      "repetition": 2,
+      "before_match": false,
+      "after_match": true,
+      "manual_output_corrected": false,
+      "goals_pred": [
+        "go(pantry)",
+        "find(banana, kind=object)",
+        "take(banana)",
+        "place(banana, at=trash bin)"
+      ],
+      "goals_ref": [
+        "go(pantry)",
+        "find(banana, kind=object)",
+        "take(banana)",
+        "place(banana, at=trash bin)"
+      ]
+    },
+    {
+      "run_id": "013ab862-60df-4805-9d47-620eb0d667fd",
+      "model": "qwen7b_clips",
+      "case_id": "MAIN-023-L",
+      "repetition": 4,
+      "before_match": false,
+      "after_match": false,
+      "manual_output_corrected": false,
+      "goals_pred": [
+        "go(desk)",
+        "find(apple, kind=object)",
+        "take(apple)",
+        "place(apple, in=trash bin)"
+      ],
+      "goals_ref": [
+        "go(desk)",
+        "find(apple, kind=object)",
+        "take(apple)",
+        "place(apple, at=trash bin)"
+      ]
+    },
+    {
+      "run_id": "668a75e0-e644-43e2-a7f9-858b1bd2a412",
+      "model": "qwen7b_clips",
+      "case_id": "MAIN-023-L",
+      "repetition": 5,
+      "before_match": false,
+      "after_match": false,
+      "manual_output_corrected": false,
+      "goals_pred": [
+        "go(desk)",
+        "find(apple, kind=object)",
+        "take(apple)",
+        "place(apple, in=trash bin)"
+      ],
+      "goals_ref": [
+        "go(desk)",
+        "find(apple, kind=object)",
+        "take(apple)",
+        "place(apple, at=trash bin)"
+      ]
+    },
+    {
+      "run_id": "7c24b4cb-8152-4165-a765-c19c3d4e041d",
+      "model": "qwen7b_clips",
+      "case_id": "MAIN-023-C",
+      "repetition": 3,
+      "before_match": false,
+      "after_match": true,
+      "manual_output_corrected": false,
+      "goals_pred": [
+        "go(desk)",
+        "find(apple, kind=object)",
+        "take(apple)",
+        "place(apple, at=trash bin)"
+      ],
+      "goals_ref": [
+        "go(desk)",
+        "find(apple, kind=object)",
+        "take(apple)",
+        "place(apple, at=trash bin)"
+      ]
+    },
+    {
+      "run_id": "f79227e2-8e9e-4c52-bbfe-cea4e7d83693",
+      "model": "qwen7b_clips",
+      "case_id": "MAIN-023-S",
+      "repetition": 3,
+      "before_match": false,
+      "after_match": true,
+      "manual_output_corrected": false,
+      "goals_pred": [
+        "go(desk)",
+        "find(apple, kind=object)",
+        "take(apple)",
+        "place(apple, at=trash bin)"
+      ],
+      "goals_ref": [
+        "go(desk)",
+        "find(apple, kind=object)",
+        "take(apple)",
+        "place(apple, at=trash bin)"
+      ]
+    },
+    {
+      "run_id": "2999a462-61a5-4087-a6b6-2e25c83cbded",
+      "model": "qwen7b_clips",
+      "case_id": "COMP-018-C",
+      "repetition": 1,
+      "before_match": false,
+      "after_match": true,
+      "manual_output_corrected": false,
+      "goals_pred": [
+        "go(desk)",
+        "find(orange, kind=object)",
+        "take(orange)",
+        "place(orange, at=trash bin)",
+        "go(kitchen table)",
+        "find(cup, kind=object)",
+        "take(cup)",
+        "place(cup, at=trash bin)"
+      ],
+      "goals_ref": [
+        "go(desk)",
+        "find(orange, kind=object)",
+        "take(orange)",
+        "place(orange, at=trash bin)",
+        "go(kitchen_table)",
+        "find(cup, kind=object)",
+        "take(cup)",
+        "place(cup, at=trash bin)"
+      ]
+    },
+    {
+      "run_id": "072df04f-0953-4d8d-9f39-8f7c56df536f",
+      "model": "qwen7b_clips",
+      "case_id": "MAIN-024-L",
+      "repetition": 3,
+      "before_match": false,
+      "after_match": false,
+      "manual_output_corrected": false,
+      "goals_pred": [
+        "go(pantry)",
+        "find(banana, kind=object)",
+        "take(banana)",
+        "place(banana, in=trash bin)"
+      ],
+      "goals_ref": [
+        "go(pantry)",
+        "find(banana, kind=object)",
+        "take(banana)",
+        "place(banana, at=trash bin)"
+      ]
+    },
+    {
+      "run_id": "486ea0da-96cb-4642-9324-81f649744981",
+      "model": "gpt_direct",
+      "case_id": "MAIN-024-L",
+      "repetition": 5,
+      "before_match": false,
+      "after_match": true,
+      "manual_output_corrected": false,
+      "goals_pred": [
+        "go(pantry)",
+        "find(banana, kind=object)",
+        "take(banana)",
+        "place(banana, at=trash bin)"
+      ],
+      "goals_ref": [
+        "go(pantry)",
+        "find(banana, kind=object)",
+        "take(banana)",
+        "place(banana, at=trash bin)"
+      ]
+    },
+    {
+      "run_id": "6dafc10c-a5d2-4853-9157-661dfda09cdb",
+      "model": "gpt_direct",
+      "case_id": "COMP-018-C",
+      "repetition": 5,
+      "before_match": false,
+      "after_match": true,
+      "manual_output_corrected": false,
+      "goals_pred": [
+        "go(desk)",
+        "find(orange, kind=object)",
+        "take(orange)",
+        "place(orange, at=trash bin)",
+        "go(kitchen table)",
+        "find(cup, kind=object)",
+        "take(cup)",
+        "place(cup, at=trash bin)"
+      ],
+      "goals_ref": [
+        "go(desk)",
+        "find(orange, kind=object)",
+        "take(orange)",
+        "place(orange, at=trash bin)",
+        "go(kitchen_table)",
+        "find(cup, kind=object)",
+        "take(cup)",
+        "place(cup, at=trash bin)"
+      ]
+    },
+    {
+      "run_id": "90ca79bf-c03e-4f6e-b964-79820bdd86c2",
+      "model": "gpt_direct",
+      "case_id": "MAIN-024-S",
+      "repetition": 4,
+      "before_match": false,
+      "after_match": true,
+      "manual_output_corrected": false,
+      "goals_pred": [
+        "go(pantry)",
+        "find(banana, kind=object)",
+        "take(banana)",
+        "place(banana, at=trash bin)"
+      ],
+      "goals_ref": [
+        "go(pantry)",
+        "find(banana, kind=object)",
+        "take(banana)",
+        "place(banana, at=trash bin)"
+      ]
+    },
+    {
+      "run_id": "f82a8a57-911a-4352-90f0-346feca245ea",
+      "model": "gpt_direct",
+      "case_id": "MAIN-024-S",
+      "repetition": 5,
+      "before_match": false,
+      "after_match": true,
+      "manual_output_corrected": false,
+      "goals_pred": [
+        "go(pantry)",
+        "find(banana, kind=object)",
+        "take(banana)",
+        "place(banana, at=trash bin)"
+      ],
+      "goals_ref": [
+        "go(pantry)",
+        "find(banana, kind=object)",
+        "take(banana)",
+        "place(banana, at=trash bin)"
+      ]
+    },
+    {
+      "run_id": "b7af26c1-d9d9-488c-80b3-d28efc8d1547",
+      "model": "gpt_direct",
+      "case_id": "MAIN-024-S",
+      "repetition": 1,
+      "before_match": false,
+      "after_match": true,
+      "manual_output_corrected": false,
+      "goals_pred": [
+        "go(pantry)",
+        "find(banana, kind=object)",
+        "take(banana)",
+        "place(banana, at=trash bin)"
+      ],
+      "goals_ref": [
+        "go(pantry)",
+        "find(banana, kind=object)",
+        "take(banana)",
+        "place(banana, at=trash bin)"
+      ]
+    },
+    {
+      "run_id": "1fac540f-f597-4522-9f99-35c576902435",
+      "model": "gpt_direct",
+      "case_id": "COMP-016-C",
+      "repetition": 5,
+      "before_match": false,
+      "after_match": true,
+      "manual_output_corrected": false,
+      "goals_pred": [
+        "go(desk)",
+        "find(apple, kind=object)",
+        "take(apple)",
+        "deliver(apple, to=me)",
+        "go(bookshelf)",
+        "find(toy, kind=object)",
+        "take(toy)",
+        "place(toy, at=trash bin)"
+      ],
+      "goals_ref": [
+        "go(desk)",
+        "find(apple, kind=object)",
+        "take(apple)",
+        "deliver(apple, to=me)",
+        "go(bookshelf)",
+        "find(toy, kind=object)",
+        "take(toy)",
+        "place(toy, at=trash bin)"
+      ]
+    },
+    {
+      "run_id": "ee2f0269-f6df-4eba-aedc-f0c25130b81c",
+      "model": "gpt_direct",
+      "case_id": "MAIN-024-C",
+      "repetition": 3,
+      "before_match": false,
+      "after_match": true,
+      "manual_output_corrected": false,
+      "goals_pred": [
+        "go(pantry)",
+        "find(banana, kind=object)",
+        "take(banana)",
+        "place(banana, at=trash bin)"
+      ],
+      "goals_ref": [
+        "go(pantry)",
+        "find(banana, kind=object)",
+        "take(banana)",
+        "place(banana, at=trash bin)"
+      ]
+    },
+    {
+      "run_id": "8178be26-7764-48a2-a9e8-ce50916cd4b0",
+      "model": "gpt_direct",
+      "case_id": "MAIN-023-S",
+      "repetition": 1,
+      "before_match": false,
+      "after_match": true,
+      "manual_output_corrected": false,
+      "goals_pred": [
+        "go(desk)",
+        "find(apple, kind=object)",
+        "take(apple)",
+        "place(apple, at=trash bin)"
+      ],
+      "goals_ref": [
+        "go(desk)",
+        "find(apple, kind=object)",
+        "take(apple)",
+        "place(apple, at=trash bin)"
+      ]
+    },
+    {
+      "run_id": "f0bcd390-722c-4ffd-845e-528f9c9df5b8",
+      "model": "gpt_direct",
+      "case_id": "MAIN-023-S",
+      "repetition": 4,
+      "before_match": false,
+      "after_match": true,
+      "manual_output_corrected": false,
+      "goals_pred": [
+        "go(desk)",
+        "find(apple, kind=object)",
+        "take(apple)",
+        "place(apple, at=trash bin)"
+      ],
+      "goals_ref": [
+        "go(desk)",
+        "find(apple, kind=object)",
+        "take(apple)",
+        "place(apple, at=trash bin)"
+      ]
+    },
+    {
+      "run_id": "aff54d94-0163-4541-9c2f-a54d5745edb4",
+      "model": "gpt_direct",
+      "case_id": "MAIN-024-L",
+      "repetition": 2,
+      "before_match": false,
+      "after_match": true,
+      "manual_output_corrected": false,
+      "goals_pred": [
+        "go(pantry)",
+        "find(banana, kind=object)",
+        "take(banana)",
+        "place(banana, at=trash bin)"
+      ],
+      "goals_ref": [
+        "go(pantry)",
+        "find(banana, kind=object)",
+        "take(banana)",
+        "place(banana, at=trash bin)"
+      ]
+    },
+    {
+      "run_id": "26685245-00e7-4e37-a9eb-3f52a8576ec2",
+      "model": "gpt_direct",
+      "case_id": "COMP-016-C",
+      "repetition": 2,
+      "before_match": false,
+      "after_match": true,
+      "manual_output_corrected": false,
+      "goals_pred": [
+        "go(desk)",
+        "find(apple, kind=object)",
+        "take(apple)",
+        "deliver(apple, to=me)",
+        "go(bookshelf)",
+        "find(toy, kind=object)",
+        "take(toy)",
+        "place(toy, at=trash bin)"
+      ],
+      "goals_ref": [
+        "go(desk)",
+        "find(apple, kind=object)",
+        "take(apple)",
+        "deliver(apple, to=me)",
+        "go(bookshelf)",
+        "find(toy, kind=object)",
+        "take(toy)",
+        "place(toy, at=trash bin)"
+      ]
+    },
+    {
+      "run_id": "7266513a-3120-42e0-9fe4-29242e581c7e",
+      "model": "gpt_direct",
+      "case_id": "MAIN-024-S",
+      "repetition": 3,
+      "before_match": false,
+      "after_match": true,
+      "manual_output_corrected": false,
+      "goals_pred": [
+        "go(pantry)",
+        "find(banana, kind=object)",
+        "take(banana)",
+        "place(banana, at=trash bin)"
+      ],
+      "goals_ref": [
+        "go(pantry)",
+        "find(banana, kind=object)",
+        "take(banana)",
+        "place(banana, at=trash bin)"
+      ]
+    },
+    {
+      "run_id": "f2eb010c-6c97-40cb-9135-66eb3d4a70f6",
+      "model": "gpt_direct",
+      "case_id": "COMP-018-C",
+      "repetition": 2,
+      "before_match": false,
+      "after_match": true,
+      "manual_output_corrected": false,
+      "goals_pred": [
+        "go(desk)",
+        "find(orange, kind=object)",
+        "take(orange)",
+        "place(orange, at=trash bin)",
+        "go(kitchen table)",
+        "find(cup, kind=object)",
+        "take(cup)",
+        "place(cup, at=trash bin)"
+      ],
+      "goals_ref": [
+        "go(desk)",
+        "find(orange, kind=object)",
+        "take(orange)",
+        "place(orange, at=trash bin)",
+        "go(kitchen_table)",
+        "find(cup, kind=object)",
+        "take(cup)",
+        "place(cup, at=trash bin)"
+      ]
+    },
+    {
+      "run_id": "3fb84681-95e4-4747-b428-eeb483be9d6e",
+      "model": "gpt_direct",
+      "case_id": "MAIN-023-C",
+      "repetition": 1,
+      "before_match": false,
+      "after_match": true,
+      "manual_output_corrected": false,
+      "goals_pred": [
+        "go(desk)",
+        "find(apple, kind=object)",
+        "take(apple)",
+        "place(apple, at=trash bin)"
+      ],
+      "goals_ref": [
+        "go(desk)",
+        "find(apple, kind=object)",
+        "take(apple)",
+        "place(apple, at=trash bin)"
+      ]
+    },
+    {
+      "run_id": "bd9e4b7e-2d0f-4ef7-902d-01e8968f779e",
+      "model": "gpt_direct",
+      "case_id": "COMP-016-C",
+      "repetition": 4,
+      "before_match": false,
+      "after_match": true,
+      "manual_output_corrected": false,
+      "goals_pred": [
+        "go(desk)",
+        "find(apple, kind=object)",
+        "take(apple)",
+        "deliver(apple, to=me)",
+        "go(bookshelf)",
+        "find(toy, kind=object)",
+        "take(toy)",
+        "place(toy, at=trash bin)"
+      ],
+      "goals_ref": [
+        "go(desk)",
+        "find(apple, kind=object)",
+        "take(apple)",
+        "deliver(apple, to=me)",
+        "go(bookshelf)",
+        "find(toy, kind=object)",
+        "take(toy)",
+        "place(toy, at=trash bin)"
+      ]
+    },
+    {
+      "run_id": "5f4e9b72-c02b-4e38-b47a-089e9f3a4039",
+      "model": "gpt_direct",
+      "case_id": "MAIN-023-S",
+      "repetition": 5,
+      "before_match": false,
+      "after_match": true,
+      "manual_output_corrected": false,
+      "goals_pred": [
+        "go(desk)",
+        "find(apple, kind=object)",
+        "take(apple)",
+        "place(apple, at=trash bin)"
+      ],
+      "goals_ref": [
+        "go(desk)",
+        "find(apple, kind=object)",
+        "take(apple)",
+        "place(apple, at=trash bin)"
+      ]
+    },
+    {
+      "run_id": "0eede0e5-4ef5-4f82-878d-7b2cfc0f308b",
+      "model": "gpt_direct",
+      "case_id": "COMP-018-C",
+      "repetition": 3,
+      "before_match": false,
+      "after_match": true,
+      "manual_output_corrected": false,
+      "goals_pred": [
+        "go(desk)",
+        "find(orange, kind=object)",
+        "take(orange)",
+        "place(orange, at=trash bin)",
+        "go(kitchen table)",
+        "find(cup, kind=object)",
+        "take(cup)",
+        "place(cup, at=trash bin)"
+      ],
+      "goals_ref": [
+        "go(desk)",
+        "find(orange, kind=object)",
+        "take(orange)",
+        "place(orange, at=trash bin)",
+        "go(kitchen_table)",
+        "find(cup, kind=object)",
+        "take(cup)",
+        "place(cup, at=trash bin)"
+      ]
+    },
+    {
+      "run_id": "2de9f205-2133-4909-93ca-f8e6d1eeef5f",
+      "model": "gpt_direct",
+      "case_id": "MAIN-023-L",
+      "repetition": 2,
+      "before_match": false,
+      "after_match": true,
+      "manual_output_corrected": false,
+      "goals_pred": [
+        "go(desk)",
+        "find(apple, kind=object)",
+        "take(apple)",
+        "place(apple, at=trash bin)"
+      ],
+      "goals_ref": [
+        "go(desk)",
+        "find(apple, kind=object)",
+        "take(apple)",
+        "place(apple, at=trash bin)"
+      ]
+    },
+    {
+      "run_id": "fca79ae6-fd20-411f-8c0b-5f2b2d952162",
+      "model": "gpt_direct",
+      "case_id": "MAIN-023-L",
+      "repetition": 3,
+      "before_match": false,
+      "after_match": true,
+      "manual_output_corrected": false,
+      "goals_pred": [
+        "go(desk)",
+        "find(apple, kind=object)",
+        "take(apple)",
+        "place(apple, at=trash bin)"
+      ],
+      "goals_ref": [
+        "go(desk)",
+        "find(apple, kind=object)",
+        "take(apple)",
+        "place(apple, at=trash bin)"
+      ]
+    },
+    {
+      "run_id": "b00e10db-7986-4181-b687-95dabe8e354c",
+      "model": "gpt_direct",
+      "case_id": "MAIN-023-L",
+      "repetition": 1,
+      "before_match": false,
+      "after_match": true,
+      "manual_output_corrected": false,
+      "goals_pred": [
+        "go(desk)",
+        "find(apple, kind=object)",
+        "take(apple)",
+        "place(apple, at=trash bin)"
+      ],
+      "goals_ref": [
+        "go(desk)",
+        "find(apple, kind=object)",
+        "take(apple)",
+        "place(apple, at=trash bin)"
+      ]
+    },
+    {
+      "run_id": "38b5c5c1-53d6-4ae9-b743-c793b087c5c8",
+      "model": "gpt_direct",
+      "case_id": "MAIN-024-C",
+      "repetition": 5,
+      "before_match": false,
+      "after_match": true,
+      "manual_output_corrected": false,
+      "goals_pred": [
+        "go(pantry)",
+        "find(banana, kind=object)",
+        "take(banana)",
+        "place(banana, at=trash bin)"
+      ],
+      "goals_ref": [
+        "go(pantry)",
+        "find(banana, kind=object)",
+        "take(banana)",
+        "place(banana, at=trash bin)"
+      ]
+    },
+    {
+      "run_id": "e98aa52e-9f61-4365-8942-9bb807aadb48",
+      "model": "gpt_direct",
+      "case_id": "MAIN-024-C",
+      "repetition": 4,
+      "before_match": false,
+      "after_match": true,
+      "manual_output_corrected": false,
+      "goals_pred": [
+        "go(pantry)",
+        "find(banana, kind=object)",
+        "take(banana)",
+        "place(banana, at=trash bin)"
+      ],
+      "goals_ref": [
+        "go(pantry)",
+        "find(banana, kind=object)",
+        "take(banana)",
+        "place(banana, at=trash bin)"
+      ]
+    },
+    {
+      "run_id": "2c4f5e69-e2fb-4938-9bc5-e94a025c3dd7",
+      "model": "gpt_direct",
+      "case_id": "COMP-016-C",
+      "repetition": 3,
+      "before_match": false,
+      "after_match": true,
+      "manual_output_corrected": false,
+      "goals_pred": [
+        "go(desk)",
+        "find(apple, kind=object)",
+        "take(apple)",
+        "deliver(apple, to=me)",
+        "go(bookshelf)",
+        "find(toy, kind=object)",
+        "take(toy)",
+        "place(toy, at=trash bin)"
+      ],
+      "goals_ref": [
+        "go(desk)",
+        "find(apple, kind=object)",
+        "take(apple)",
+        "deliver(apple, to=me)",
+        "go(bookshelf)",
+        "find(toy, kind=object)",
+        "take(toy)",
+        "place(toy, at=trash bin)"
+      ]
+    },
+    {
+      "run_id": "edeb4f9b-1a55-4f28-abd3-524ef848a333",
+      "model": "gpt_direct",
+      "case_id": "COMP-014-C",
+      "repetition": 2,
+      "before_match": false,
+      "after_match": true,
+      "manual_output_corrected": false,
+      "goals_pred": [
+        "go(pantry)",
+        "find(banana, kind=object)",
+        "take(banana)",
+        "place(banana, at=trash bin)",
+        "go(kitchen table)",
+        "find(bowl, kind=object)",
+        "take(bowl)",
+        "deliver(bowl, to=me)"
+      ],
+      "goals_ref": [
+        "go(pantry)",
+        "find(banana, kind=object)",
+        "take(banana)",
+        "place(banana, at=trash bin)",
+        "go(kitchen_table)",
+        "find(bowl, kind=object)",
+        "take(bowl)",
+        "deliver(bowl, to=me)"
+      ]
+    },
+    {
+      "run_id": "cde499d9-b8b6-4366-8e9e-6bd113c51c5b",
+      "model": "gpt_direct",
+      "case_id": "MAIN-023-C",
+      "repetition": 2,
+      "before_match": false,
+      "after_match": true,
+      "manual_output_corrected": false,
+      "goals_pred": [
+        "go(desk)",
+        "find(apple, kind=object)",
+        "take(apple)",
+        "place(apple, at=trash bin)"
+      ],
+      "goals_ref": [
+        "go(desk)",
+        "find(apple, kind=object)",
+        "take(apple)",
+        "place(apple, at=trash bin)"
+      ]
+    },
+    {
+      "run_id": "50e3fd9e-e41c-4a49-9276-35af51affc72",
+      "model": "gpt_direct",
+      "case_id": "MAIN-024-L",
+      "repetition": 1,
+      "before_match": false,
+      "after_match": true,
+      "manual_output_corrected": false,
+      "goals_pred": [
+        "go(pantry)",
+        "find(banana, kind=object)",
+        "take(banana)",
+        "place(banana, at=trash bin)"
+      ],
+      "goals_ref": [
+        "go(pantry)",
+        "find(banana, kind=object)",
+        "take(banana)",
+        "place(banana, at=trash bin)"
+      ]
+    },
+    {
+      "run_id": "c1c11bf5-f761-4d56-ac30-065552169341",
+      "model": "gpt_direct",
+      "case_id": "MAIN-024-C",
+      "repetition": 2,
+      "before_match": false,
+      "after_match": true,
+      "manual_output_corrected": false,
+      "goals_pred": [
+        "go(pantry)",
+        "find(banana, kind=object)",
+        "take(banana)",
+        "place(banana, at=trash bin)"
+      ],
+      "goals_ref": [
+        "go(pantry)",
+        "find(banana, kind=object)",
+        "take(banana)",
+        "place(banana, at=trash bin)"
+      ]
+    },
+    {
+      "run_id": "13e7b748-fc23-495d-983a-b978dea32958",
+      "model": "gpt_direct",
+      "case_id": "MAIN-023-S",
+      "repetition": 2,
+      "before_match": false,
+      "after_match": true,
+      "manual_output_corrected": false,
+      "goals_pred": [
+        "go(desk)",
+        "find(apple, kind=object)",
+        "take(apple)",
+        "place(apple, at=trash bin)"
+      ],
+      "goals_ref": [
+        "go(desk)",
+        "find(apple, kind=object)",
+        "take(apple)",
+        "place(apple, at=trash bin)"
+      ]
+    },
+    {
+      "run_id": "a52c9cbf-2e47-49b6-bc4e-4b966c6643a0",
+      "model": "gpt_direct",
+      "case_id": "MAIN-023-C",
+      "repetition": 5,
+      "before_match": false,
+      "after_match": true,
+      "manual_output_corrected": false,
+      "goals_pred": [
+        "go(desk)",
+        "find(apple, kind=object)",
+        "take(apple)",
+        "place(apple, at=trash bin)"
+      ],
+      "goals_ref": [
+        "go(desk)",
+        "find(apple, kind=object)",
+        "take(apple)",
+        "place(apple, at=trash bin)"
+      ]
+    },
+    {
+      "run_id": "fdb59187-50dd-40d5-9d3a-d3713066c44a",
+      "model": "gpt_direct",
+      "case_id": "COMP-014-C",
+      "repetition": 5,
+      "before_match": false,
+      "after_match": true,
+      "manual_output_corrected": false,
+      "goals_pred": [
+        "go(pantry)",
+        "find(banana, kind=object)",
+        "take(banana)",
+        "place(banana, at=trash bin)",
+        "go(kitchen table)",
+        "find(bowl, kind=object)",
+        "take(bowl)",
+        "deliver(bowl, to=me)"
+      ],
+      "goals_ref": [
+        "go(pantry)",
+        "find(banana, kind=object)",
+        "take(banana)",
+        "place(banana, at=trash bin)",
+        "go(kitchen_table)",
+        "find(bowl, kind=object)",
+        "take(bowl)",
+        "deliver(bowl, to=me)"
+      ]
+    },
+    {
+      "run_id": "5cfa4853-360b-4db6-b233-f06edd4d6972",
+      "model": "gpt_direct",
+      "case_id": "MAIN-024-C",
+      "repetition": 1,
+      "before_match": false,
+      "after_match": true,
+      "manual_output_corrected": false,
+      "goals_pred": [
+        "go(pantry)",
+        "find(banana, kind=object)",
+        "take(banana)",
+        "place(banana, at=trash bin)"
+      ],
+      "goals_ref": [
+        "go(pantry)",
+        "find(banana, kind=object)",
+        "take(banana)",
+        "place(banana, at=trash bin)"
+      ]
+    },
+    {
+      "run_id": "921177d3-8a36-43b4-b503-a87b53c77564",
+      "model": "gpt_direct",
+      "case_id": "COMP-018-C",
+      "repetition": 4,
+      "before_match": false,
+      "after_match": true,
+      "manual_output_corrected": false,
+      "goals_pred": [
+        "go(desk)",
+        "find(orange, kind=object)",
+        "take(orange)",
+        "place(orange, at=trash bin)",
+        "go(kitchen table)",
+        "find(cup, kind=object)",
+        "take(cup)",
+        "place(cup, at=trash bin)"
+      ],
+      "goals_ref": [
+        "go(desk)",
+        "find(orange, kind=object)",
+        "take(orange)",
+        "place(orange, at=trash bin)",
+        "go(kitchen_table)",
+        "find(cup, kind=object)",
+        "take(cup)",
+        "place(cup, at=trash bin)"
+      ]
+    },
+    {
+      "run_id": "c9184617-21d0-40d1-b3b7-af94af238329",
+      "model": "gpt_direct",
+      "case_id": "MAIN-023-C",
+      "repetition": 4,
+      "before_match": false,
+      "after_match": true,
+      "manual_output_corrected": false,
+      "goals_pred": [
+        "go(desk)",
+        "find(apple, kind=object)",
+        "take(apple)",
+        "place(apple, at=trash bin)"
+      ],
+      "goals_ref": [
+        "go(desk)",
+        "find(apple, kind=object)",
+        "take(apple)",
+        "place(apple, at=trash bin)"
+      ]
+    },
+    {
+      "run_id": "e1bf116f-0e9b-4711-8d7a-a1614ad86a43",
+      "model": "gpt_direct",
+      "case_id": "COMP-014-C",
+      "repetition": 4,
+      "before_match": false,
+      "after_match": true,
+      "manual_output_corrected": false,
+      "goals_pred": [
+        "go(pantry)",
+        "find(banana, kind=object)",
+        "take(banana)",
+        "place(banana, at=trash bin)",
+        "go(kitchen table)",
+        "find(bowl, kind=object)",
+        "take(bowl)",
+        "deliver(bowl, to=me)"
+      ],
+      "goals_ref": [
+        "go(pantry)",
+        "find(banana, kind=object)",
+        "take(banana)",
+        "place(banana, at=trash bin)",
+        "go(kitchen_table)",
+        "find(bowl, kind=object)",
+        "take(bowl)",
+        "deliver(bowl, to=me)"
+      ]
+    },
+    {
+      "run_id": "661ecdba-7b33-4771-b453-e1a04d095537",
+      "model": "gpt_direct",
+      "case_id": "COMP-014-C",
+      "repetition": 1,
+      "before_match": false,
+      "after_match": true,
+      "manual_output_corrected": false,
+      "goals_pred": [
+        "go(pantry)",
+        "find(banana, kind=object)",
+        "take(banana)",
+        "place(banana, at=trash bin)",
+        "go(kitchen table)",
+        "find(bowl, kind=object)",
+        "take(bowl)",
+        "deliver(bowl, to=me)"
+      ],
+      "goals_ref": [
+        "go(pantry)",
+        "find(banana, kind=object)",
+        "take(banana)",
+        "place(banana, at=trash bin)",
+        "go(kitchen_table)",
+        "find(bowl, kind=object)",
+        "take(bowl)",
+        "deliver(bowl, to=me)"
+      ]
+    },
+    {
+      "run_id": "9a2f6037-5b69-4ba1-a1ab-3e7d9a32b635",
+      "model": "gpt_direct",
+      "case_id": "COMP-014-C",
+      "repetition": 3,
+      "before_match": false,
+      "after_match": true,
+      "manual_output_corrected": false,
+      "goals_pred": [
+        "go(pantry)",
+        "find(banana, kind=object)",
+        "take(banana)",
+        "place(banana, at=trash bin)",
+        "go(kitchen table)",
+        "find(bowl, kind=object)",
+        "take(bowl)",
+        "deliver(bowl, to=me)"
+      ],
+      "goals_ref": [
+        "go(pantry)",
+        "find(banana, kind=object)",
+        "take(banana)",
+        "place(banana, at=trash bin)",
+        "go(kitchen_table)",
+        "find(bowl, kind=object)",
+        "take(bowl)",
+        "deliver(bowl, to=me)"
+      ]
+    },
+    {
+      "run_id": "e710238e-eda9-42fe-9953-57e3aa427d75",
+      "model": "gpt_direct",
+      "case_id": "MAIN-024-L",
+      "repetition": 4,
+      "before_match": false,
+      "after_match": true,
+      "manual_output_corrected": false,
+      "goals_pred": [
+        "go(pantry)",
+        "find(banana, kind=object)",
+        "take(banana)",
+        "place(banana, at=trash bin)"
+      ],
+      "goals_ref": [
+        "go(pantry)",
+        "find(banana, kind=object)",
+        "take(banana)",
+        "place(banana, at=trash bin)"
+      ]
+    },
+    {
+      "run_id": "0af27b10-5b9b-4434-bf21-de57c68c576f",
+      "model": "gpt_direct",
+      "case_id": "COMP-016-C",
+      "repetition": 1,
+      "before_match": false,
+      "after_match": true,
+      "manual_output_corrected": false,
+      "goals_pred": [
+        "go(desk)",
+        "find(apple, kind=object)",
+        "take(apple)",
+        "deliver(apple, to=me)",
+        "go(bookshelf)",
+        "find(toy, kind=object)",
+        "take(toy)",
+        "place(toy, at=trash bin)"
+      ],
+      "goals_ref": [
+        "go(desk)",
+        "find(apple, kind=object)",
+        "take(apple)",
+        "deliver(apple, to=me)",
+        "go(bookshelf)",
+        "find(toy, kind=object)",
+        "take(toy)",
+        "place(toy, at=trash bin)"
+      ]
+    },
+    {
+      "run_id": "7689cb3b-b4a0-4acd-92c5-2b4e4f6c3677",
+      "model": "gpt_direct",
+      "case_id": "MAIN-024-S",
+      "repetition": 2,
+      "before_match": false,
+      "after_match": true,
+      "manual_output_corrected": false,
+      "goals_pred": [
+        "go(pantry)",
+        "find(banana, kind=object)",
+        "take(banana)",
+        "place(banana, at=trash bin)"
+      ],
+      "goals_ref": [
+        "go(pantry)",
+        "find(banana, kind=object)",
+        "take(banana)",
+        "place(banana, at=trash bin)"
+      ]
+    },
+    {
+      "run_id": "b9575d0f-aaa2-493d-80b7-cbee9bb53587",
+      "model": "gpt_direct",
+      "case_id": "MAIN-023-L",
+      "repetition": 4,
+      "before_match": false,
+      "after_match": true,
+      "manual_output_corrected": false,
+      "goals_pred": [
+        "go(desk)",
+        "find(apple, kind=object)",
+        "take(apple)",
+        "place(apple, at=trash bin)"
+      ],
+      "goals_ref": [
+        "go(desk)",
+        "find(apple, kind=object)",
+        "take(apple)",
+        "place(apple, at=trash bin)"
+      ]
+    },
+    {
+      "run_id": "132d9665-ef65-48d6-b21e-1bb848cf07b0",
+      "model": "gpt_direct",
+      "case_id": "MAIN-023-L",
+      "repetition": 5,
+      "before_match": false,
+      "after_match": true,
+      "manual_output_corrected": false,
+      "goals_pred": [
+        "go(desk)",
+        "find(apple, kind=object)",
+        "take(apple)",
+        "place(apple, at=trash bin)"
+      ],
+      "goals_ref": [
+        "go(desk)",
+        "find(apple, kind=object)",
+        "take(apple)",
+        "place(apple, at=trash bin)"
+      ]
+    },
+    {
+      "run_id": "294d479e-0cbd-4b3e-aaf3-3ca1826c8f8d",
+      "model": "gpt_direct",
+      "case_id": "MAIN-023-C",
+      "repetition": 3,
+      "before_match": false,
+      "after_match": true,
+      "manual_output_corrected": false,
+      "goals_pred": [
+        "go(desk)",
+        "find(apple, kind=object)",
+        "take(apple)",
+        "place(apple, at=trash bin)"
+      ],
+      "goals_ref": [
+        "go(desk)",
+        "find(apple, kind=object)",
+        "take(apple)",
+        "place(apple, at=trash bin)"
+      ]
+    },
+    {
+      "run_id": "718ab757-19af-4d95-8832-27b3bee312e1",
+      "model": "gpt_direct",
+      "case_id": "MAIN-023-S",
+      "repetition": 3,
+      "before_match": false,
+      "after_match": true,
+      "manual_output_corrected": false,
+      "goals_pred": [
+        "go(desk)",
+        "find(apple, kind=object)",
+        "take(apple)",
+        "place(apple, at=trash bin)"
+      ],
+      "goals_ref": [
+        "go(desk)",
+        "find(apple, kind=object)",
+        "take(apple)",
+        "place(apple, at=trash bin)"
+      ]
+    },
+    {
+      "run_id": "54729c88-9ed6-465b-b8d1-d3245b31c8d4",
+      "model": "gpt_direct",
+      "case_id": "COMP-018-C",
+      "repetition": 1,
+      "before_match": false,
+      "after_match": true,
+      "manual_output_corrected": false,
+      "goals_pred": [
+        "go(desk)",
+        "find(orange, kind=object)",
+        "take(orange)",
+        "place(orange, at=trash bin)",
+        "go(kitchen table)",
+        "find(cup, kind=object)",
+        "take(cup)",
+        "place(cup, at=trash bin)"
+      ],
+      "goals_ref": [
+        "go(desk)",
+        "find(orange, kind=object)",
+        "take(orange)",
+        "place(orange, at=trash bin)",
+        "go(kitchen_table)",
+        "find(cup, kind=object)",
+        "take(cup)",
+        "place(cup, at=trash bin)"
+      ]
+    },
+    {
+      "run_id": "c7dcb401-ef38-4e27-b8fd-c3da96b2b505",
+      "model": "gpt_direct",
+      "case_id": "MAIN-024-L",
+      "repetition": 3,
+      "before_match": false,
+      "after_match": true,
+      "manual_output_corrected": false,
+      "goals_pred": [
+        "go(pantry)",
+        "find(banana, kind=object)",
+        "take(banana)",
+        "place(banana, at=trash bin)"
+      ],
+      "goals_ref": [
+        "go(pantry)",
+        "find(banana, kind=object)",
+        "take(banana)",
+        "place(banana, at=trash bin)"
+      ]
+    }
+  ],
+  "derived_controls": [
+    {
+      "run_id": "derived-trash-at-69ae7075-36fb-4437-91fb-326566773467",
+      "source_control_run_id": "69ae7075-36fb-4437-91fb-326566773467",
+      "case_id": "COMP-018-C",
+      "goals_ref": [
+        "go(desk)",
+        "find(orange, kind=object)",
+        "take(orange)",
+        "place(orange, at=trash bin)",
+        "go(kitchen_table)",
+        "find(cup, kind=object)",
+        "take(cup)",
+        "place(cup, at=trash bin)"
+      ],
+      "adapted_goals": [
+        {
+          "name": "go",
+          "target": "desk",
+          "args": [
+            "desk"
+          ],
+          "kwargs": {},
+          "kind": "location"
+        },
+        {
+          "name": "find",
+          "target": "orange",
+          "args": [
+            "orange"
+          ],
+          "kwargs": {
+            "kind": "object"
+          },
+          "kind": "object"
+        },
+        {
+          "name": "take",
+          "target": "orange",
+          "args": [
+            "orange"
+          ],
+          "kwargs": {},
+          "kind": "object"
+        },
+        {
+          "name": "place",
+          "target": "orange",
+          "args": [
+            "orange"
+          ],
+          "kwargs": {
+            "at": "trash_bin"
+          },
+          "kind": "location"
+        },
+        {
+          "name": "go",
+          "target": "kitchen_table",
+          "args": [
+            "kitchen_table"
+          ],
+          "kwargs": {},
+          "kind": "location"
+        },
+        {
+          "name": "find",
+          "target": "cup",
+          "args": [
+            "cup"
+          ],
+          "kwargs": {
+            "kind": "object"
+          },
+          "kind": "object"
+        },
+        {
+          "name": "take",
+          "target": "cup",
+          "args": [
+            "cup"
+          ],
+          "kwargs": {},
+          "kind": "object"
+        },
+        {
+          "name": "place",
+          "target": "cup",
+          "args": [
+            "cup"
+          ],
+          "kwargs": {
+            "at": "trash_bin"
+          },
+          "kind": "location"
+        }
+      ],
+      "facts": [
+        "(gpsr-goal (step 1) (name go) (target \"desk\") (kind location) (destination \"\") (relation \"\") (value \"\") (qualifier \"\"))",
+        "(gpsr-goal (step 2) (name find) (target \"orange\") (kind object) (destination \"\") (relation \"\") (value \"\") (qualifier \"\"))",
+        "(gpsr-goal (step 3) (name take) (target \"orange\") (kind object) (destination \"\") (relation \"\") (value \"\") (qualifier \"\"))",
+        "(gpsr-goal (step 4) (name place) (target \"orange\") (kind location) (destination \"trash_bin\") (relation \"at\") (value \"trash_bin\") (qualifier \"\"))",
+        "(gpsr-goal (step 5) (name go) (target \"kitchen_table\") (kind location) (destination \"\") (relation \"\") (value \"\") (qualifier \"\"))",
+        "(gpsr-goal (step 6) (name find) (target \"cup\") (kind object) (destination \"\") (relation \"\") (value \"\") (qualifier \"\"))",
+        "(gpsr-goal (step 7) (name take) (target \"cup\") (kind object) (destination \"\") (relation \"\") (value \"\") (qualifier \"\"))",
+        "(gpsr-goal (step 8) (name place) (target \"cup\") (kind location) (destination \"trash_bin\") (relation \"at\") (value \"trash_bin\") (qualifier \"\"))"
+      ],
+      "plan": [
+        {
+          "step": 1,
+          "robot": "Justina",
+          "action": "say",
+          "params": [
+            "I will navigate to desk"
+          ]
+        },
+        {
+          "step": 2,
+          "robot": "Justina",
+          "action": "say",
+          "params": [
+            "I will search for orange"
+          ]
+        },
+        {
+          "step": 3,
+          "robot": "Justina",
+          "action": "say",
+          "params": [
+            "I will pick up orange"
+          ]
+        },
+        {
+          "step": 4,
+          "robot": "Justina",
+          "action": "say",
+          "params": [
+            "I will navigate to trash_bin"
+          ]
+        },
+        {
+          "step": 5,
+          "robot": "Justina",
+          "action": "say",
+          "params": [
+            "I will place orange at trash_bin"
+          ]
+        },
+        {
+          "step": 6,
+          "robot": "Justina",
+          "action": "say",
+          "params": [
+            "I will navigate to kitchen_table"
+          ]
+        },
+        {
+          "step": 7,
+          "robot": "Justina",
+          "action": "say",
+          "params": [
+            "I will search for cup"
+          ]
+        },
+        {
+          "step": 8,
+          "robot": "Justina",
+          "action": "say",
+          "params": [
+            "I will pick up cup"
+          ]
+        },
+        {
+          "step": 9,
+          "robot": "Justina",
+          "action": "say",
+          "params": [
+            "I will navigate to trash_bin"
+          ]
+        },
+        {
+          "step": 10,
+          "robot": "Justina",
+          "action": "say",
+          "params": [
+            "I will place cup at trash_bin"
+          ]
+        },
+        {
+          "step": 1001,
+          "robot": "Justina",
+          "action": "go_to",
+          "params": [
+            "desk"
+          ]
+        },
+        {
+          "step": 1002,
+          "robot": "Justina",
+          "action": "say",
+          "params": [
+            "I have arrived at desk"
+          ]
+        },
+        {
+          "step": 1003,
+          "robot": "Justina",
+          "action": "find_object",
+          "params": [
+            "orange_1"
+          ]
+        },
+        {
+          "step": 1004,
+          "robot": "Justina",
+          "action": "take",
+          "params": [
+            "orange_1"
+          ]
+        },
+        {
+          "step": 1005,
+          "robot": "Justina",
+          "action": "say",
+          "params": [
+            "I have picked up orange"
+          ]
+        },
+        {
+          "step": 1006,
+          "robot": "Justina",
+          "action": "go_to",
+          "params": [
+            "trash_bin"
+          ]
+        },
+        {
+          "step": 1007,
+          "robot": "Justina",
+          "action": "find_space",
+          "params": [
+            "container_down"
+          ]
+        },
+        {
+          "step": 1008,
+          "robot": "Justina",
+          "action": "drop",
+          "params": [
+            "orange_1"
+          ]
+        },
+        {
+          "step": 1009,
+          "robot": "Justina",
+          "action": "say",
+          "params": [
+            "I have placed orange"
+          ]
+        },
+        {
+          "step": 1010,
+          "robot": "Justina",
+          "action": "go_to",
+          "params": [
+            "kitchen_table"
+          ]
+        },
+        {
+          "step": 1011,
+          "robot": "Justina",
+          "action": "say",
+          "params": [
+            "I have arrived at kitchen_table"
+          ]
+        },
+        {
+          "step": 1012,
+          "robot": "Justina",
+          "action": "align",
+          "params": [
+            "table"
+          ]
+        },
+        {
+          "step": 1013,
+          "robot": "Justina",
+          "action": "find_object",
+          "params": [
+            "cup_1"
+          ]
+        },
+        {
+          "step": 1014,
+          "robot": "Justina",
+          "action": "take",
+          "params": [
+            "cup_1"
+          ]
+        },
+        {
+          "step": 1015,
+          "robot": "Justina",
+          "action": "say",
+          "params": [
+            "I have picked up cup"
+          ]
+        },
+        {
+          "step": 1016,
+          "robot": "Justina",
+          "action": "go_to",
+          "params": [
+            "trash_bin"
+          ]
+        },
+        {
+          "step": 1017,
+          "robot": "Justina",
+          "action": "find_space",
+          "params": [
+            "container_down"
+          ]
+        },
+        {
+          "step": 1018,
+          "robot": "Justina",
+          "action": "drop",
+          "params": [
+            "cup_1"
+          ]
+        },
+        {
+          "step": 1019,
+          "robot": "Justina",
+          "action": "say",
+          "params": [
+            "I have placed cup"
+          ]
+        },
+        {
+          "step": 1020,
+          "robot": "Justina",
+          "action": "go_to",
+          "params": [
+            "instruction_point"
+          ]
+        },
+        {
+          "step": 1021,
+          "robot": "Justina",
+          "action": "say",
+          "params": [
+            "task completed"
+          ]
+        }
+      ],
+      "plan_contract_valid": true,
+      "details": {
+        "clips_plan_raw": "==Justina GPSR_START==\nPaso 1: Justina say I will navigate to desk\nPaso 2: Justina say I will search for orange\nPaso 3: Justina say I will pick up orange\nPaso 4: Justina say I will navigate to trash_bin\nPaso 5: Justina say I will place orange at trash_bin\nPaso 6: Justina say I will navigate to kitchen_table\nPaso 7: Justina say I will search for cup\nPaso 8: Justina say I will pick up cup\nPaso 9: Justina say I will navigate to trash_bin\nPaso 10: Justina say I will place cup at trash_bin\nPaso 1001: Justina go_to desk\nPaso 1002: Justina say I have arrived at desk\nPaso 1003: Justina find_object orange_1\nPaso 1004: Justina take orange_1\nPaso 1005: Justina say I have picked up orange\nPaso 1006: Justina go_to trash_bin\nPaso 1007: Justina find_space container_down\nPaso 1008: Justina drop orange_1\nPaso 1009: Justina say I have placed orange\nPaso 1010: Justina go_to kitchen_table\nPaso 1011: Justina say I have arrived at kitchen_table\nPaso 1012: Justina align table\nPaso 1013: Justina find_object cup_1\nPaso 1014: Justina take cup_1\nPaso 1015: Justina say I have picked up cup\nPaso 1016: Justina go_to trash_bin\nPaso 1017: Justina find_space container_down\nPaso 1018: Justina drop cup_1\nPaso 1019: Justina say I have placed cup\nPaso 1020: Justina go_to instruction_point\nPaso 1021: Justina say task completed\n==Justina GPSR_DONE==",
+        "ros_message_facts": [
+          "(ros-message (step 1) (robot Justina) (action say) (params \"I will navigate to desk\"))",
+          "(ros-message (step 2) (robot Justina) (action say) (params \"I will search for orange\"))",
+          "(ros-message (step 3) (robot Justina) (action say) (params \"I will pick up orange\"))",
+          "(ros-message (step 4) (robot Justina) (action say) (params \"I will navigate to trash_bin\"))",
+          "(ros-message (step 5) (robot Justina) (action say) (params \"I will place orange at trash_bin\"))",
+          "(ros-message (step 6) (robot Justina) (action say) (params \"I will navigate to kitchen_table\"))",
+          "(ros-message (step 7) (robot Justina) (action say) (params \"I will search for cup\"))",
+          "(ros-message (step 8) (robot Justina) (action say) (params \"I will pick up cup\"))",
+          "(ros-message (step 9) (robot Justina) (action say) (params \"I will navigate to trash_bin\"))",
+          "(ros-message (step 10) (robot Justina) (action say) (params \"I will place cup at trash_bin\"))",
+          "(ros-message (step 1001) (robot Justina) (action go_to) (params \"desk\"))",
+          "(ros-message (step 1002) (robot Justina) (action say) (params \"I have arrived at desk\"))",
+          "(ros-message (step 1003) (robot Justina) (action find_object) (params \"orange_1\"))",
+          "(ros-message (step 1004) (robot Justina) (action take) (params \"orange_1\"))",
+          "(ros-message (step 1005) (robot Justina) (action say) (params \"I have picked up orange\"))",
+          "(ros-message (step 1006) (robot Justina) (action go_to) (params \"trash_bin\"))",
+          "(ros-message (step 1007) (robot Justina) (action find_space) (params \"container_down\"))",
+          "(ros-message (step 1008) (robot Justina) (action drop) (params \"orange_1\"))",
+          "(ros-message (step 1009) (robot Justina) (action say) (params \"I have placed orange\"))",
+          "(ros-message (step 1010) (robot Justina) (action go_to) (params \"kitchen_table\"))",
+          "(ros-message (step 1011) (robot Justina) (action say) (params \"I have arrived at kitchen_table\"))",
+          "(ros-message (step 1012) (robot Justina) (action align) (params \"table\"))",
+          "(ros-message (step 1013) (robot Justina) (action find_object) (params \"cup_1\"))",
+          "(ros-message (step 1014) (robot Justina) (action take) (params \"cup_1\"))",
+          "(ros-message (step 1015) (robot Justina) (action say) (params \"I have picked up cup\"))",
+          "(ros-message (step 1016) (robot Justina) (action go_to) (params \"trash_bin\"))",
+          "(ros-message (step 1017) (robot Justina) (action find_space) (params \"container_down\"))",
+          "(ros-message (step 1018) (robot Justina) (action drop) (params \"cup_1\"))",
+          "(ros-message (step 1019) (robot Justina) (action say) (params \"I have placed cup\"))",
+          "(ros-message (step 1020) (robot Justina) (action go_to) (params \"instruction_point\"))",
+          "(ros-message (step 1021) (robot Justina) (action say) (params \"task completed\"))"
+        ],
+        "plan_notes": [
+          {
+            "robot": "Justina",
+            "state": "GPSR_START"
+          },
+          {
+            "robot": "Justina",
+            "state": "GPSR_DONE"
+          }
+        ],
+        "rules_fired": 43,
+        "planning_done": true,
+        "remaining_goals": [],
+        "unsupported_goal": false,
+        "diagnostics": []
+      },
+      "version": "trash-place-specificity-1.1-20261111"
+    },
+    {
+      "run_id": "derived-trash-at-bb1b5a72-4c9a-4650-81be-c305d333bf4b",
+      "source_control_run_id": "bb1b5a72-4c9a-4650-81be-c305d333bf4b",
+      "case_id": "MAIN-024-S",
+      "goals_ref": [
+        "go(pantry)",
+        "find(banana, kind=object)",
+        "take(banana)",
+        "place(banana, at=trash bin)"
+      ],
+      "adapted_goals": [
+        {
+          "name": "go",
+          "target": "pantry",
+          "args": [
+            "pantry"
+          ],
+          "kwargs": {},
+          "kind": "location"
+        },
+        {
+          "name": "find",
+          "target": "banana",
+          "args": [
+            "banana"
+          ],
+          "kwargs": {
+            "kind": "object"
+          },
+          "kind": "object"
+        },
+        {
+          "name": "take",
+          "target": "banana",
+          "args": [
+            "banana"
+          ],
+          "kwargs": {},
+          "kind": "object"
+        },
+        {
+          "name": "place",
+          "target": "banana",
+          "args": [
+            "banana"
+          ],
+          "kwargs": {
+            "at": "trash_bin"
+          },
+          "kind": "location"
+        }
+      ],
+      "facts": [
+        "(gpsr-goal (step 1) (name go) (target \"pantry\") (kind location) (destination \"\") (relation \"\") (value \"\") (qualifier \"\"))",
+        "(gpsr-goal (step 2) (name find) (target \"banana\") (kind object) (destination \"\") (relation \"\") (value \"\") (qualifier \"\"))",
+        "(gpsr-goal (step 3) (name take) (target \"banana\") (kind object) (destination \"\") (relation \"\") (value \"\") (qualifier \"\"))",
+        "(gpsr-goal (step 4) (name place) (target \"banana\") (kind location) (destination \"trash_bin\") (relation \"at\") (value \"trash_bin\") (qualifier \"\"))"
+      ],
+      "plan": [
+        {
+          "step": 1,
+          "robot": "Justina",
+          "action": "say",
+          "params": [
+            "I will navigate to pantry"
+          ]
+        },
+        {
+          "step": 2,
+          "robot": "Justina",
+          "action": "say",
+          "params": [
+            "I will search for banana"
+          ]
+        },
+        {
+          "step": 3,
+          "robot": "Justina",
+          "action": "say",
+          "params": [
+            "I will pick up banana"
+          ]
+        },
+        {
+          "step": 4,
+          "robot": "Justina",
+          "action": "say",
+          "params": [
+            "I will navigate to trash_bin"
+          ]
+        },
+        {
+          "step": 5,
+          "robot": "Justina",
+          "action": "say",
+          "params": [
+            "I will place banana at trash_bin"
+          ]
+        },
+        {
+          "step": 1001,
+          "robot": "Justina",
+          "action": "go_to",
+          "params": [
+            "pantry"
+          ]
+        },
+        {
+          "step": 1002,
+          "robot": "Justina",
+          "action": "say",
+          "params": [
+            "I have arrived at pantry"
+          ]
+        },
+        {
+          "step": 1003,
+          "robot": "Justina",
+          "action": "find_object",
+          "params": [
+            "banana_1"
+          ]
+        },
+        {
+          "step": 1004,
+          "robot": "Justina",
+          "action": "take",
+          "params": [
+            "banana_1"
+          ]
+        },
+        {
+          "step": 1005,
+          "robot": "Justina",
+          "action": "say",
+          "params": [
+            "I have picked up banana"
+          ]
+        },
+        {
+          "step": 1006,
+          "robot": "Justina",
+          "action": "go_to",
+          "params": [
+            "trash_bin"
+          ]
+        },
+        {
+          "step": 1007,
+          "robot": "Justina",
+          "action": "find_space",
+          "params": [
+            "container_down"
+          ]
+        },
+        {
+          "step": 1008,
+          "robot": "Justina",
+          "action": "drop",
+          "params": [
+            "banana_1"
+          ]
+        },
+        {
+          "step": 1009,
+          "robot": "Justina",
+          "action": "say",
+          "params": [
+            "I have placed banana"
+          ]
+        },
+        {
+          "step": 1010,
+          "robot": "Justina",
+          "action": "go_to",
+          "params": [
+            "instruction_point"
+          ]
+        },
+        {
+          "step": 1011,
+          "robot": "Justina",
+          "action": "say",
+          "params": [
+            "task completed"
+          ]
+        }
+      ],
+      "plan_contract_valid": true,
+      "details": {
+        "clips_plan_raw": "==Justina GPSR_START==\nPaso 1: Justina say I will navigate to pantry\nPaso 2: Justina say I will search for banana\nPaso 3: Justina say I will pick up banana\nPaso 4: Justina say I will navigate to trash_bin\nPaso 5: Justina say I will place banana at trash_bin\nPaso 1001: Justina go_to pantry\nPaso 1002: Justina say I have arrived at pantry\nPaso 1003: Justina find_object banana_1\nPaso 1004: Justina take banana_1\nPaso 1005: Justina say I have picked up banana\nPaso 1006: Justina go_to trash_bin\nPaso 1007: Justina find_space container_down\nPaso 1008: Justina drop banana_1\nPaso 1009: Justina say I have placed banana\nPaso 1010: Justina go_to instruction_point\nPaso 1011: Justina say task completed\n==Justina GPSR_DONE==",
+        "ros_message_facts": [
+          "(ros-message (step 1) (robot Justina) (action say) (params \"I will navigate to pantry\"))",
+          "(ros-message (step 2) (robot Justina) (action say) (params \"I will search for banana\"))",
+          "(ros-message (step 3) (robot Justina) (action say) (params \"I will pick up banana\"))",
+          "(ros-message (step 4) (robot Justina) (action say) (params \"I will navigate to trash_bin\"))",
+          "(ros-message (step 5) (robot Justina) (action say) (params \"I will place banana at trash_bin\"))",
+          "(ros-message (step 1001) (robot Justina) (action go_to) (params \"pantry\"))",
+          "(ros-message (step 1002) (robot Justina) (action say) (params \"I have arrived at pantry\"))",
+          "(ros-message (step 1003) (robot Justina) (action find_object) (params \"banana_1\"))",
+          "(ros-message (step 1004) (robot Justina) (action take) (params \"banana_1\"))",
+          "(ros-message (step 1005) (robot Justina) (action say) (params \"I have picked up banana\"))",
+          "(ros-message (step 1006) (robot Justina) (action go_to) (params \"trash_bin\"))",
+          "(ros-message (step 1007) (robot Justina) (action find_space) (params \"container_down\"))",
+          "(ros-message (step 1008) (robot Justina) (action drop) (params \"banana_1\"))",
+          "(ros-message (step 1009) (robot Justina) (action say) (params \"I have placed banana\"))",
+          "(ros-message (step 1010) (robot Justina) (action go_to) (params \"instruction_point\"))",
+          "(ros-message (step 1011) (robot Justina) (action say) (params \"task completed\"))"
+        ],
+        "plan_notes": [
+          {
+            "robot": "Justina",
+            "state": "GPSR_START"
+          },
+          {
+            "robot": "Justina",
+            "state": "GPSR_DONE"
+          }
+        ],
+        "rules_fired": 24,
+        "planning_done": true,
+        "remaining_goals": [],
+        "unsupported_goal": false,
+        "diagnostics": []
+      },
+      "version": "trash-place-specificity-1.1-20261111"
+    },
+    {
+      "run_id": "derived-trash-at-068feb1e-eb01-478c-a49a-85edcb941348",
+      "source_control_run_id": "068feb1e-eb01-478c-a49a-85edcb941348",
+      "case_id": "MAIN-023-C",
+      "goals_ref": [
+        "go(desk)",
+        "find(apple, kind=object)",
+        "take(apple)",
+        "place(apple, at=trash bin)"
+      ],
+      "adapted_goals": [
+        {
+          "name": "go",
+          "target": "desk",
+          "args": [
+            "desk"
+          ],
+          "kwargs": {},
+          "kind": "location"
+        },
+        {
+          "name": "find",
+          "target": "apple",
+          "args": [
+            "apple"
+          ],
+          "kwargs": {
+            "kind": "object"
+          },
+          "kind": "object"
+        },
+        {
+          "name": "take",
+          "target": "apple",
+          "args": [
+            "apple"
+          ],
+          "kwargs": {},
+          "kind": "object"
+        },
+        {
+          "name": "place",
+          "target": "apple",
+          "args": [
+            "apple"
+          ],
+          "kwargs": {
+            "at": "trash_bin"
+          },
+          "kind": "location"
+        }
+      ],
+      "facts": [
+        "(gpsr-goal (step 1) (name go) (target \"desk\") (kind location) (destination \"\") (relation \"\") (value \"\") (qualifier \"\"))",
+        "(gpsr-goal (step 2) (name find) (target \"apple\") (kind object) (destination \"\") (relation \"\") (value \"\") (qualifier \"\"))",
+        "(gpsr-goal (step 3) (name take) (target \"apple\") (kind object) (destination \"\") (relation \"\") (value \"\") (qualifier \"\"))",
+        "(gpsr-goal (step 4) (name place) (target \"apple\") (kind location) (destination \"trash_bin\") (relation \"at\") (value \"trash_bin\") (qualifier \"\"))"
+      ],
+      "plan": [
+        {
+          "step": 1,
+          "robot": "Justina",
+          "action": "say",
+          "params": [
+            "I will navigate to desk"
+          ]
+        },
+        {
+          "step": 2,
+          "robot": "Justina",
+          "action": "say",
+          "params": [
+            "I will search for apple"
+          ]
+        },
+        {
+          "step": 3,
+          "robot": "Justina",
+          "action": "say",
+          "params": [
+            "I will pick up apple"
+          ]
+        },
+        {
+          "step": 4,
+          "robot": "Justina",
+          "action": "say",
+          "params": [
+            "I will navigate to trash_bin"
+          ]
+        },
+        {
+          "step": 5,
+          "robot": "Justina",
+          "action": "say",
+          "params": [
+            "I will place apple at trash_bin"
+          ]
+        },
+        {
+          "step": 1001,
+          "robot": "Justina",
+          "action": "go_to",
+          "params": [
+            "desk"
+          ]
+        },
+        {
+          "step": 1002,
+          "robot": "Justina",
+          "action": "say",
+          "params": [
+            "I have arrived at desk"
+          ]
+        },
+        {
+          "step": 1003,
+          "robot": "Justina",
+          "action": "find_object",
+          "params": [
+            "apple_1"
+          ]
+        },
+        {
+          "step": 1004,
+          "robot": "Justina",
+          "action": "take",
+          "params": [
+            "apple_1"
+          ]
+        },
+        {
+          "step": 1005,
+          "robot": "Justina",
+          "action": "say",
+          "params": [
+            "I have picked up apple"
+          ]
+        },
+        {
+          "step": 1006,
+          "robot": "Justina",
+          "action": "go_to",
+          "params": [
+            "trash_bin"
+          ]
+        },
+        {
+          "step": 1007,
+          "robot": "Justina",
+          "action": "find_space",
+          "params": [
+            "container_down"
+          ]
+        },
+        {
+          "step": 1008,
+          "robot": "Justina",
+          "action": "drop",
+          "params": [
+            "apple_1"
+          ]
+        },
+        {
+          "step": 1009,
+          "robot": "Justina",
+          "action": "say",
+          "params": [
+            "I have placed apple"
+          ]
+        },
+        {
+          "step": 1010,
+          "robot": "Justina",
+          "action": "go_to",
+          "params": [
+            "instruction_point"
+          ]
+        },
+        {
+          "step": 1011,
+          "robot": "Justina",
+          "action": "say",
+          "params": [
+            "task completed"
+          ]
+        }
+      ],
+      "plan_contract_valid": true,
+      "details": {
+        "clips_plan_raw": "==Justina GPSR_START==\nPaso 1: Justina say I will navigate to desk\nPaso 2: Justina say I will search for apple\nPaso 3: Justina say I will pick up apple\nPaso 4: Justina say I will navigate to trash_bin\nPaso 5: Justina say I will place apple at trash_bin\nPaso 1001: Justina go_to desk\nPaso 1002: Justina say I have arrived at desk\nPaso 1003: Justina find_object apple_1\nPaso 1004: Justina take apple_1\nPaso 1005: Justina say I have picked up apple\nPaso 1006: Justina go_to trash_bin\nPaso 1007: Justina find_space container_down\nPaso 1008: Justina drop apple_1\nPaso 1009: Justina say I have placed apple\nPaso 1010: Justina go_to instruction_point\nPaso 1011: Justina say task completed\n==Justina GPSR_DONE==",
+        "ros_message_facts": [
+          "(ros-message (step 1) (robot Justina) (action say) (params \"I will navigate to desk\"))",
+          "(ros-message (step 2) (robot Justina) (action say) (params \"I will search for apple\"))",
+          "(ros-message (step 3) (robot Justina) (action say) (params \"I will pick up apple\"))",
+          "(ros-message (step 4) (robot Justina) (action say) (params \"I will navigate to trash_bin\"))",
+          "(ros-message (step 5) (robot Justina) (action say) (params \"I will place apple at trash_bin\"))",
+          "(ros-message (step 1001) (robot Justina) (action go_to) (params \"desk\"))",
+          "(ros-message (step 1002) (robot Justina) (action say) (params \"I have arrived at desk\"))",
+          "(ros-message (step 1003) (robot Justina) (action find_object) (params \"apple_1\"))",
+          "(ros-message (step 1004) (robot Justina) (action take) (params \"apple_1\"))",
+          "(ros-message (step 1005) (robot Justina) (action say) (params \"I have picked up apple\"))",
+          "(ros-message (step 1006) (robot Justina) (action go_to) (params \"trash_bin\"))",
+          "(ros-message (step 1007) (robot Justina) (action find_space) (params \"container_down\"))",
+          "(ros-message (step 1008) (robot Justina) (action drop) (params \"apple_1\"))",
+          "(ros-message (step 1009) (robot Justina) (action say) (params \"I have placed apple\"))",
+          "(ros-message (step 1010) (robot Justina) (action go_to) (params \"instruction_point\"))",
+          "(ros-message (step 1011) (robot Justina) (action say) (params \"task completed\"))"
+        ],
+        "plan_notes": [
+          {
+            "robot": "Justina",
+            "state": "GPSR_START"
+          },
+          {
+            "robot": "Justina",
+            "state": "GPSR_DONE"
+          }
+        ],
+        "rules_fired": 24,
+        "planning_done": true,
+        "remaining_goals": [],
+        "unsupported_goal": false,
+        "diagnostics": []
+      },
+      "version": "trash-place-specificity-1.1-20261111"
+    },
+    {
+      "run_id": "derived-trash-at-68fb24ec-6a0c-45a6-815a-874acd32d829",
+      "source_control_run_id": "68fb24ec-6a0c-45a6-815a-874acd32d829",
+      "case_id": "MAIN-024-C",
+      "goals_ref": [
+        "go(pantry)",
+        "find(banana, kind=object)",
+        "take(banana)",
+        "place(banana, at=trash bin)"
+      ],
+      "adapted_goals": [
+        {
+          "name": "go",
+          "target": "pantry",
+          "args": [
+            "pantry"
+          ],
+          "kwargs": {},
+          "kind": "location"
+        },
+        {
+          "name": "find",
+          "target": "banana",
+          "args": [
+            "banana"
+          ],
+          "kwargs": {
+            "kind": "object"
+          },
+          "kind": "object"
+        },
+        {
+          "name": "take",
+          "target": "banana",
+          "args": [
+            "banana"
+          ],
+          "kwargs": {},
+          "kind": "object"
+        },
+        {
+          "name": "place",
+          "target": "banana",
+          "args": [
+            "banana"
+          ],
+          "kwargs": {
+            "at": "trash_bin"
+          },
+          "kind": "location"
+        }
+      ],
+      "facts": [
+        "(gpsr-goal (step 1) (name go) (target \"pantry\") (kind location) (destination \"\") (relation \"\") (value \"\") (qualifier \"\"))",
+        "(gpsr-goal (step 2) (name find) (target \"banana\") (kind object) (destination \"\") (relation \"\") (value \"\") (qualifier \"\"))",
+        "(gpsr-goal (step 3) (name take) (target \"banana\") (kind object) (destination \"\") (relation \"\") (value \"\") (qualifier \"\"))",
+        "(gpsr-goal (step 4) (name place) (target \"banana\") (kind location) (destination \"trash_bin\") (relation \"at\") (value \"trash_bin\") (qualifier \"\"))"
+      ],
+      "plan": [
+        {
+          "step": 1,
+          "robot": "Justina",
+          "action": "say",
+          "params": [
+            "I will navigate to pantry"
+          ]
+        },
+        {
+          "step": 2,
+          "robot": "Justina",
+          "action": "say",
+          "params": [
+            "I will search for banana"
+          ]
+        },
+        {
+          "step": 3,
+          "robot": "Justina",
+          "action": "say",
+          "params": [
+            "I will pick up banana"
+          ]
+        },
+        {
+          "step": 4,
+          "robot": "Justina",
+          "action": "say",
+          "params": [
+            "I will navigate to trash_bin"
+          ]
+        },
+        {
+          "step": 5,
+          "robot": "Justina",
+          "action": "say",
+          "params": [
+            "I will place banana at trash_bin"
+          ]
+        },
+        {
+          "step": 1001,
+          "robot": "Justina",
+          "action": "go_to",
+          "params": [
+            "pantry"
+          ]
+        },
+        {
+          "step": 1002,
+          "robot": "Justina",
+          "action": "say",
+          "params": [
+            "I have arrived at pantry"
+          ]
+        },
+        {
+          "step": 1003,
+          "robot": "Justina",
+          "action": "find_object",
+          "params": [
+            "banana_1"
+          ]
+        },
+        {
+          "step": 1004,
+          "robot": "Justina",
+          "action": "take",
+          "params": [
+            "banana_1"
+          ]
+        },
+        {
+          "step": 1005,
+          "robot": "Justina",
+          "action": "say",
+          "params": [
+            "I have picked up banana"
+          ]
+        },
+        {
+          "step": 1006,
+          "robot": "Justina",
+          "action": "go_to",
+          "params": [
+            "trash_bin"
+          ]
+        },
+        {
+          "step": 1007,
+          "robot": "Justina",
+          "action": "find_space",
+          "params": [
+            "container_down"
+          ]
+        },
+        {
+          "step": 1008,
+          "robot": "Justina",
+          "action": "drop",
+          "params": [
+            "banana_1"
+          ]
+        },
+        {
+          "step": 1009,
+          "robot": "Justina",
+          "action": "say",
+          "params": [
+            "I have placed banana"
+          ]
+        },
+        {
+          "step": 1010,
+          "robot": "Justina",
+          "action": "go_to",
+          "params": [
+            "instruction_point"
+          ]
+        },
+        {
+          "step": 1011,
+          "robot": "Justina",
+          "action": "say",
+          "params": [
+            "task completed"
+          ]
+        }
+      ],
+      "plan_contract_valid": true,
+      "details": {
+        "clips_plan_raw": "==Justina GPSR_START==\nPaso 1: Justina say I will navigate to pantry\nPaso 2: Justina say I will search for banana\nPaso 3: Justina say I will pick up banana\nPaso 4: Justina say I will navigate to trash_bin\nPaso 5: Justina say I will place banana at trash_bin\nPaso 1001: Justina go_to pantry\nPaso 1002: Justina say I have arrived at pantry\nPaso 1003: Justina find_object banana_1\nPaso 1004: Justina take banana_1\nPaso 1005: Justina say I have picked up banana\nPaso 1006: Justina go_to trash_bin\nPaso 1007: Justina find_space container_down\nPaso 1008: Justina drop banana_1\nPaso 1009: Justina say I have placed banana\nPaso 1010: Justina go_to instruction_point\nPaso 1011: Justina say task completed\n==Justina GPSR_DONE==",
+        "ros_message_facts": [
+          "(ros-message (step 1) (robot Justina) (action say) (params \"I will navigate to pantry\"))",
+          "(ros-message (step 2) (robot Justina) (action say) (params \"I will search for banana\"))",
+          "(ros-message (step 3) (robot Justina) (action say) (params \"I will pick up banana\"))",
+          "(ros-message (step 4) (robot Justina) (action say) (params \"I will navigate to trash_bin\"))",
+          "(ros-message (step 5) (robot Justina) (action say) (params \"I will place banana at trash_bin\"))",
+          "(ros-message (step 1001) (robot Justina) (action go_to) (params \"pantry\"))",
+          "(ros-message (step 1002) (robot Justina) (action say) (params \"I have arrived at pantry\"))",
+          "(ros-message (step 1003) (robot Justina) (action find_object) (params \"banana_1\"))",
+          "(ros-message (step 1004) (robot Justina) (action take) (params \"banana_1\"))",
+          "(ros-message (step 1005) (robot Justina) (action say) (params \"I have picked up banana\"))",
+          "(ros-message (step 1006) (robot Justina) (action go_to) (params \"trash_bin\"))",
+          "(ros-message (step 1007) (robot Justina) (action find_space) (params \"container_down\"))",
+          "(ros-message (step 1008) (robot Justina) (action drop) (params \"banana_1\"))",
+          "(ros-message (step 1009) (robot Justina) (action say) (params \"I have placed banana\"))",
+          "(ros-message (step 1010) (robot Justina) (action go_to) (params \"instruction_point\"))",
+          "(ros-message (step 1011) (robot Justina) (action say) (params \"task completed\"))"
+        ],
+        "plan_notes": [
+          {
+            "robot": "Justina",
+            "state": "GPSR_START"
+          },
+          {
+            "robot": "Justina",
+            "state": "GPSR_DONE"
+          }
+        ],
+        "rules_fired": 24,
+        "planning_done": true,
+        "remaining_goals": [],
+        "unsupported_goal": false,
+        "diagnostics": []
+      },
+      "version": "trash-place-specificity-1.1-20261111"
+    },
+    {
+      "run_id": "derived-trash-at-9215bc8e-8f64-4c91-ba04-1592625ec09e",
+      "source_control_run_id": "9215bc8e-8f64-4c91-ba04-1592625ec09e",
+      "case_id": "MAIN-023-S",
+      "goals_ref": [
+        "go(desk)",
+        "find(apple, kind=object)",
+        "take(apple)",
+        "place(apple, at=trash bin)"
+      ],
+      "adapted_goals": [
+        {
+          "name": "go",
+          "target": "desk",
+          "args": [
+            "desk"
+          ],
+          "kwargs": {},
+          "kind": "location"
+        },
+        {
+          "name": "find",
+          "target": "apple",
+          "args": [
+            "apple"
+          ],
+          "kwargs": {
+            "kind": "object"
+          },
+          "kind": "object"
+        },
+        {
+          "name": "take",
+          "target": "apple",
+          "args": [
+            "apple"
+          ],
+          "kwargs": {},
+          "kind": "object"
+        },
+        {
+          "name": "place",
+          "target": "apple",
+          "args": [
+            "apple"
+          ],
+          "kwargs": {
+            "at": "trash_bin"
+          },
+          "kind": "location"
+        }
+      ],
+      "facts": [
+        "(gpsr-goal (step 1) (name go) (target \"desk\") (kind location) (destination \"\") (relation \"\") (value \"\") (qualifier \"\"))",
+        "(gpsr-goal (step 2) (name find) (target \"apple\") (kind object) (destination \"\") (relation \"\") (value \"\") (qualifier \"\"))",
+        "(gpsr-goal (step 3) (name take) (target \"apple\") (kind object) (destination \"\") (relation \"\") (value \"\") (qualifier \"\"))",
+        "(gpsr-goal (step 4) (name place) (target \"apple\") (kind location) (destination \"trash_bin\") (relation \"at\") (value \"trash_bin\") (qualifier \"\"))"
+      ],
+      "plan": [
+        {
+          "step": 1,
+          "robot": "Justina",
+          "action": "say",
+          "params": [
+            "I will navigate to desk"
+          ]
+        },
+        {
+          "step": 2,
+          "robot": "Justina",
+          "action": "say",
+          "params": [
+            "I will search for apple"
+          ]
+        },
+        {
+          "step": 3,
+          "robot": "Justina",
+          "action": "say",
+          "params": [
+            "I will pick up apple"
+          ]
+        },
+        {
+          "step": 4,
+          "robot": "Justina",
+          "action": "say",
+          "params": [
+            "I will navigate to trash_bin"
+          ]
+        },
+        {
+          "step": 5,
+          "robot": "Justina",
+          "action": "say",
+          "params": [
+            "I will place apple at trash_bin"
+          ]
+        },
+        {
+          "step": 1001,
+          "robot": "Justina",
+          "action": "go_to",
+          "params": [
+            "desk"
+          ]
+        },
+        {
+          "step": 1002,
+          "robot": "Justina",
+          "action": "say",
+          "params": [
+            "I have arrived at desk"
+          ]
+        },
+        {
+          "step": 1003,
+          "robot": "Justina",
+          "action": "find_object",
+          "params": [
+            "apple_1"
+          ]
+        },
+        {
+          "step": 1004,
+          "robot": "Justina",
+          "action": "take",
+          "params": [
+            "apple_1"
+          ]
+        },
+        {
+          "step": 1005,
+          "robot": "Justina",
+          "action": "say",
+          "params": [
+            "I have picked up apple"
+          ]
+        },
+        {
+          "step": 1006,
+          "robot": "Justina",
+          "action": "go_to",
+          "params": [
+            "trash_bin"
+          ]
+        },
+        {
+          "step": 1007,
+          "robot": "Justina",
+          "action": "find_space",
+          "params": [
+            "container_down"
+          ]
+        },
+        {
+          "step": 1008,
+          "robot": "Justina",
+          "action": "drop",
+          "params": [
+            "apple_1"
+          ]
+        },
+        {
+          "step": 1009,
+          "robot": "Justina",
+          "action": "say",
+          "params": [
+            "I have placed apple"
+          ]
+        },
+        {
+          "step": 1010,
+          "robot": "Justina",
+          "action": "go_to",
+          "params": [
+            "instruction_point"
+          ]
+        },
+        {
+          "step": 1011,
+          "robot": "Justina",
+          "action": "say",
+          "params": [
+            "task completed"
+          ]
+        }
+      ],
+      "plan_contract_valid": true,
+      "details": {
+        "clips_plan_raw": "==Justina GPSR_START==\nPaso 1: Justina say I will navigate to desk\nPaso 2: Justina say I will search for apple\nPaso 3: Justina say I will pick up apple\nPaso 4: Justina say I will navigate to trash_bin\nPaso 5: Justina say I will place apple at trash_bin\nPaso 1001: Justina go_to desk\nPaso 1002: Justina say I have arrived at desk\nPaso 1003: Justina find_object apple_1\nPaso 1004: Justina take apple_1\nPaso 1005: Justina say I have picked up apple\nPaso 1006: Justina go_to trash_bin\nPaso 1007: Justina find_space container_down\nPaso 1008: Justina drop apple_1\nPaso 1009: Justina say I have placed apple\nPaso 1010: Justina go_to instruction_point\nPaso 1011: Justina say task completed\n==Justina GPSR_DONE==",
+        "ros_message_facts": [
+          "(ros-message (step 1) (robot Justina) (action say) (params \"I will navigate to desk\"))",
+          "(ros-message (step 2) (robot Justina) (action say) (params \"I will search for apple\"))",
+          "(ros-message (step 3) (robot Justina) (action say) (params \"I will pick up apple\"))",
+          "(ros-message (step 4) (robot Justina) (action say) (params \"I will navigate to trash_bin\"))",
+          "(ros-message (step 5) (robot Justina) (action say) (params \"I will place apple at trash_bin\"))",
+          "(ros-message (step 1001) (robot Justina) (action go_to) (params \"desk\"))",
+          "(ros-message (step 1002) (robot Justina) (action say) (params \"I have arrived at desk\"))",
+          "(ros-message (step 1003) (robot Justina) (action find_object) (params \"apple_1\"))",
+          "(ros-message (step 1004) (robot Justina) (action take) (params \"apple_1\"))",
+          "(ros-message (step 1005) (robot Justina) (action say) (params \"I have picked up apple\"))",
+          "(ros-message (step 1006) (robot Justina) (action go_to) (params \"trash_bin\"))",
+          "(ros-message (step 1007) (robot Justina) (action find_space) (params \"container_down\"))",
+          "(ros-message (step 1008) (robot Justina) (action drop) (params \"apple_1\"))",
+          "(ros-message (step 1009) (robot Justina) (action say) (params \"I have placed apple\"))",
+          "(ros-message (step 1010) (robot Justina) (action go_to) (params \"instruction_point\"))",
+          "(ros-message (step 1011) (robot Justina) (action say) (params \"task completed\"))"
+        ],
+        "plan_notes": [
+          {
+            "robot": "Justina",
+            "state": "GPSR_START"
+          },
+          {
+            "robot": "Justina",
+            "state": "GPSR_DONE"
+          }
+        ],
+        "rules_fired": 24,
+        "planning_done": true,
+        "remaining_goals": [],
+        "unsupported_goal": false,
+        "diagnostics": []
+      },
+      "version": "trash-place-specificity-1.1-20261111"
+    },
+    {
+      "run_id": "derived-trash-at-98510564-89c9-422f-8add-9db83f94bbfe",
+      "source_control_run_id": "98510564-89c9-422f-8add-9db83f94bbfe",
+      "case_id": "MAIN-024-L",
+      "goals_ref": [
+        "go(pantry)",
+        "find(banana, kind=object)",
+        "take(banana)",
+        "place(banana, at=trash bin)"
+      ],
+      "adapted_goals": [
+        {
+          "name": "go",
+          "target": "pantry",
+          "args": [
+            "pantry"
+          ],
+          "kwargs": {},
+          "kind": "location"
+        },
+        {
+          "name": "find",
+          "target": "banana",
+          "args": [
+            "banana"
+          ],
+          "kwargs": {
+            "kind": "object"
+          },
+          "kind": "object"
+        },
+        {
+          "name": "take",
+          "target": "banana",
+          "args": [
+            "banana"
+          ],
+          "kwargs": {},
+          "kind": "object"
+        },
+        {
+          "name": "place",
+          "target": "banana",
+          "args": [
+            "banana"
+          ],
+          "kwargs": {
+            "at": "trash_bin"
+          },
+          "kind": "location"
+        }
+      ],
+      "facts": [
+        "(gpsr-goal (step 1) (name go) (target \"pantry\") (kind location) (destination \"\") (relation \"\") (value \"\") (qualifier \"\"))",
+        "(gpsr-goal (step 2) (name find) (target \"banana\") (kind object) (destination \"\") (relation \"\") (value \"\") (qualifier \"\"))",
+        "(gpsr-goal (step 3) (name take) (target \"banana\") (kind object) (destination \"\") (relation \"\") (value \"\") (qualifier \"\"))",
+        "(gpsr-goal (step 4) (name place) (target \"banana\") (kind location) (destination \"trash_bin\") (relation \"at\") (value \"trash_bin\") (qualifier \"\"))"
+      ],
+      "plan": [
+        {
+          "step": 1,
+          "robot": "Justina",
+          "action": "say",
+          "params": [
+            "I will navigate to pantry"
+          ]
+        },
+        {
+          "step": 2,
+          "robot": "Justina",
+          "action": "say",
+          "params": [
+            "I will search for banana"
+          ]
+        },
+        {
+          "step": 3,
+          "robot": "Justina",
+          "action": "say",
+          "params": [
+            "I will pick up banana"
+          ]
+        },
+        {
+          "step": 4,
+          "robot": "Justina",
+          "action": "say",
+          "params": [
+            "I will navigate to trash_bin"
+          ]
+        },
+        {
+          "step": 5,
+          "robot": "Justina",
+          "action": "say",
+          "params": [
+            "I will place banana at trash_bin"
+          ]
+        },
+        {
+          "step": 1001,
+          "robot": "Justina",
+          "action": "go_to",
+          "params": [
+            "pantry"
+          ]
+        },
+        {
+          "step": 1002,
+          "robot": "Justina",
+          "action": "say",
+          "params": [
+            "I have arrived at pantry"
+          ]
+        },
+        {
+          "step": 1003,
+          "robot": "Justina",
+          "action": "find_object",
+          "params": [
+            "banana_1"
+          ]
+        },
+        {
+          "step": 1004,
+          "robot": "Justina",
+          "action": "take",
+          "params": [
+            "banana_1"
+          ]
+        },
+        {
+          "step": 1005,
+          "robot": "Justina",
+          "action": "say",
+          "params": [
+            "I have picked up banana"
+          ]
+        },
+        {
+          "step": 1006,
+          "robot": "Justina",
+          "action": "go_to",
+          "params": [
+            "trash_bin"
+          ]
+        },
+        {
+          "step": 1007,
+          "robot": "Justina",
+          "action": "find_space",
+          "params": [
+            "container_down"
+          ]
+        },
+        {
+          "step": 1008,
+          "robot": "Justina",
+          "action": "drop",
+          "params": [
+            "banana_1"
+          ]
+        },
+        {
+          "step": 1009,
+          "robot": "Justina",
+          "action": "say",
+          "params": [
+            "I have placed banana"
+          ]
+        },
+        {
+          "step": 1010,
+          "robot": "Justina",
+          "action": "go_to",
+          "params": [
+            "instruction_point"
+          ]
+        },
+        {
+          "step": 1011,
+          "robot": "Justina",
+          "action": "say",
+          "params": [
+            "task completed"
+          ]
+        }
+      ],
+      "plan_contract_valid": true,
+      "details": {
+        "clips_plan_raw": "==Justina GPSR_START==\nPaso 1: Justina say I will navigate to pantry\nPaso 2: Justina say I will search for banana\nPaso 3: Justina say I will pick up banana\nPaso 4: Justina say I will navigate to trash_bin\nPaso 5: Justina say I will place banana at trash_bin\nPaso 1001: Justina go_to pantry\nPaso 1002: Justina say I have arrived at pantry\nPaso 1003: Justina find_object banana_1\nPaso 1004: Justina take banana_1\nPaso 1005: Justina say I have picked up banana\nPaso 1006: Justina go_to trash_bin\nPaso 1007: Justina find_space container_down\nPaso 1008: Justina drop banana_1\nPaso 1009: Justina say I have placed banana\nPaso 1010: Justina go_to instruction_point\nPaso 1011: Justina say task completed\n==Justina GPSR_DONE==",
+        "ros_message_facts": [
+          "(ros-message (step 1) (robot Justina) (action say) (params \"I will navigate to pantry\"))",
+          "(ros-message (step 2) (robot Justina) (action say) (params \"I will search for banana\"))",
+          "(ros-message (step 3) (robot Justina) (action say) (params \"I will pick up banana\"))",
+          "(ros-message (step 4) (robot Justina) (action say) (params \"I will navigate to trash_bin\"))",
+          "(ros-message (step 5) (robot Justina) (action say) (params \"I will place banana at trash_bin\"))",
+          "(ros-message (step 1001) (robot Justina) (action go_to) (params \"pantry\"))",
+          "(ros-message (step 1002) (robot Justina) (action say) (params \"I have arrived at pantry\"))",
+          "(ros-message (step 1003) (robot Justina) (action find_object) (params \"banana_1\"))",
+          "(ros-message (step 1004) (robot Justina) (action take) (params \"banana_1\"))",
+          "(ros-message (step 1005) (robot Justina) (action say) (params \"I have picked up banana\"))",
+          "(ros-message (step 1006) (robot Justina) (action go_to) (params \"trash_bin\"))",
+          "(ros-message (step 1007) (robot Justina) (action find_space) (params \"container_down\"))",
+          "(ros-message (step 1008) (robot Justina) (action drop) (params \"banana_1\"))",
+          "(ros-message (step 1009) (robot Justina) (action say) (params \"I have placed banana\"))",
+          "(ros-message (step 1010) (robot Justina) (action go_to) (params \"instruction_point\"))",
+          "(ros-message (step 1011) (robot Justina) (action say) (params \"task completed\"))"
+        ],
+        "plan_notes": [
+          {
+            "robot": "Justina",
+            "state": "GPSR_START"
+          },
+          {
+            "robot": "Justina",
+            "state": "GPSR_DONE"
+          }
+        ],
+        "rules_fired": 24,
+        "planning_done": true,
+        "remaining_goals": [],
+        "unsupported_goal": false,
+        "diagnostics": []
+      },
+      "version": "trash-place-specificity-1.1-20261111"
+    },
+    {
+      "run_id": "derived-trash-at-edd9e0ff-870c-4386-b18e-e079b757b73c",
+      "source_control_run_id": "edd9e0ff-870c-4386-b18e-e079b757b73c",
+      "case_id": "COMP-014-C",
+      "goals_ref": [
+        "go(pantry)",
+        "find(banana, kind=object)",
+        "take(banana)",
+        "place(banana, at=trash bin)",
+        "go(kitchen_table)",
+        "find(bowl, kind=object)",
+        "take(bowl)",
+        "deliver(bowl, to=me)"
+      ],
+      "adapted_goals": [
+        {
+          "name": "go",
+          "target": "pantry",
+          "args": [
+            "pantry"
+          ],
+          "kwargs": {},
+          "kind": "location"
+        },
+        {
+          "name": "find",
+          "target": "banana",
+          "args": [
+            "banana"
+          ],
+          "kwargs": {
+            "kind": "object"
+          },
+          "kind": "object"
+        },
+        {
+          "name": "take",
+          "target": "banana",
+          "args": [
+            "banana"
+          ],
+          "kwargs": {},
+          "kind": "object"
+        },
+        {
+          "name": "place",
+          "target": "banana",
+          "args": [
+            "banana"
+          ],
+          "kwargs": {
+            "at": "trash_bin"
+          },
+          "kind": "location"
+        },
+        {
+          "name": "go",
+          "target": "kitchen_table",
+          "args": [
+            "kitchen_table"
+          ],
+          "kwargs": {},
+          "kind": "location"
+        },
+        {
+          "name": "find",
+          "target": "bowl",
+          "args": [
+            "bowl"
+          ],
+          "kwargs": {
+            "kind": "object"
+          },
+          "kind": "object"
+        },
+        {
+          "name": "take",
+          "target": "bowl",
+          "args": [
+            "bowl"
+          ],
+          "kwargs": {},
+          "kind": "object"
+        },
+        {
+          "name": "deliver",
+          "target": "bowl",
+          "args": [
+            "bowl"
+          ],
+          "kwargs": {
+            "to": "me"
+          },
+          "kind": "object"
+        }
+      ],
+      "facts": [
+        "(gpsr-goal (step 1) (name go) (target \"pantry\") (kind location) (destination \"\") (relation \"\") (value \"\") (qualifier \"\"))",
+        "(gpsr-goal (step 2) (name find) (target \"banana\") (kind object) (destination \"\") (relation \"\") (value \"\") (qualifier \"\"))",
+        "(gpsr-goal (step 3) (name take) (target \"banana\") (kind object) (destination \"\") (relation \"\") (value \"\") (qualifier \"\"))",
+        "(gpsr-goal (step 4) (name place) (target \"banana\") (kind location) (destination \"trash_bin\") (relation \"at\") (value \"trash_bin\") (qualifier \"\"))",
+        "(gpsr-goal (step 5) (name go) (target \"kitchen_table\") (kind location) (destination \"\") (relation \"\") (value \"\") (qualifier \"\"))",
+        "(gpsr-goal (step 6) (name find) (target \"bowl\") (kind object) (destination \"\") (relation \"\") (value \"\") (qualifier \"\"))",
+        "(gpsr-goal (step 7) (name take) (target \"bowl\") (kind object) (destination \"\") (relation \"\") (value \"\") (qualifier \"\"))",
+        "(gpsr-goal (step 8) (name deliver) (target \"bowl\") (kind object) (destination \"me\") (relation \"to\") (value \"me\") (qualifier \"\"))"
+      ],
+      "plan": [
+        {
+          "step": 1,
+          "robot": "Justina",
+          "action": "say",
+          "params": [
+            "I will navigate to pantry"
+          ]
+        },
+        {
+          "step": 2,
+          "robot": "Justina",
+          "action": "say",
+          "params": [
+            "I will search for banana"
+          ]
+        },
+        {
+          "step": 3,
+          "robot": "Justina",
+          "action": "say",
+          "params": [
+            "I will pick up banana"
+          ]
+        },
+        {
+          "step": 4,
+          "robot": "Justina",
+          "action": "say",
+          "params": [
+            "I will navigate to trash_bin"
+          ]
+        },
+        {
+          "step": 5,
+          "robot": "Justina",
+          "action": "say",
+          "params": [
+            "I will place banana at trash_bin"
+          ]
+        },
+        {
+          "step": 6,
+          "robot": "Justina",
+          "action": "say",
+          "params": [
+            "I will navigate to kitchen_table"
+          ]
+        },
+        {
+          "step": 7,
+          "robot": "Justina",
+          "action": "say",
+          "params": [
+            "I will search for bowl"
+          ]
+        },
+        {
+          "step": 8,
+          "robot": "Justina",
+          "action": "say",
+          "params": [
+            "I will pick up bowl"
+          ]
+        },
+        {
+          "step": 9,
+          "robot": "Justina",
+          "action": "say",
+          "params": [
+            "I will return to the instruction point"
+          ]
+        },
+        {
+          "step": 10,
+          "robot": "Justina",
+          "action": "say",
+          "params": [
+            "I will deliver bowl to you"
+          ]
+        },
+        {
+          "step": 1001,
+          "robot": "Justina",
+          "action": "go_to",
+          "params": [
+            "pantry"
+          ]
+        },
+        {
+          "step": 1002,
+          "robot": "Justina",
+          "action": "say",
+          "params": [
+            "I have arrived at pantry"
+          ]
+        },
+        {
+          "step": 1003,
+          "robot": "Justina",
+          "action": "find_object",
+          "params": [
+            "banana_1"
+          ]
+        },
+        {
+          "step": 1004,
+          "robot": "Justina",
+          "action": "take",
+          "params": [
+            "banana_1"
+          ]
+        },
+        {
+          "step": 1005,
+          "robot": "Justina",
+          "action": "say",
+          "params": [
+            "I have picked up banana"
+          ]
+        },
+        {
+          "step": 1006,
+          "robot": "Justina",
+          "action": "go_to",
+          "params": [
+            "trash_bin"
+          ]
+        },
+        {
+          "step": 1007,
+          "robot": "Justina",
+          "action": "find_space",
+          "params": [
+            "container_down"
+          ]
+        },
+        {
+          "step": 1008,
+          "robot": "Justina",
+          "action": "drop",
+          "params": [
+            "banana_1"
+          ]
+        },
+        {
+          "step": 1009,
+          "robot": "Justina",
+          "action": "say",
+          "params": [
+            "I have placed banana"
+          ]
+        },
+        {
+          "step": 1010,
+          "robot": "Justina",
+          "action": "go_to",
+          "params": [
+            "kitchen_table"
+          ]
+        },
+        {
+          "step": 1011,
+          "robot": "Justina",
+          "action": "say",
+          "params": [
+            "I have arrived at kitchen_table"
+          ]
+        },
+        {
+          "step": 1012,
+          "robot": "Justina",
+          "action": "align",
+          "params": [
+            "table"
+          ]
+        },
+        {
+          "step": 1013,
+          "robot": "Justina",
+          "action": "find_object",
+          "params": [
+            "bowl_1"
+          ]
+        },
+        {
+          "step": 1014,
+          "robot": "Justina",
+          "action": "take",
+          "params": [
+            "bowl_1"
+          ]
+        },
+        {
+          "step": 1015,
+          "robot": "Justina",
+          "action": "say",
+          "params": [
+            "I have picked up bowl"
+          ]
+        },
+        {
+          "step": 1016,
+          "robot": "Justina",
+          "action": "go_to",
+          "params": [
+            "instruction_point"
+          ]
+        },
+        {
+          "step": 1017,
+          "robot": "Justina",
+          "action": "approach",
+          "params": [
+            "host_1"
+          ]
+        },
+        {
+          "step": 1018,
+          "robot": "Justina",
+          "action": "give",
+          "params": [
+            "bowl_1"
+          ]
+        },
+        {
+          "step": 1019,
+          "robot": "Justina",
+          "action": "say",
+          "params": [
+            "I have delivered bowl"
+          ]
+        },
+        {
+          "step": 1020,
+          "robot": "Justina",
+          "action": "say",
+          "params": [
+            "task completed"
+          ]
+        }
+      ],
+      "plan_contract_valid": true,
+      "details": {
+        "clips_plan_raw": "==Justina GPSR_START==\nPaso 1: Justina say I will navigate to pantry\nPaso 2: Justina say I will search for banana\nPaso 3: Justina say I will pick up banana\nPaso 4: Justina say I will navigate to trash_bin\nPaso 5: Justina say I will place banana at trash_bin\nPaso 6: Justina say I will navigate to kitchen_table\nPaso 7: Justina say I will search for bowl\nPaso 8: Justina say I will pick up bowl\nPaso 9: Justina say I will return to the instruction point\nPaso 10: Justina say I will deliver bowl to you\nPaso 1001: Justina go_to pantry\nPaso 1002: Justina say I have arrived at pantry\nPaso 1003: Justina find_object banana_1\nPaso 1004: Justina take banana_1\nPaso 1005: Justina say I have picked up banana\nPaso 1006: Justina go_to trash_bin\nPaso 1007: Justina find_space container_down\nPaso 1008: Justina drop banana_1\nPaso 1009: Justina say I have placed banana\nPaso 1010: Justina go_to kitchen_table\nPaso 1011: Justina say I have arrived at kitchen_table\nPaso 1012: Justina align table\nPaso 1013: Justina find_object bowl_1\nPaso 1014: Justina take bowl_1\nPaso 1015: Justina say I have picked up bowl\nPaso 1016: Justina go_to instruction_point\nPaso 1017: Justina approach host_1\nPaso 1018: Justina give bowl_1\nPaso 1019: Justina say I have delivered bowl\nPaso 1020: Justina say task completed\n==Justina GPSR_DONE==",
+        "ros_message_facts": [
+          "(ros-message (step 1) (robot Justina) (action say) (params \"I will navigate to pantry\"))",
+          "(ros-message (step 2) (robot Justina) (action say) (params \"I will search for banana\"))",
+          "(ros-message (step 3) (robot Justina) (action say) (params \"I will pick up banana\"))",
+          "(ros-message (step 4) (robot Justina) (action say) (params \"I will navigate to trash_bin\"))",
+          "(ros-message (step 5) (robot Justina) (action say) (params \"I will place banana at trash_bin\"))",
+          "(ros-message (step 6) (robot Justina) (action say) (params \"I will navigate to kitchen_table\"))",
+          "(ros-message (step 7) (robot Justina) (action say) (params \"I will search for bowl\"))",
+          "(ros-message (step 8) (robot Justina) (action say) (params \"I will pick up bowl\"))",
+          "(ros-message (step 9) (robot Justina) (action say) (params \"I will return to the instruction point\"))",
+          "(ros-message (step 10) (robot Justina) (action say) (params \"I will deliver bowl to you\"))",
+          "(ros-message (step 1001) (robot Justina) (action go_to) (params \"pantry\"))",
+          "(ros-message (step 1002) (robot Justina) (action say) (params \"I have arrived at pantry\"))",
+          "(ros-message (step 1003) (robot Justina) (action find_object) (params \"banana_1\"))",
+          "(ros-message (step 1004) (robot Justina) (action take) (params \"banana_1\"))",
+          "(ros-message (step 1005) (robot Justina) (action say) (params \"I have picked up banana\"))",
+          "(ros-message (step 1006) (robot Justina) (action go_to) (params \"trash_bin\"))",
+          "(ros-message (step 1007) (robot Justina) (action find_space) (params \"container_down\"))",
+          "(ros-message (step 1008) (robot Justina) (action drop) (params \"banana_1\"))",
+          "(ros-message (step 1009) (robot Justina) (action say) (params \"I have placed banana\"))",
+          "(ros-message (step 1010) (robot Justina) (action go_to) (params \"kitchen_table\"))",
+          "(ros-message (step 1011) (robot Justina) (action say) (params \"I have arrived at kitchen_table\"))",
+          "(ros-message (step 1012) (robot Justina) (action align) (params \"table\"))",
+          "(ros-message (step 1013) (robot Justina) (action find_object) (params \"bowl_1\"))",
+          "(ros-message (step 1014) (robot Justina) (action take) (params \"bowl_1\"))",
+          "(ros-message (step 1015) (robot Justina) (action say) (params \"I have picked up bowl\"))",
+          "(ros-message (step 1016) (robot Justina) (action go_to) (params \"instruction_point\"))",
+          "(ros-message (step 1017) (robot Justina) (action approach) (params \"host_1\"))",
+          "(ros-message (step 1018) (robot Justina) (action give) (params \"bowl_1\"))",
+          "(ros-message (step 1019) (robot Justina) (action say) (params \"I have delivered bowl\"))",
+          "(ros-message (step 1020) (robot Justina) (action say) (params \"task completed\"))"
+        ],
+        "plan_notes": [
+          {
+            "robot": "Justina",
+            "state": "GPSR_START"
+          },
+          {
+            "robot": "Justina",
+            "state": "GPSR_DONE"
+          }
+        ],
+        "rules_fired": 42,
+        "planning_done": true,
+        "remaining_goals": [],
+        "unsupported_goal": false,
+        "diagnostics": []
+      },
+      "version": "trash-place-specificity-1.1-20261111"
+    },
+    {
+      "run_id": "derived-trash-at-b5b356f9-db24-4932-bc6f-0dea73837b22",
+      "source_control_run_id": "b5b356f9-db24-4932-bc6f-0dea73837b22",
+      "case_id": "MAIN-023-L",
+      "goals_ref": [
+        "go(desk)",
+        "find(apple, kind=object)",
+        "take(apple)",
+        "place(apple, at=trash bin)"
+      ],
+      "adapted_goals": [
+        {
+          "name": "go",
+          "target": "desk",
+          "args": [
+            "desk"
+          ],
+          "kwargs": {},
+          "kind": "location"
+        },
+        {
+          "name": "find",
+          "target": "apple",
+          "args": [
+            "apple"
+          ],
+          "kwargs": {
+            "kind": "object"
+          },
+          "kind": "object"
+        },
+        {
+          "name": "take",
+          "target": "apple",
+          "args": [
+            "apple"
+          ],
+          "kwargs": {},
+          "kind": "object"
+        },
+        {
+          "name": "place",
+          "target": "apple",
+          "args": [
+            "apple"
+          ],
+          "kwargs": {
+            "at": "trash_bin"
+          },
+          "kind": "location"
+        }
+      ],
+      "facts": [
+        "(gpsr-goal (step 1) (name go) (target \"desk\") (kind location) (destination \"\") (relation \"\") (value \"\") (qualifier \"\"))",
+        "(gpsr-goal (step 2) (name find) (target \"apple\") (kind object) (destination \"\") (relation \"\") (value \"\") (qualifier \"\"))",
+        "(gpsr-goal (step 3) (name take) (target \"apple\") (kind object) (destination \"\") (relation \"\") (value \"\") (qualifier \"\"))",
+        "(gpsr-goal (step 4) (name place) (target \"apple\") (kind location) (destination \"trash_bin\") (relation \"at\") (value \"trash_bin\") (qualifier \"\"))"
+      ],
+      "plan": [
+        {
+          "step": 1,
+          "robot": "Justina",
+          "action": "say",
+          "params": [
+            "I will navigate to desk"
+          ]
+        },
+        {
+          "step": 2,
+          "robot": "Justina",
+          "action": "say",
+          "params": [
+            "I will search for apple"
+          ]
+        },
+        {
+          "step": 3,
+          "robot": "Justina",
+          "action": "say",
+          "params": [
+            "I will pick up apple"
+          ]
+        },
+        {
+          "step": 4,
+          "robot": "Justina",
+          "action": "say",
+          "params": [
+            "I will navigate to trash_bin"
+          ]
+        },
+        {
+          "step": 5,
+          "robot": "Justina",
+          "action": "say",
+          "params": [
+            "I will place apple at trash_bin"
+          ]
+        },
+        {
+          "step": 1001,
+          "robot": "Justina",
+          "action": "go_to",
+          "params": [
+            "desk"
+          ]
+        },
+        {
+          "step": 1002,
+          "robot": "Justina",
+          "action": "say",
+          "params": [
+            "I have arrived at desk"
+          ]
+        },
+        {
+          "step": 1003,
+          "robot": "Justina",
+          "action": "find_object",
+          "params": [
+            "apple_1"
+          ]
+        },
+        {
+          "step": 1004,
+          "robot": "Justina",
+          "action": "take",
+          "params": [
+            "apple_1"
+          ]
+        },
+        {
+          "step": 1005,
+          "robot": "Justina",
+          "action": "say",
+          "params": [
+            "I have picked up apple"
+          ]
+        },
+        {
+          "step": 1006,
+          "robot": "Justina",
+          "action": "go_to",
+          "params": [
+            "trash_bin"
+          ]
+        },
+        {
+          "step": 1007,
+          "robot": "Justina",
+          "action": "find_space",
+          "params": [
+            "container_down"
+          ]
+        },
+        {
+          "step": 1008,
+          "robot": "Justina",
+          "action": "drop",
+          "params": [
+            "apple_1"
+          ]
+        },
+        {
+          "step": 1009,
+          "robot": "Justina",
+          "action": "say",
+          "params": [
+            "I have placed apple"
+          ]
+        },
+        {
+          "step": 1010,
+          "robot": "Justina",
+          "action": "go_to",
+          "params": [
+            "instruction_point"
+          ]
+        },
+        {
+          "step": 1011,
+          "robot": "Justina",
+          "action": "say",
+          "params": [
+            "task completed"
+          ]
+        }
+      ],
+      "plan_contract_valid": true,
+      "details": {
+        "clips_plan_raw": "==Justina GPSR_START==\nPaso 1: Justina say I will navigate to desk\nPaso 2: Justina say I will search for apple\nPaso 3: Justina say I will pick up apple\nPaso 4: Justina say I will navigate to trash_bin\nPaso 5: Justina say I will place apple at trash_bin\nPaso 1001: Justina go_to desk\nPaso 1002: Justina say I have arrived at desk\nPaso 1003: Justina find_object apple_1\nPaso 1004: Justina take apple_1\nPaso 1005: Justina say I have picked up apple\nPaso 1006: Justina go_to trash_bin\nPaso 1007: Justina find_space container_down\nPaso 1008: Justina drop apple_1\nPaso 1009: Justina say I have placed apple\nPaso 1010: Justina go_to instruction_point\nPaso 1011: Justina say task completed\n==Justina GPSR_DONE==",
+        "ros_message_facts": [
+          "(ros-message (step 1) (robot Justina) (action say) (params \"I will navigate to desk\"))",
+          "(ros-message (step 2) (robot Justina) (action say) (params \"I will search for apple\"))",
+          "(ros-message (step 3) (robot Justina) (action say) (params \"I will pick up apple\"))",
+          "(ros-message (step 4) (robot Justina) (action say) (params \"I will navigate to trash_bin\"))",
+          "(ros-message (step 5) (robot Justina) (action say) (params \"I will place apple at trash_bin\"))",
+          "(ros-message (step 1001) (robot Justina) (action go_to) (params \"desk\"))",
+          "(ros-message (step 1002) (robot Justina) (action say) (params \"I have arrived at desk\"))",
+          "(ros-message (step 1003) (robot Justina) (action find_object) (params \"apple_1\"))",
+          "(ros-message (step 1004) (robot Justina) (action take) (params \"apple_1\"))",
+          "(ros-message (step 1005) (robot Justina) (action say) (params \"I have picked up apple\"))",
+          "(ros-message (step 1006) (robot Justina) (action go_to) (params \"trash_bin\"))",
+          "(ros-message (step 1007) (robot Justina) (action find_space) (params \"container_down\"))",
+          "(ros-message (step 1008) (robot Justina) (action drop) (params \"apple_1\"))",
+          "(ros-message (step 1009) (robot Justina) (action say) (params \"I have placed apple\"))",
+          "(ros-message (step 1010) (robot Justina) (action go_to) (params \"instruction_point\"))",
+          "(ros-message (step 1011) (robot Justina) (action say) (params \"task completed\"))"
+        ],
+        "plan_notes": [
+          {
+            "robot": "Justina",
+            "state": "GPSR_START"
+          },
+          {
+            "robot": "Justina",
+            "state": "GPSR_DONE"
+          }
+        ],
+        "rules_fired": 24,
+        "planning_done": true,
+        "remaining_goals": [],
+        "unsupported_goal": false,
+        "diagnostics": []
+      },
+      "version": "trash-place-specificity-1.1-20261111"
+    },
+    {
+      "run_id": "derived-trash-at-8167aa45-529b-4ed7-8832-741f2617b394",
+      "source_control_run_id": "8167aa45-529b-4ed7-8832-741f2617b394",
+      "case_id": "COMP-016-C",
+      "goals_ref": [
+        "go(desk)",
+        "find(apple, kind=object)",
+        "take(apple)",
+        "deliver(apple, to=me)",
+        "go(bookshelf)",
+        "find(toy, kind=object)",
+        "take(toy)",
+        "place(toy, at=trash bin)"
+      ],
+      "adapted_goals": [
+        {
+          "name": "go",
+          "target": "desk",
+          "args": [
+            "desk"
+          ],
+          "kwargs": {},
+          "kind": "location"
+        },
+        {
+          "name": "find",
+          "target": "apple",
+          "args": [
+            "apple"
+          ],
+          "kwargs": {
+            "kind": "object"
+          },
+          "kind": "object"
+        },
+        {
+          "name": "take",
+          "target": "apple",
+          "args": [
+            "apple"
+          ],
+          "kwargs": {},
+          "kind": "object"
+        },
+        {
+          "name": "deliver",
+          "target": "apple",
+          "args": [
+            "apple"
+          ],
+          "kwargs": {
+            "to": "me"
+          },
+          "kind": "object"
+        },
+        {
+          "name": "go",
+          "target": "bookshelf",
+          "args": [
+            "bookshelf"
+          ],
+          "kwargs": {},
+          "kind": "location"
+        },
+        {
+          "name": "find",
+          "target": "toy",
+          "args": [
+            "toy"
+          ],
+          "kwargs": {
+            "kind": "object"
+          },
+          "kind": "object"
+        },
+        {
+          "name": "take",
+          "target": "toy",
+          "args": [
+            "toy"
+          ],
+          "kwargs": {},
+          "kind": "object"
+        },
+        {
+          "name": "place",
+          "target": "toy",
+          "args": [
+            "toy"
+          ],
+          "kwargs": {
+            "at": "trash_bin"
+          },
+          "kind": "location"
+        }
+      ],
+      "facts": [
+        "(gpsr-goal (step 1) (name go) (target \"desk\") (kind location) (destination \"\") (relation \"\") (value \"\") (qualifier \"\"))",
+        "(gpsr-goal (step 2) (name find) (target \"apple\") (kind object) (destination \"\") (relation \"\") (value \"\") (qualifier \"\"))",
+        "(gpsr-goal (step 3) (name take) (target \"apple\") (kind object) (destination \"\") (relation \"\") (value \"\") (qualifier \"\"))",
+        "(gpsr-goal (step 4) (name deliver) (target \"apple\") (kind object) (destination \"me\") (relation \"to\") (value \"me\") (qualifier \"\"))",
+        "(gpsr-goal (step 5) (name go) (target \"bookshelf\") (kind location) (destination \"\") (relation \"\") (value \"\") (qualifier \"\"))",
+        "(gpsr-goal (step 6) (name find) (target \"toy\") (kind object) (destination \"\") (relation \"\") (value \"\") (qualifier \"\"))",
+        "(gpsr-goal (step 7) (name take) (target \"toy\") (kind object) (destination \"\") (relation \"\") (value \"\") (qualifier \"\"))",
+        "(gpsr-goal (step 8) (name place) (target \"toy\") (kind location) (destination \"trash_bin\") (relation \"at\") (value \"trash_bin\") (qualifier \"\"))"
+      ],
+      "plan": [
+        {
+          "step": 1,
+          "robot": "Justina",
+          "action": "say",
+          "params": [
+            "I will navigate to desk"
+          ]
+        },
+        {
+          "step": 2,
+          "robot": "Justina",
+          "action": "say",
+          "params": [
+            "I will search for apple"
+          ]
+        },
+        {
+          "step": 3,
+          "robot": "Justina",
+          "action": "say",
+          "params": [
+            "I will pick up apple"
+          ]
+        },
+        {
+          "step": 4,
+          "robot": "Justina",
+          "action": "say",
+          "params": [
+            "I will return to the instruction point"
+          ]
+        },
+        {
+          "step": 5,
+          "robot": "Justina",
+          "action": "say",
+          "params": [
+            "I will deliver apple to you"
+          ]
+        },
+        {
+          "step": 6,
+          "robot": "Justina",
+          "action": "say",
+          "params": [
+            "I will navigate to bookshelf"
+          ]
+        },
+        {
+          "step": 7,
+          "robot": "Justina",
+          "action": "say",
+          "params": [
+            "I will search for toy"
+          ]
+        },
+        {
+          "step": 8,
+          "robot": "Justina",
+          "action": "say",
+          "params": [
+            "I will pick up toy"
+          ]
+        },
+        {
+          "step": 9,
+          "robot": "Justina",
+          "action": "say",
+          "params": [
+            "I will navigate to trash_bin"
+          ]
+        },
+        {
+          "step": 10,
+          "robot": "Justina",
+          "action": "say",
+          "params": [
+            "I will place toy at trash_bin"
+          ]
+        },
+        {
+          "step": 1001,
+          "robot": "Justina",
+          "action": "go_to",
+          "params": [
+            "desk"
+          ]
+        },
+        {
+          "step": 1002,
+          "robot": "Justina",
+          "action": "say",
+          "params": [
+            "I have arrived at desk"
+          ]
+        },
+        {
+          "step": 1003,
+          "robot": "Justina",
+          "action": "find_object",
+          "params": [
+            "apple_1"
+          ]
+        },
+        {
+          "step": 1004,
+          "robot": "Justina",
+          "action": "take",
+          "params": [
+            "apple_1"
+          ]
+        },
+        {
+          "step": 1005,
+          "robot": "Justina",
+          "action": "say",
+          "params": [
+            "I have picked up apple"
+          ]
+        },
+        {
+          "step": 1006,
+          "robot": "Justina",
+          "action": "go_to",
+          "params": [
+            "instruction_point"
+          ]
+        },
+        {
+          "step": 1007,
+          "robot": "Justina",
+          "action": "approach",
+          "params": [
+            "host_1"
+          ]
+        },
+        {
+          "step": 1008,
+          "robot": "Justina",
+          "action": "give",
+          "params": [
+            "apple_1"
+          ]
+        },
+        {
+          "step": 1009,
+          "robot": "Justina",
+          "action": "say",
+          "params": [
+            "I have delivered apple"
+          ]
+        },
+        {
+          "step": 1010,
+          "robot": "Justina",
+          "action": "go_to",
+          "params": [
+            "bookshelf"
+          ]
+        },
+        {
+          "step": 1011,
+          "robot": "Justina",
+          "action": "say",
+          "params": [
+            "I have arrived at bookshelf"
+          ]
+        },
+        {
+          "step": 1012,
+          "robot": "Justina",
+          "action": "find_object",
+          "params": [
+            "toy_1"
+          ]
+        },
+        {
+          "step": 1013,
+          "robot": "Justina",
+          "action": "take",
+          "params": [
+            "toy_1"
+          ]
+        },
+        {
+          "step": 1014,
+          "robot": "Justina",
+          "action": "say",
+          "params": [
+            "I have picked up toy"
+          ]
+        },
+        {
+          "step": 1015,
+          "robot": "Justina",
+          "action": "go_to",
+          "params": [
+            "trash_bin"
+          ]
+        },
+        {
+          "step": 1016,
+          "robot": "Justina",
+          "action": "find_space",
+          "params": [
+            "container_down"
+          ]
+        },
+        {
+          "step": 1017,
+          "robot": "Justina",
+          "action": "drop",
+          "params": [
+            "toy_1"
+          ]
+        },
+        {
+          "step": 1018,
+          "robot": "Justina",
+          "action": "say",
+          "params": [
+            "I have placed toy"
+          ]
+        },
+        {
+          "step": 1019,
+          "robot": "Justina",
+          "action": "go_to",
+          "params": [
+            "instruction_point"
+          ]
+        },
+        {
+          "step": 1020,
+          "robot": "Justina",
+          "action": "say",
+          "params": [
+            "task completed"
+          ]
+        }
+      ],
+      "plan_contract_valid": true,
+      "details": {
+        "clips_plan_raw": "==Justina GPSR_START==\nPaso 1: Justina say I will navigate to desk\nPaso 2: Justina say I will search for apple\nPaso 3: Justina say I will pick up apple\nPaso 4: Justina say I will return to the instruction point\nPaso 5: Justina say I will deliver apple to you\nPaso 6: Justina say I will navigate to bookshelf\nPaso 7: Justina say I will search for toy\nPaso 8: Justina say I will pick up toy\nPaso 9: Justina say I will navigate to trash_bin\nPaso 10: Justina say I will place toy at trash_bin\nPaso 1001: Justina go_to desk\nPaso 1002: Justina say I have arrived at desk\nPaso 1003: Justina find_object apple_1\nPaso 1004: Justina take apple_1\nPaso 1005: Justina say I have picked up apple\nPaso 1006: Justina go_to instruction_point\nPaso 1007: Justina approach host_1\nPaso 1008: Justina give apple_1\nPaso 1009: Justina say I have delivered apple\nPaso 1010: Justina go_to bookshelf\nPaso 1011: Justina say I have arrived at bookshelf\nPaso 1012: Justina find_object toy_1\nPaso 1013: Justina take toy_1\nPaso 1014: Justina say I have picked up toy\nPaso 1015: Justina go_to trash_bin\nPaso 1016: Justina find_space container_down\nPaso 1017: Justina drop toy_1\nPaso 1018: Justina say I have placed toy\nPaso 1019: Justina go_to instruction_point\nPaso 1020: Justina say task completed\n==Justina GPSR_DONE==",
+        "ros_message_facts": [
+          "(ros-message (step 1) (robot Justina) (action say) (params \"I will navigate to desk\"))",
+          "(ros-message (step 2) (robot Justina) (action say) (params \"I will search for apple\"))",
+          "(ros-message (step 3) (robot Justina) (action say) (params \"I will pick up apple\"))",
+          "(ros-message (step 4) (robot Justina) (action say) (params \"I will return to the instruction point\"))",
+          "(ros-message (step 5) (robot Justina) (action say) (params \"I will deliver apple to you\"))",
+          "(ros-message (step 6) (robot Justina) (action say) (params \"I will navigate to bookshelf\"))",
+          "(ros-message (step 7) (robot Justina) (action say) (params \"I will search for toy\"))",
+          "(ros-message (step 8) (robot Justina) (action say) (params \"I will pick up toy\"))",
+          "(ros-message (step 9) (robot Justina) (action say) (params \"I will navigate to trash_bin\"))",
+          "(ros-message (step 10) (robot Justina) (action say) (params \"I will place toy at trash_bin\"))",
+          "(ros-message (step 1001) (robot Justina) (action go_to) (params \"desk\"))",
+          "(ros-message (step 1002) (robot Justina) (action say) (params \"I have arrived at desk\"))",
+          "(ros-message (step 1003) (robot Justina) (action find_object) (params \"apple_1\"))",
+          "(ros-message (step 1004) (robot Justina) (action take) (params \"apple_1\"))",
+          "(ros-message (step 1005) (robot Justina) (action say) (params \"I have picked up apple\"))",
+          "(ros-message (step 1006) (robot Justina) (action go_to) (params \"instruction_point\"))",
+          "(ros-message (step 1007) (robot Justina) (action approach) (params \"host_1\"))",
+          "(ros-message (step 1008) (robot Justina) (action give) (params \"apple_1\"))",
+          "(ros-message (step 1009) (robot Justina) (action say) (params \"I have delivered apple\"))",
+          "(ros-message (step 1010) (robot Justina) (action go_to) (params \"bookshelf\"))",
+          "(ros-message (step 1011) (robot Justina) (action say) (params \"I have arrived at bookshelf\"))",
+          "(ros-message (step 1012) (robot Justina) (action find_object) (params \"toy_1\"))",
+          "(ros-message (step 1013) (robot Justina) (action take) (params \"toy_1\"))",
+          "(ros-message (step 1014) (robot Justina) (action say) (params \"I have picked up toy\"))",
+          "(ros-message (step 1015) (robot Justina) (action go_to) (params \"trash_bin\"))",
+          "(ros-message (step 1016) (robot Justina) (action find_space) (params \"container_down\"))",
+          "(ros-message (step 1017) (robot Justina) (action drop) (params \"toy_1\"))",
+          "(ros-message (step 1018) (robot Justina) (action say) (params \"I have placed toy\"))",
+          "(ros-message (step 1019) (robot Justina) (action go_to) (params \"instruction_point\"))",
+          "(ros-message (step 1020) (robot Justina) (action say) (params \"task completed\"))"
+        ],
+        "plan_notes": [
+          {
+            "robot": "Justina",
+            "state": "GPSR_START"
+          },
+          {
+            "robot": "Justina",
+            "state": "GPSR_DONE"
+          }
+        ],
+        "rules_fired": 42,
+        "planning_done": true,
+        "remaining_goals": [],
+        "unsupported_goal": false,
+        "diagnostics": []
+      },
+      "version": "trash-place-specificity-1.1-20261111"
+    }
+  ],
+  "source_rules_sha256": "dbc8e2cdab195a06206fc59236801818aa65bd79e4bcce72db9f4525b967329f",
+  "source_adapter_sha256": "6fda131ba74b5a8b5ee5bc70a589449074ccce8d8f11b789d6d0b4ac0108a92a",
+  "raw_results_modified": false,
+  "frozen_references_modified": false,
+  "human_semantic_verdicts_modified": false,
+  "model_inference_calls": 0,
+  "local_control_reexpansions": 9
+}

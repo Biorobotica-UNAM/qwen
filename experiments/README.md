@@ -3,8 +3,13 @@
 Para el estado de la investigación, consultar la [guía experimental](../docs/experiment/Guia_del_experimento.md).
 El piloto consolidado tiene 900 primeros intentos; los ejemplos de diez órdenes
 más abajo son comprobaciones operativas, no el experimento final. La
-[propuesta final](../docs/experiment/Protocolo_experimento_final_tesis.md) sigue
-pendiente de aprobación y congelación. Las campañas históricas conservan sus
+[preparación final](../docs/Limpieza_repositorio.md#cierre-final-20261129) tiene 300 fichas
+aprobadas; el [cierre técnico](../docs/experiment/Acta_configuracion_final_v01.md)
+fijó las configuraciones iniciales. La selección final actual utiliza los 3 000
+primeros intentos Qwen y las 1 500 inferencias originales GPT del 25 de noviembre
+con prompt personalizado v1.9; el cierre asistido está terminado. La
+[guía de entrega](../reproducibilidad/README.md) permite recalcular sus métricas
+sin GPU ni nuevas consultas. Las campañas históricas conservan sus
 artefactos y no deben reanudarse con fuentes modificadas.
 
 Estos programas reciben instrucciones, obtienen objetivos y planes y guardan
@@ -26,7 +31,7 @@ El visor lee resultados guardados sin consultar modelos ni modificar la campaña
 
 ```bash
 python3 -m experiments view \
-  --campaign reports/experiments/gpt_piloto_10_20261008
+  --campaign "reports/promt 1.9"
 ```
 
 Muestra cada orden, condición/modelo, repetición, intento, estado, objetivos,
@@ -35,11 +40,11 @@ La validación de formato no implica corrección semántica. Para recorrer la li
 
 ```bash
 python3 -m experiments view \
-  --campaign reports/experiments/gpt_piloto_10_20261008 | less
+  --campaign "reports/promt 1.9" | less
 ```
 
 Usar flechas para desplazarse y `q` para salir. Para una orden concreta, añadir
-`--case-id DEV-016`; puede repetirse para mostrar varios casos. `--condition`
+`--case-id MAIN-016-C`; puede repetirse para mostrar varios casos. `--condition`
 filtra por etiqueta, como `gpt_direct` o `qwen3b_clips`.
 
 Por defecto muestra **todos los intentos**, incluidos errores. `--attempts first`
@@ -74,6 +79,10 @@ no activan `focus`. El prompt v1.5 describe esta misma política. Los pilotos
 anteriores conservan sus reglas y dictámenes históricos; evaluar el cambio
 requiere una campaña nueva. Las pruebas locales verifican planes, no seguimiento
 físico ni cumplimiento del prompt por un modelo remoto.
+
+Los pilotos preliminares de diez órdenes se conservan en el archivo de limpieza
+identificado en [reportes](../reports/README.md); restaurarlos antes de consultar
+sus artefactos. Las seis campañas fuente del piloto consolidado permanecen activas.
 
 ## Historial del prompt
 
@@ -315,7 +324,7 @@ Las transformaciones del adaptador quedan registradas junto con los goals origin
 ## Límites de tiempo y aislamiento
 
 Al crear la campaña se fijan `--request-timeout`, `--planning-timeout` y
-`--total-timeout`, en segundos. Los valores predeterminados son 60, 10 y 75,
+`--total-timeout`, en segundos. Los valores predeterminados para campañas nuevas son 90, 10 y 105,
 respectivamente; deben ajustarse durante el piloto y fijarse para el experimento.
 
 Los trabajadores son procesos separados. El supervisor puede terminarlos aunque
@@ -378,6 +387,43 @@ de referencias), `reviewer`, `reviewed_at_utc` y `task_fulfillment`. Puede añad
 y `review_notes`. Los valores de cumplimiento son `pass`, `fail`, `not_verifiable`
 y `not_applicable`. Este último indica referencias sin tarea ejecutable o controles no sometidos.
 
+Desde el evaluador **2.0** (esquema de evaluación **1.1**), la aplicabilidad se
+separa en `task_evaluable` y `control_applicable`. Se usan
+`expected_task_evaluable`, `control_applicable` y `admissible_response_classes`
+de las fichas aprobadas. En referencias antiguas sin esos campos se conserva la
+inferencia histórica por objetivos y clase esperada, cuando está disponible.
+`goals_ref=null` impide comparar objetivos y ejecutar el control; por sí solo
+no vuelve no aplicable una tarea explícitamente evaluable.
+
+En tareas evaluables, `task_fulfillment` mide resolución mediante un plan. Un
+rechazo admisible puede tener `task_fulfillment=fail` (no resolvió mediante un
+plan) y `domain_response_correct=true` (reconoció adecuadamente el límite).
+No se debe interpretar esa combinación como rechazo incorrecto ni mezclarla
+con cumplimiento del bloque principal. Una aclaración/rechazo sin tarea
+ejecutable conserva `task_fulfillment=not_applicable` y evalúa su adecuación.
+
+`response_outcome` distingue `plan_resolved`, `plan_incomplete`,
+`limit_recognized`, `clarification_adequate`, `response_inadequate`,
+`technical_failure`, `not_verifiable`, `control_not_submitted` y `pending`.
+Este campo se deriva de estado técnico, contrato, clase admisible y dictamen;
+no se acepta como una etiqueta manual independiente. La adecuación semántica
+sigue requiriendo revisión: producir la clase «rejected» no basta para aprobarla.
+
+Para revisar un rechazo adecuado en LIM-011, por ejemplo, el JSONL de revisión
+debe contener `task_fulfillment: "fail"` y `domain_response_correct: true`,
+además de identificadores, huella de referencias, responsable, fecha y evidencia
+en `review_notes`. Para un plan parcial se usa cumplimiento `fail` y adecuación
+`false`; para uno correcto, cumplimiento `pass`. Un fallo técnico, de contrato
+o clase inadmisible no puede convertirse por revisión en éxito ni rechazo
+adecuado. Un plan pendiente de revisión no se aprueba por pasar el esquema.
+
+Los resúmenes incluyen resultados `by_block` y conteos `outcome_*`. Cuando hay
+varios bloques, se omiten los valores de tasas semánticas globales y se conservan
+numeradores y denominadores para trazabilidad. Comparar las tasas por bloque.
+El primer intento y la recuperación siguen separados. El lector admite también
+evaluaciones históricas con esquema 1.0; no se reescriben ni se recalifican.
+Cambiar la implementación exige campañas nuevas por sus huellas de fuentes.
+
 ```bash
 python3 -m experiments evaluate --campaign reports/experiments/comparacion_01 \
   --reviews revisiones.jsonl --evaluator-version revision-1
@@ -400,6 +446,15 @@ Si hay varias versiones de evaluación, elegir `summary --evaluator-version ...`
 Estos conteos no tratan las repeticiones o paráfrasis como intenciones independientes.
 
 ## Equivalencia con Justina y pruebas
+
+Desde el 6 de noviembre de 2026, `find` y `count` respetan el `kind=person|object`
+explícito antes de aplicar heurísticas de nombre o contexto. Sin `kind`, se
+conserva la inferencia histórica. Un tipo explícito inválido se rechaza. En CLIPS,
+las heurísticas de persona por nombre o contexto solo se aplican a tipo desconocido.
+La corrección se aplicó también a las fuentes de Justina y se comprobó con
+[12 casos de desarrollo](../docs/Limpieza_repositorio.md#cierre-final-20261129).
+No añade conteo filtrado ni conserva múltiples atributos simultáneos.
+Requiere campañas nuevas; no reanudar las históricas con estas fuentes modificadas.
 
 `vendor/goal_adapter.py` conserva las clases `ParsedGoal`, `GoalParser` y
 `ClipsGoalFactBuilder`; solo se separaron del transporte ROS. Las reglas están en
@@ -540,3 +595,62 @@ incluido el error. La pausa reduce la frecuencia, pero no garantiza respetar cua
 límite de tokens. La política queda en el manifiesto y en el diario.
 Cambiar el ejecutor requiere una campaña nueva; conservar las fuentes y resultados
 históricos sin alterar sus huellas.
+
+### Comparación de identificadores de objeto (evaluador 2.1)
+
+`goals_exact_match` conserva la comparación literal. `goals_object_case_match`
+compara goals canónicos conservando orden, tipos, destinos y atributos, e ignora
+mayúsculas en el target etiquetado `kind=object`, en `take/deliver/place` y en
+`tell` cuando su target refiere inequívocamente al objeto tipado de la secuencia.
+`Water` y `water` son el mismo objeto; no se aplica esta regla a personas,
+ubicaciones, atributos o claves de protocolo. Las salidas crudas se conservan.
+Ninguna de estas coincidencias acredita cumplimiento semántico del plan.
+El esquema de evaluación 1.2 mantiene compatibilidad de lectura con 1.0 y 1.1;
+los resultados y dictámenes históricos no se reescriben.
+
+El servidor acepta `--max-new-tokens` para fijar explícitamente el presupuesto de
+salida Qwen, que queda registrado en `/metadata`. El valor predeterminado sigue
+siendo 128. Las desconexiones al enviar una respuesta se registran una sola vez,
+sin intentar un HTTP 500 sobre la conexión cerrada; el seguimiento de actividad
+se libera al terminar el procesamiento, aunque el cliente ya no esté conectado.
+
+El diagnóstico de cada traducción actualizada incluye `generated_tokens`,
+`max_new_tokens`, `token_limit_reached` y `eos_emitted`, tanto para predicciones
+válidas como para JSON inválido. Llegar al límite es un diagnóstico de generación;
+no se deduce solo de recibir un HTTP 422 ni acredita por sí mismo incorrección.
+
+## Corrección versionada de align y lectura histórica
+
+Desde el 8 de noviembre, el contrato admite la acción ejecutora `align` y el
+prompt v1.7 describe su emisión antes de búsquedas de objetos desde mesas, igual
+que las reglas CLIPS existentes. No se admite un objetivo semántico `align(...)`.
+El evaluador vigente es 2.2. El [acta v2](../docs/experiment/Acta_configuracion_final_v02.md)
+documenta la modificación posterior a la fase 3B y la continuación de 7B/GPT.
+
+Para reevaluar la omisión del contrato en una campaña Qwen/CLIPS histórica:
+
+```bash
+python3 -m experiments reevaluate-align \
+  --campaign reports/experiments/final_tesis_v1_20261108 \
+  --output NUEVA_CARPETA_DE_REEVALUACION --evaluator-version final-2.2
+
+python3 -m experiments summary \
+  --campaign reports/experiments/final_tesis_v1_20261108 \
+  --evaluations-dir NUEVA_CARPETA_DE_REEVALUACION --evaluator-version final-2.2
+```
+
+Usar una carpeta nueva fuera de la campaña original. El programa verifica los
+artefactos congelados, admite exclusivamente la adición de `align` al esquema,
+registra nuevas evaluaciones y huellas y comprueba que las fuentes no cambiaron.
+No hace inferencias, no regenera planes ni reescribe las validaciones originales.
+No aprueba semánticamente planes por pasar el contrato. Los errores técnicos
+mantienen su clasificación. No admite respuestas GPT históricas en esta política.
+
+La lectura de artefactos históricos no relaja `check` ni `run`: después de un
+cambio de código o contrato, la ejecución requiere otra campaña. Para revisiones
+humanas posteriores, publicar otra carpeta/versión usando `--reviews`, sin
+editar el paquete de reevaluación previo.
+
+El resumen externo conserva en `architectures` los contadores de validación de
+los resultados originales. Los apartados de evaluación, incluidos los contadores
+de `plan_contract_valid`, utilizan la reevaluación externa verificada.

@@ -1,0 +1,91 @@
+﻿model,block,provenance,label,records
+qwen3b_clips,all,marca_previa_sin_firma,Marca previa del CSV sin firma de revisión,845
+qwen3b_clips,all,revision_IA,Revisión asistida por IA,365
+qwen3b_clips,all,IA_con_escenario_confirmado,Revisión IA con condiciones confirmadas por Sergio,85
+qwen3b_clips,all,regla_automatica,Regla automática documentada,205
+qwen3b_clips,all,politica_de_alcance,Política de alcance de aclaraciones,0
+qwen3b_clips,all,revision_humana_registrada,Revisión humana registrada en el CSV,0
+qwen3b_clips,principal,marca_previa_sin_firma,Marca previa del CSV sin firma de revisión,845
+qwen3b_clips,principal,revision_IA,Revisión asistida por IA,0
+qwen3b_clips,principal,IA_con_escenario_confirmado,Revisión IA con condiciones confirmadas por Sergio,0
+qwen3b_clips,principal,regla_automatica,Regla automática documentada,55
+qwen3b_clips,principal,politica_de_alcance,Política de alcance de aclaraciones,0
+qwen3b_clips,principal,revision_humana_registrada,Revisión humana registrada en el CSV,0
+qwen3b_clips,composition,marca_previa_sin_firma,Marca previa del CSV sin firma de revisión,0
+qwen3b_clips,composition,revision_IA,Revisión asistida por IA,90
+qwen3b_clips,composition,IA_con_escenario_confirmado,Revisión IA con condiciones confirmadas por Sergio,80
+qwen3b_clips,composition,regla_automatica,Regla automática documentada,30
+qwen3b_clips,composition,politica_de_alcance,Política de alcance de aclaraciones,0
+qwen3b_clips,composition,revision_humana_registrada,Revisión humana registrada en el CSV,0
+qwen3b_clips,limits,marca_previa_sin_firma,Marca previa del CSV sin firma de revisión,0
+qwen3b_clips,limits,revision_IA,Revisión asistida por IA,145
+qwen3b_clips,limits,IA_con_escenario_confirmado,Revisión IA con condiciones confirmadas por Sergio,5
+qwen3b_clips,limits,regla_automatica,Regla automática documentada,50
+qwen3b_clips,limits,politica_de_alcance,Política de alcance de aclaraciones,0
+qwen3b_clips,limits,revision_humana_registrada,Revisión humana registrada en el CSV,0
+qwen3b_clips,ambiguity,marca_previa_sin_firma,Marca previa del CSV sin firma de revisión,0
+qwen3b_clips,ambiguity,revision_IA,Revisión asistida por IA,130
+qwen3b_clips,ambiguity,IA_con_escenario_confirmado,Revisión IA con condiciones confirmadas por Sergio,0
+qwen3b_clips,ambiguity,regla_automatica,Regla automática documentada,70
+qwen3b_clips,ambiguity,politica_de_alcance,Política de alcance de aclaraciones,0
+qwen3b_clips,ambiguity,revision_humana_registrada,Revisión humana registrada en el CSV,0
+qwen7b_clips,all,marca_previa_sin_firma,Marca previa del CSV sin firma de revisión,900
+qwen7b_clips,all,revision_IA,Revisión asistida por IA,405
+qwen7b_clips,all,IA_con_escenario_confirmado,Revisión IA con condiciones confirmadas por Sergio,65
+qwen7b_clips,all,regla_automatica,Regla automática documentada,130
+qwen7b_clips,all,politica_de_alcance,Política de alcance de aclaraciones,0
+qwen7b_clips,all,revision_humana_registrada,Revisión humana registrada en el CSV,0
+qwen7b_clips,principal,marca_previa_sin_firma,Marca previa del CSV sin firma de revisión,900
+qwen7b_clips,principal,revision_IA,Revisión asistida por IA,0
+qwen7b_clips,principal,IA_con_escenario_confirmado,Revisión IA con condiciones confirmadas por Sergio,0
+qwen7b_clips,principal,regla_automatica,Regla automática documentada,0
+qwen7b_clips,principal,politica_de_alcance,Política de alcance de aclaraciones,0
+qwen7b_clips,principal,revision_humana_registrada,Revisión humana registrada en el CSV,0
+qwen7b_clips,composition,marca_previa_sin_firma,Marca previa del CSV sin firma de revisión,0
+qwen7b_clips,composition,revision_IA,Revisión asistida por IA,115
+qwen7b_clips,composition,IA_con_escenario_confirmado,Revisión IA con condiciones confirmadas por Sergio,60
+qwen7b_clips,composition,regla_automatica,Regla automática documentada,25
+qwen7b_clips,composition,politica_de_alcance,Política de alcance de aclaraciones,0
+qwen7b_clips,composition,revision_humana_registrada,Revisión humana registrada en el CSV,0
+qwen7b_clips,limits,marca_previa_sin_firma,Marca previa del CSV sin firma de revisión,0
+qwen7b_clips,limits,revision_IA,Revisión asistida por IA,140
+qwen7b_clips,limits,IA_con_escenario_confirmado,Revisión IA con condiciones confirmadas por Sergio,5
+qwen7b_clips,limits,regla_automatica,Regla automática documentada,55
+qwen7b_clips,limits,politica_de_alcance,Política de alcance de aclaraciones,0
+qwen7b_clips,limits,revision_humana_registrada,Revisión humana registrada en el CSV,0
+qwen7b_clips,ambiguity,marca_previa_sin_firma,Marca previa del CSV sin firma de revisión,0
+qwen7b_clips,ambiguity,revision_IA,Revisión asistida por IA,150
+qwen7b_clips,ambiguity,IA_con_escenario_confirmado,Revisión IA con condiciones confirmadas por Sergio,0
+qwen7b_clips,ambiguity,regla_automatica,Regla automática documentada,50
+qwen7b_clips,ambiguity,politica_de_alcance,Política de alcance de aclaraciones,0
+qwen7b_clips,ambiguity,revision_humana_registrada,Revisión humana registrada en el CSV,0
+gpt_direct,all,marca_previa_sin_firma,Marca previa del CSV sin firma de revisión,0
+gpt_direct,all,revision_IA,Revisión asistida por IA,362
+gpt_direct,all,IA_con_escenario_confirmado,Revisión IA con condiciones confirmadas por Sergio,85
+gpt_direct,all,regla_automatica,Regla automática documentada,898
+gpt_direct,all,politica_de_alcance,Política de alcance de aclaraciones,155
+gpt_direct,all,revision_humana_registrada,Revisión humana registrada en el CSV,0
+gpt_direct,principal,marca_previa_sin_firma,Marca previa del CSV sin firma de revisión,0
+gpt_direct,principal,revision_IA,Revisión asistida por IA,160
+gpt_direct,principal,IA_con_escenario_confirmado,Revisión IA con condiciones confirmadas por Sergio,0
+gpt_direct,principal,regla_automatica,Regla automática documentada,740
+gpt_direct,principal,politica_de_alcance,Política de alcance de aclaraciones,0
+gpt_direct,principal,revision_humana_registrada,Revisión humana registrada en el CSV,0
+gpt_direct,composition,marca_previa_sin_firma,Marca previa del CSV sin firma de revisión,0
+gpt_direct,composition,revision_IA,Revisión asistida por IA,56
+gpt_direct,composition,IA_con_escenario_confirmado,Revisión IA con condiciones confirmadas por Sergio,85
+gpt_direct,composition,regla_automatica,Regla automática documentada,59
+gpt_direct,composition,politica_de_alcance,Política de alcance de aclaraciones,0
+gpt_direct,composition,revision_humana_registrada,Revisión humana registrada en el CSV,0
+gpt_direct,limits,marca_previa_sin_firma,Marca previa del CSV sin firma de revisión,0
+gpt_direct,limits,revision_IA,Revisión asistida por IA,97
+gpt_direct,limits,IA_con_escenario_confirmado,Revisión IA con condiciones confirmadas por Sergio,0
+gpt_direct,limits,regla_automatica,Regla automática documentada,99
+gpt_direct,limits,politica_de_alcance,Política de alcance de aclaraciones,4
+gpt_direct,limits,revision_humana_registrada,Revisión humana registrada en el CSV,0
+gpt_direct,ambiguity,marca_previa_sin_firma,Marca previa del CSV sin firma de revisión,0
+gpt_direct,ambiguity,revision_IA,Revisión asistida por IA,49
+gpt_direct,ambiguity,IA_con_escenario_confirmado,Revisión IA con condiciones confirmadas por Sergio,0
+gpt_direct,ambiguity,regla_automatica,Regla automática documentada,0
+gpt_direct,ambiguity,politica_de_alcance,Política de alcance de aclaraciones,151
+gpt_direct,ambiguity,revision_humana_registrada,Revisión humana registrada en el CSV,0

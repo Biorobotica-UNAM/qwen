@@ -1,0 +1,108 @@
+{
+  "version": "align-contract-reevaluation-1.0",
+  "created_at_utc": "2026-11-09T03:48:36.591198Z",
+  "source_campaign": "/home/sergio/Qwen2.5-7B/reports/experiments/final_control_v1_20261108",
+  "source_campaign_id": "2b0949b1-01f4-4f89-9aaf-c9f014bb287a",
+  "source_hashes": {
+    "manifest.json": "8b1bcc32fd574484c4ba9f6d3a43d3840aa0a3698cd1ed47b9ed563ef6792d70",
+    "resultados.jsonl": "ab8dbddf8c1b6b11364a7d3f6421b492b88755f8db8a3cc2149a473db772fb81",
+    "journal.jsonl": "2f938850932908a6103129475cc8b8d95ea948bd48ee74d2594f4af00f88ffb4",
+    "evaluaciones.jsonl": "bb42e5f985dff0d913691c915f57a428291eb14a0e8514f12213e0ba5ad26016"
+  },
+  "evaluator_version": "final-2.2",
+  "contract_path": "plan_contract_schema.json",
+  "contract_sha256": "ed1f2eeea9b0bd984d4b35715844cb02e5e7ee8dbe8ace9b29ceb9f564100352",
+  "evaluations_sha256": "e8aa2974997017666cf0de0b3879f0d132910ab947695955bcd66d8fd971b7d4",
+  "source_inventory": [
+    {
+      "path": "chatgpt_planner/response_schema.json",
+      "sha256": "ed1f2eeea9b0bd984d4b35715844cb02e5e7ee8dbe8ace9b29ceb9f564100352"
+    },
+    {
+      "path": "experiments/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "experiments/__main__.py",
+      "sha256": "bd045ddd5242d002f692dac452be9afba38deef5cde541a5fc074bfef5987b91"
+    },
+    {
+      "path": "experiments/backends.py",
+      "sha256": "87cb7df5cb248a2bccb59f511703f894d935e988b224c9ec92c21c3c263ba550"
+    },
+    {
+      "path": "experiments/campaign.py",
+      "sha256": "692509b3bed89bc868a013248e388212f94d08854a8375a0a72cb3bc81637da5"
+    },
+    {
+      "path": "experiments/cli.py",
+      "sha256": "1db8744471ae224d031325dbb46c29e4839ad7da554276efd31f20ffef1ac4d2"
+    },
+    {
+      "path": "experiments/common.py",
+      "sha256": "7d44331d56aed2a57ef6031655523563bf9f55bc0815fd8067e00b55a119587a"
+    },
+    {
+      "path": "experiments/evaluate.py",
+      "sha256": "4c653f2021df9dc1c8f18e7bc415448f4fd7b143073839fa480ffa17aea0f08e"
+    },
+    {
+      "path": "experiments/reevaluate.py",
+      "sha256": "558e3d1b83c4c53ee6f036a3727e5cf7aa9a4eacecda2ecad4b46c50693e66c9"
+    },
+    {
+      "path": "experiments/run_gpt.py",
+      "sha256": "fa9e10b8168c7ab2dfc3786d3b0d9d60b815ca22e2dde132bfab837f0c34f689"
+    },
+    {
+      "path": "experiments/run_qwen_clips.py",
+      "sha256": "3dd09263ed2b90dd177551d554b732b94f28af44a91e2542bd415f60a0d8746b"
+    },
+    {
+      "path": "experiments/runner.py",
+      "sha256": "e0e0b05721e576055d7ac18a892567a99fa31119f12ee6c1da443704a924843d"
+    },
+    {
+      "path": "experiments/schemas/evaluation.schema.json",
+      "sha256": "90d62eedca20bac59c6ec67b996aba00397e9c56359085f8052f6b34ad5117d0"
+    },
+    {
+      "path": "experiments/schemas/result.schema.json",
+      "sha256": "e3a1bef7776279c9a682f6da325a24c9a05c6720db1aa631a300f89b18f1fa60"
+    },
+    {
+      "path": "experiments/symbolic.py",
+      "sha256": "727bf9380657ef6a812883cfc2d65f00676c6bc8b5d2ee3cd3bf898a2a20e096"
+    },
+    {
+      "path": "experiments/validation.py",
+      "sha256": "f41212544d86ca8716676a28a4f21dd289e95f9bf5a3b29f6d88ba71f37ded87"
+    },
+    {
+      "path": "experiments/vendor/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "experiments/vendor/goal_adapter.py",
+      "sha256": "6fda131ba74b5a8b5ee5bc70a589449074ccce8d8f11b789d6d0b4ac0108a92a"
+    },
+    {
+      "path": "experiments/verify_justina.py",
+      "sha256": "6900490317f2dbedfb55f185b48162c871fd6c3f5d1d2ebe911575e78b56a35b"
+    },
+    {
+      "path": "experiments/view.py",
+      "sha256": "4018ba8024ff2fddc6ec396275dabac4a2259b09b657a53f8b82eb5a090e612e"
+    },
+    {
+      "path": "qwen_gpsr/domain/goal_schema.py",
+      "sha256": "21482ebc75c914b3cf689a993d4c8e6043fb581d5f2fc4be87b25fb4753c6627"
+    },
+    {
+      "path": "qwen_gpsr/runtime/resources.py",
+      "sha256": "6fb5fc2975c5314284bc961680cd0618f94921209f1acc71c4de2e3d5b1fe972"
+    }
+  ],
+  "records": 236,
+  "scope": "offline contract correction only; no model queries or automatic semantic approval"
+}

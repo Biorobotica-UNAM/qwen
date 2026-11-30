@@ -25,7 +25,7 @@ def inventory(directory, patterns):
             'sha256': hashlib.sha256(encoded).hexdigest(), 'files': entries}
 
 
-def metadata(adapter_path, inference, model, runtime):
+def metadata(adapter_path, inference, model, runtime, *, max_new_tokens=None):
     adapter = inventory(adapter_path, ['*.json', '*.safetensors', '*.bin', '*.txt', '*.model', '*.jinja'])
     catalogs = inventory(CATALOG_DIR, ['names/*.md', 'maps/*names.md', 'objects/objects.md'])
     sources = inventory(REPO_ROOT, ['qwen_gpsr/runtime/inference.py', 'qwen_gpsr/runtime/server.py',
@@ -44,7 +44,7 @@ def metadata(adapter_path, inference, model, runtime):
         'adapter_path': str(Path(adapter_path).resolve()), 'adapter_inventory': adapter,
         'normalizer_sha256': file_sha256(REPO_ROOT / 'qwen_gpsr/domain/command_normalizer.py'),
         'catalogs_inventory': catalogs, 'source_inventory': sources,
-        'generation': {'do_sample': False, 'max_new_tokens': inference.MAX_NEW_TOKENS,
+        'generation': {'do_sample': False, 'max_new_tokens': inference.MAX_NEW_TOKENS if max_new_tokens is None else max_new_tokens,
                        'repetition_penalty': 1.05},
         'model_generation_config': model.generation_config.to_dict(),
         'runtime': runtime, 'python': platform.python_version(), 'packages': packages,

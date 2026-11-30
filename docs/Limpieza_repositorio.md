@@ -1,4 +1,34 @@
+# Cierre y limpieza del repositorio
+
+<a id="cierre-final-20261129"></a>
+
+## Cierre del repositorio — 29 de noviembre de 2026
+
+El material activo corresponde a la campaña final con GPT personalizado v1.9, Qwen 3B–CLIPS, Qwen 7B–CLIPS y los 236 controles auxiliares. La consulta principal es el [concentrado final](../reports/concentrado_final/index.html); la reproducción sin modelos está en [reproducibilidad](../reproducibilidad/README.md).
+
+Se archivaron artículos preliminares, pilotos de octubre, ensayos de preparación, comprobaciones internas ya concluidas, salidas GPT anteriores que no son dependencias del cierre, y diarios extensos de adquisición. Se retiraron del análisis activo los programas y pruebas exclusivos de GPT v1.8 y las herramientas de revisión histórica que operaban sobre identificadores anteriores. Las pruebas de objetivos, mensajes y destino de basura se actualizaron para utilizar las salidas originales de v1.9.
+
+Se conservaron los datos finales, los dictámenes y sus auditorías, el corpus y entrenamiento, las reglas y contratos, los instrumentos de evaluación, las pruebas del sistema y las fuentes históricas que el análisis final necesita. Algunas campañas contienen registros antiguos junto a los Qwen originales: se preservan sus archivos íntegros para mantener sus huellas, sin sumar esos GPT al resultado final. El archivo de resultados v1.8 editado se conserva únicamente para trazar la transferencia de dictámenes. El acta congelada mantiene su enlace a la configuración original.
+
+El retiro se hizo después de comprimir y verificar cada archivo por SHA-256. El [plan](../archives/limpieza_final_20261129/plan.json), [inventario](../archives/limpieza_final_20261129/inventario.json) y [archivo recuperable](../archives/limpieza_final_20261129/material_retirado_y_versiones_previas.tar.gz) conservan rutas, tamaños, huellas y versiones previas de los documentos ajustados. Los diarios se archivan porque la reproducción final usa inferencias y evaluaciones guardadas; para inspeccionar el diario completo o repetir herramientas históricas debe restaurarse primero.
+
+Para recuperar material sin sobrescribir los archivos actuales, desde la raíz:
+
+```bash
+mkdir -p /tmp/qwen-historico
+# Sustituir la ruta final por el archivo o prefijo requerido del inventario.
+tar -xzf archives/limpieza_final_20261129/material_retirado_y_versiones_previas.tar.gz \
+  -C /tmp/qwen-historico --keep-old-files --wildcards 'reports/comparativo_escenario_20261024/*'
+```
+
+El respaldo de limpieza es local y no forma parte del paquete final. El paquete anterior se conserva como versión previa; la entrega limpia se identifica con su nuevo inventario y sus propias huellas. No se cambian inferencias, dictámenes, referencias aprobadas ni pesos al limpiar.
+
+## Registros anteriores
+
 # Limpieza y revisión documental — 4 de noviembre de 2026
+
+Registro histórico. La organización vigente al 8 de noviembre y su verificación
+se describen en el [informe consolidado de preparación](Limpieza_repositorio.md#cierre-final-20261129).
 
 ## Alcance
 

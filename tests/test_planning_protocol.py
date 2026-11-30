@@ -3,9 +3,27 @@ import unittest
 
 from experiments.common import INITIAL_STATE, ROOT
 from experiments.symbolic import SymbolicPlanner
+from experiments.validation import plan_issues
 
 
 class PlanningProtocolTests(unittest.TestCase):
+    def test_align_precedes_object_perception_only_at_table_supports(self):
+        for location,expected in [('side_tables',True),('mesa',True),('kitchen',False)]:
+            for target in ['find(apple, kind=object)',
+                           'find(fruit, kind=object, property=biggest)',
+                           'find(person, kind=person)']:
+                with self.subTest(location=location,target=target):
+                    _,facts=self.planner.adapt([f'go({location})',target])
+                    plan,details=self.planner.extract(self.planner.plan(facts,INITIAL_STATE))
+                    self.assertEqual(plan_issues(plan),[])
+                    ops=[(s['action'],s['params'][0]) for s in plan if s['step']>=1001]
+                    align=('align','table')
+                    self.assertEqual(align in ops,expected and 'kind=object' in target)
+                    if align in ops:
+                        perception=next(i for i,(a,_) in enumerate(ops)
+                                        if a in {'find_object','analyze_objects'})
+                        self.assertEqual(ops.index(align)+1,perception)
+
     def setUp(self):
         self.planner = SymbolicPlanner([ROOT/'vendor/goals_planning.clp'])
 

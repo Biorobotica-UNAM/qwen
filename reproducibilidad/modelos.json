@@ -1,0 +1,30 @@
+{
+  "date": "2026-11-29",
+  "policy": "Enlaces facilitados por el autor; huellas verificadas sobre los archivos locales. No se descargaron los archivos remotos.",
+  "models": [
+    {
+      "name": "3B",
+      "base_model": "Qwen/Qwen2.5-3B",
+      "base_revision_in_adapter_config": null,
+      "download_url": "https://mega.nz/file/KkQ0FZTa#oiXJRGEYMkFXcPazJ0XPq60R9l-j4iBLms83vv_lyhw",
+      "remote_download_verified": false,
+      "weights_path": "models/nl2cd_qwen3b/adapter_model.safetensors",
+      "weights_bytes": 239536272,
+      "weights_sha256": "f2804e2ef8082f01821f8e1a3e794c46454ead24e4df50064cc4698ee7936ca7",
+      "selected_checkpoint": 7000,
+      "selected_checkpoint_weights_sha256": "f2804e2ef8082f01821f8e1a3e794c46454ead24e4df50064cc4698ee7936ca7"
+    },
+    {
+      "name": "7B",
+      "base_model": "Qwen/Qwen2.5-7B",
+      "base_revision_in_adapter_config": null,
+      "download_url": "https://mega.nz/file/jxAHxBIB#CskENnEcBXkA56ifCHOi_ej1x5nLOSYUJCEok6Ott6A",
+      "remote_download_verified": false,
+      "weights_path": "models/nl2cd_qwen7b/adapter_model.safetensors",
+      "weights_bytes": 323014168,
+      "weights_sha256": "8596b985b27b553d8f211d5b749612ae886e04efe8a05a1569103c5511b246c7",
+      "selected_checkpoint": 5000,
+      "selected_checkpoint_weights_sha256": "8596b985b27b553d8f211d5b749612ae886e04efe8a05a1569103c5511b246c7"
+    }
+  ]
+}

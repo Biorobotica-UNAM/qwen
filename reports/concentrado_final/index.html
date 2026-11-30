@@ -1,0 +1,138 @@
+<!doctype html><html lang="es"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Concentrado final GPSR</title><style>body{font:16px/1.6 system-ui;background:#edf2f5;color:#243343;margin:0}main{max-width:1100px;background:white;margin:24px auto;padding:32px}h1,h2{color:#126477}table{border-collapse:collapse;width:100%;display:block;overflow:auto}td,th{padding:10px;border-bottom:1px solid #d4e0e5;text-align:left}th{background:#e8f3f3}a{color:#066c87}code{overflow-wrap:anywhere}@media(max-width:700px){main{margin:0;padding:18px}}</style><main><h1>Concentrado final del experimento GPSR</h1>
+<p>Actualizado el 26 de noviembre de 2026. Punto de entrada para analizar la campaña consolidada: <strong>300 órdenes, cinco repeticiones y tres sistemas; 4.500 resultados seleccionados y 236 controles CLIPS</strong>.</p>
+<h2>Consultas principales</h2>
+<ul>
+<li><a href="../reporte_tesis_20261112/Reporte_tesis.html">Reporte de tesis: capítulos 6 y 7, HTML</a> · <a href="../reporte_tesis_20261112/Capitulos_6_y_7.md">Markdown editable</a>.</li>
+<li><a href="../analisis_final_20261109/Resultados_experimento_final.html">Explorador de resultados y gráficas</a>.</li>
+<li><a href="../analisis_final_20261109/INFORME.md">Informe técnico y auditorías</a>.</li>
+</ul>
+<h2>Cumplimiento según dictámenes finales</h2>
+<table>
+<thead>
+<tr>
+<th>Bloque</th>
+<th>Qwen 3B + CLIPS</th>
+<th>Qwen 7B + CLIPS</th>
+<th>GPT</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Principal</td>
+<td>845/900 (93.89 %)</td>
+<td>900/900 (100.00 %)</td>
+<td>888/900 (98.67 %)</td>
+</tr>
+<tr>
+<td>Composición</td>
+<td>150/200 (75.00 %)</td>
+<td>140/200 (70.00 %)</td>
+<td>198/200 (99.00 %)</td>
+</tr>
+<tr>
+<td>Límites</td>
+<td>5/160 (3.12 %)</td>
+<td>5/160 (3.12 %)</td>
+<td>2/160 (1.25 %)</td>
+</tr>
+</tbody>
+</table>
+<p>Las tasas incluyen errores, rechazos y aclaraciones de tareas evaluables en el denominador. Ambigüedad se analiza por tipo de respuesta y adecuación; no se mezcla con cumplimiento de planes. Las tasas describen los dictámenes consolidados y su procedencia mixta.</p>
+<h2>Tipos de respuesta observados</h2>
+<table>
+<thead>
+<tr>
+<th>Sistema</th>
+<th>Planes</th>
+<th>Aclaraciones</th>
+<th>Rechazos</th>
+<th>Errores</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Qwen 3B + CLIPS</td>
+<td>1295</td>
+<td>0</td>
+<td>0</td>
+<td>205</td>
+</tr>
+<tr>
+<td>Qwen 7B + CLIPS</td>
+<td>1370</td>
+<td>0</td>
+<td>0</td>
+<td>130</td>
+</tr>
+<tr>
+<td>GPT</td>
+<td>1207</td>
+<td>155</td>
+<td>138</td>
+<td>0</td>
+</tr>
+</tbody>
+</table>
+<h2>Tablas para análisis</h2>
+<table>
+<thead>
+<tr>
+<th>Archivo</th>
+<th>Contenido</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="../analisis_final_20261109/resultados_semanticos_por_intento.csv">Resultados por intento (4.500 filas)</a></td>
+<td>Base para filtrar por modelo, bloque, caso y dictamen.</td>
+</tr>
+<tr>
+<td><a href="../analisis_final_20261109/metricas_semanticas_por_bloque.csv">Métricas semánticas por bloque</a></td>
+<td>Numeradores, denominadores y tasas.</td>
+</tr>
+<tr>
+<td><a href="../analisis_final_20261109/diferencias_semanticas_emparejadas.csv">Diferencias e intervalos</a></td>
+<td>Bootstrap emparejado por escenario y sensibilidad.</td>
+</tr>
+<tr>
+<td><a href="../analisis_final_20261109/fallos_qwen_por_intento.csv">Errores Qwen por intento</a></td>
+<td>Diagnóstico técnico por causa general.</td>
+</tr>
+<tr>
+<td><a href="../analisis_final_20261109/gpt_no_plan_por_intento.csv">Aclaraciones y rechazos GPT</a></td>
+<td>Mensajes y clasificación.</td>
+</tr>
+<tr>
+<td><a href="../analisis_final_20261109/latencias.csv">Latencias</a></td>
+<td>Medianas y percentiles por condición.</td>
+</tr>
+<tr>
+<td><a href="../analisis_final_20261109/recursos.csv">Recursos</a></td>
+<td>Cliente y proceso local separados.</td>
+</tr>
+<tr>
+<td><a href="../analisis_final_20261109/consistencia_por_orden.csv">Consistencia</a></td>
+<td>Variación entre cinco repeticiones.</td>
+</tr>
+<tr>
+<td><a href="../analisis_final_20261109/procedencia_dictamenes.csv">Procedencia de dictámenes</a></td>
+<td>Origen de las decisiones semánticas.</td>
+</tr>
+<tr>
+<td><a href="../revision_semantica_gpt_v19_20261126/dictamenes_vigentes.csv">Revisión agrupada</a></td>
+<td>979 grupos vigentes; revisión asistida cerrada.</td>
+</tr>
+<tr>
+<td><a href="../analisis_final_20261109/gpt_perfil_por_respuesta.csv">Tokens GPT</a></td>
+<td>Uso observado por tipo de respuesta.</td>
+</tr>
+</tbody>
+</table>
+<p>Los CSV se enlazan a su ubicación canónica para evitar copias divergentes. El archivo <code>catalogo.csv</code> reúne sus rutas, tamaños y huellas SHA-256; <code>resumen.json</code> contiene los indicadores de este concentrado.</p>
+<h2>Interpretación y procedencia</h2>
+<p>La campaña GPT vigente contiene <strong>1.500 inferencias originales del prompt 1.9</strong>, sin modificaciones manuales, errores técnicos ni reintentos. Sustituye la cohorte v1.8 editada. El panel y sus gráficas usan la nueva campaña. La revisión asistida de las 285 variantes nuevas está cerrada: <strong>205 planes cumplen, 20 incumplen, 56 rechazos son adecuados y cuatro inadecuados</strong>. No quedan dictámenes pendientes. La coincidencia literal no se utiliza como aprobación automática. Las aclaraciones siguen fuera del análisis del diálogo.</p>
+<p>El costo declarado de esta campaña es <strong>US$10,75</strong>. Las campañas anteriores costaron US$8,20 y US$10,45: <strong>US$29,40</strong> entre las tres, sin incluir pruebas internas de costo no comunicado. Los capítulos 6 y 7 y su HTML están sincronizados al 26 de noviembre con los dictámenes finales de v1.9, las ocho figuras del documento y el costo declarado de la campaña.</p>
+<h2>Organización y recuperación</h2>
+<p>El árbol activo conserva el análisis final, los capítulos de tesis, los dictámenes, las tres campañas fuente de Qwen y controles, y la campaña GPT v1.9. Las fechas de las carpetas originales se mantienen para preservar sus referencias.</p>
+<p>Los pilotos, artículos preliminares, ensayos concluidos, programas exclusivos de campañas anteriores y diarios extensos se retiraron del árbol activo. El respaldo histórico de limpieza es local, no forma parte de la descarga pública de HTML; su ubicación y recuperación se documentan en el <a href="../../docs/Limpieza_repositorio.md#cierre-final-20261129">registro de limpieza</a>.</p>
+<p>Las inferencias, dictámenes y referencias aprobadas se conservaron. La <a href="../../reproducibilidad/README.md">verificación y reproducción final</a> utiliza resultados guardados y no requiere diarios completos, nuevas consultas ni cargar modelos.</p></main></html>

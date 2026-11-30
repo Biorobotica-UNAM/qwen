@@ -5,6 +5,46 @@ a partir del trabajo documentado y los artefactos disponibles; no se atribuyen
 fechas ni huellas desconocidas. La evidencia exacta de cada ensayo es el prompt
 congelado en su campaña, no este resumen.
 
+## v1.9-trash-destinations — 11 de noviembre de 2026
+
+- Prompt activo, basado en la copia verificable v1.8-catalog-context.
+- Prueba interna separada del 11 de noviembre: 8 órdenes × 2 repeticiones;
+  16 planes con contratos válidos y goals de colocación esperadas. Sin errores
+  técnicos ni parada por saldo. Evidencia en
+  `reports/prueba_interna_gpt_v19_20261111/`; no se integra a los resultados v1.8.
+- A petición de Sergio, un destino explícito `trash bin` se representa como
+  `place(X, at=trash bin)`, incluso con "in/into" en la instrucción inglesa.
+  El destino genérico `trash` conserva `place(X, in=trash)`; no identifica un
+  cubo concreto ni añade navegación a uno. La decisión depende del destino de
+  cada cláusula, no de una coincidencia global de palabras en la oración.
+- Se elimina la regla genérica de desecho que enviaba todo a `in=trash`; se
+  añaden ejemplos contrastados. Se conservan adquisición, orden y expansión
+  ejecutora de v1.8 byte por byte. No se añade una goal find para el cubo.
+- Copia estable en `prompts/system_prompt_v1_9_trash_destinations.md` y huella
+  en `prompt_history.json`. Las campañas congeladas y sus resultados no cambian.
+- Referencia general consultada: [OpenAI Docs: prompt engineering](https://developers.openai.com/api/docs/guides/prompt-engineering).
+
+## v1.8-catalog-context — 10 de noviembre de 2026
+
+- Se registran retrospectivamente la copia y huella realmente usadas en la
+  comprobación breve y en la campaña vigente de 1,500 combinaciones GPT.
+- Amplía ubicaciones, explicita convenciones generales del escenario y el
+  alias de ubicación bedside/side table(s). Su copia congelada se conserva;
+  la regla de desecho anterior explica parte del desajuste analizado.
+
+## v1.7 — 8 de noviembre de 2026
+
+- Corrige una omisión de instrumentación detectada después de la fase 3B final:
+  las reglas CLIPS y el ejecutor Justina ya admitían `align table`, pero el enum
+  del esquema y la expansión de búsqueda de objetos del prompt lo omitían.
+- El esquema incorpora únicamente la acción ejecutora `align`. El prompt emite
+  `align table` antes de buscar/analizar un objeto cuando la ubicación contiene
+  `table` o `mesa`, como `table-support` en las reglas existentes. No añade un
+  objetivo semántico ni modifica pesos, normalizador, adaptador o reglas.
+- La modificación se declara posterior a observar resultados finales de 3B.
+  Las inferencias y validaciones v1 se conservan; su reevaluación del contrato
+  se publica separada y versionada. Las fases restantes requieren campaña v2.
+
 ## v1.6 — 17 de octubre de 2026
 
 - Motivo: el piloto del 17 de octubre con v1.5 anunció `task completed` al inicio

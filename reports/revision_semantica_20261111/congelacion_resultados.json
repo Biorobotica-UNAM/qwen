@@ -1,0 +1,15 @@
+{
+  "date": "2026-11-11",
+  "purpose": "Base para revisión semántica humana; cambios posteriores requieren nueva versión documentada",
+  "selected_results": 4500,
+  "orders": 300,
+  "review_groups": 979,
+  "reviewer": "Sergio",
+  "source_hashes": {
+    "reports/experimento_complementario_gpt_20261110/campana/resultados.jsonl": "11224fce0ed2604c8f8d43cab07347034514332c5acc0756b3afce08d34377d8",
+    "reports/analisis_final_20261109/intentos_principales.csv": "8987e061d695fed53d127774869ea476bb07bab879503d2c436e11015f35eb16",
+    "reports/analisis_final_20261109/seleccion_resultados_vigentes.json": "fcdb6fdb63b6a8f0b9780fea5340be3940f9fe7ee6f32fedcde9689fca573829",
+    "reports/analisis_final_20261109/correcciones_manuales_salidas_gpt.json": "d8d8f315541b9af4b14e3f00cf7a6ad18b0567112561dd2b2d140b25b8d420c7",
+    "reports/analisis_final_20261109/correccion_referencia_trash_20261111.json": "14023433498b568dd5bcd175d36f35a29522e769763602cdc80f74491080775f"
+  }
+}

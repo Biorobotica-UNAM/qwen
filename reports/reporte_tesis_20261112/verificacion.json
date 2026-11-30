@@ -1,0 +1,21 @@
+{
+  "date": "2026-11-26",
+  "status": "passed",
+  "gpt_prompt_version": "1.9-trash-destinations",
+  "selected_attempts": 4500,
+  "fulfilled_plans": 3133,
+  "failed_plans": 739,
+  "technical_errors": 335,
+  "pending_verdicts": 0,
+  "gpt_contract_valid_plans": 1206,
+  "gpt_produced_plans": 1207,
+  "current_campaign_cost_usd": 10.75,
+  "numeric_tables_checked": 8,
+  "embedded_figures": 8,
+  "copied_current_figures_checked": 14,
+  "local_links_checked": 63,
+  "source_hashes_checked": 29,
+  "output_hashes_checked": 22,
+  "selected_training_weights_verified": true,
+  "raw_results_and_reviews_unchanged": true
+}

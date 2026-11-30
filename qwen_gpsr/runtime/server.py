@@ -62,7 +62,11 @@ class QwenBackend:
         cpu_offload: bool,
         cpu_threads: int,
         allow_tf32: bool,
+        max_new_tokens: int = inference.MAX_NEW_TOKENS,
     ) -> None:
+        if max_new_tokens < 1:
+            raise ValueError("max_new_tokens must be positive")
+        self.max_new_tokens = max_new_tokens
         used_threads = inference.configure_runtime_resources(
             cpu_threads=cpu_threads,
             allow_tf32=allow_tf32,
@@ -90,7 +94,7 @@ class QwenBackend:
             "device_map": device_map, "max_memory": max_memory,
             "cpu_offload": cpu_offload, "cpu_threads": used_threads,
             "allow_tf32": allow_tf32,
-        })
+        }, max_new_tokens=max_new_tokens)
         self.started_at = time.time()
         print("Qwen HTTP backend ready.")
 
@@ -104,6 +108,7 @@ class QwenBackend:
                     self.tokenizer,
                     normalizer=self.normalizer,
                     return_normalized=True,
+                    max_new_tokens=self.max_new_tokens,
                 )
             result['resource_usage'] = resources.result
             return result
@@ -175,6 +180,7 @@ class QwenRequestHandler(BaseHTTPRequestHandler):
                         "normalized_input": result.get("normalized_input", command),
                         "elapsed_ms": elapsed_ms,
                         "resource_usage": result.get("resource_usage"),
+                        "generation": result.get("generation"),
                         "effective_config_sha256": self.backend.metadata["effective_config_sha256"],
                     },
                     HTTPStatus.UNPROCESSABLE_ENTITY,
@@ -222,12 +228,21 @@ class QwenRequestHandler(BaseHTTPRequestHandler):
         return data
 
     def _send_json(self, payload: dict[str, Any], status: HTTPStatus = HTTPStatus.OK) -> None:
+        if getattr(self, "_connection_lost", False):
+            return
         body = json.dumps(payload, ensure_ascii=False).encode("utf-8")
-        self.send_response(status)
-        self.send_header("Content-Type", "application/json")
-        self.send_header("Content-Length", str(len(body)))
-        self.end_headers()
-        self.wfile.write(body)
+        try:
+            self.send_response(status)
+            self.send_header("Content-Type", "application/json")
+            self.send_header("Content-Length", str(len(body)))
+            self.end_headers()
+            self.wfile.write(body)
+        except (BrokenPipeError, ConnectionResetError):
+            # The remote inference may have finished after the client's deadline.
+            # Sending an HTTP error through this same socket cannot succeed.
+            self._connection_lost = True
+            self.close_connection = True
+            self.log_error("client disconnected; response not delivered")
 
     def _send_error(self, status: HTTPStatus, message: str) -> None:
         self._send_json({"ok": False, "error": message}, status)
@@ -256,7 +271,11 @@ def parse_args() -> argparse.Namespace:
     parser.add_argument("--no-tf32", action="store_true")
     parser.add_argument("--api-key", default=os.environ.get("QWEN_API_KEY", ""))
     parser.add_argument("--max-body-bytes", type=int, default=8192)
-    return parser.parse_args()
+    parser.add_argument("--max-new-tokens", type=int, default=inference.MAX_NEW_TOKENS)
+    args = parser.parse_args()
+    if args.max_new_tokens < 1:
+        parser.error("--max-new-tokens must be positive")
+    return args
 
 
 def main() -> None:
@@ -269,6 +288,7 @@ def main() -> None:
         cpu_offload=args.cpu_offload,
         cpu_threads=args.cpu_threads,
         allow_tf32=not args.no_tf32,
+        max_new_tokens=args.max_new_tokens,
     )
     QwenRequestHandler.api_key = args.api_key
     QwenRequestHandler.max_body_bytes = args.max_body_bytes

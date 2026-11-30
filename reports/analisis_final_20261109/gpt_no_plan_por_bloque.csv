@@ -1,0 +1,11 @@
+﻿block,kind,scheduled_attempts,nonplan_attempts,orders,class_admissible,class_inadmissible,task_evaluable,human_reviews
+all,clarification,1500,155,32,151,4,4,0
+all,rejected,1500,138,33,129,9,49,0
+principal,clarification,900,0,0,0,0,0,0
+principal,rejected,900,9,3,0,9,9,0
+composition,clarification,200,0,0,0,0,0,0
+composition,rejected,200,0,0,0,0,0,0
+limits,clarification,200,4,1,0,4,4,0
+limits,rejected,200,80,20,80,0,40,0
+ambiguity,clarification,200,151,31,151,0,0,0
+ambiguity,rejected,200,49,10,49,0,0,0

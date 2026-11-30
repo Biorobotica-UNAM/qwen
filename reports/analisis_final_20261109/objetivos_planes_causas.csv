@@ -1,0 +1,136 @@
+﻿model,block,category,label,primary_attempts,orders,any_presence_attempts
+qwen3b_clips,all,action_change,"Goals omitidas, añadidas o sustituidas",5,1,5
+qwen3b_clips,all,goal_order,Cambio de orden de las goals,0,0,0
+qwen3b_clips,all,relation_change,Relación de colocación distinta,15,3,15
+qwen3b_clips,all,location_change,Ubicación de navegación distinta,60,12,60
+qwen3b_clips,all,entity_naming,Nombre o categoría de entidad diferente,0,0,0
+qwen3b_clips,all,visual_attribute,Atributo visual diferente,75,15,75
+qwen3b_clips,all,destination_naming,Denominación de destino diferente,0,0,0
+qwen3b_clips,all,runtime_normalization,Normalización resuelta por el adaptador,75,15,75
+qwen3b_clips,all,information_key,Clave o contenido de información diferente,0,0,95
+qwen3b_clips,principal,action_change,"Goals omitidas, añadidas o sustituidas",5,1,5
+qwen3b_clips,principal,goal_order,Cambio de orden de las goals,0,0,0
+qwen3b_clips,principal,relation_change,Relación de colocación distinta,15,3,15
+qwen3b_clips,principal,location_change,Ubicación de navegación distinta,45,9,45
+qwen3b_clips,principal,entity_naming,Nombre o categoría de entidad diferente,0,0,0
+qwen3b_clips,principal,visual_attribute,Atributo visual diferente,55,11,55
+qwen3b_clips,principal,destination_naming,Denominación de destino diferente,0,0,0
+qwen3b_clips,principal,runtime_normalization,Normalización resuelta por el adaptador,45,9,45
+qwen3b_clips,principal,information_key,Clave o contenido de información diferente,0,0,60
+qwen3b_clips,composition,action_change,"Goals omitidas, añadidas o sustituidas",0,0,0
+qwen3b_clips,composition,goal_order,Cambio de orden de las goals,0,0,0
+qwen3b_clips,composition,relation_change,Relación de colocación distinta,0,0,0
+qwen3b_clips,composition,location_change,Ubicación de navegación distinta,15,3,15
+qwen3b_clips,composition,entity_naming,Nombre o categoría de entidad diferente,0,0,0
+qwen3b_clips,composition,visual_attribute,Atributo visual diferente,0,0,0
+qwen3b_clips,composition,destination_naming,Denominación de destino diferente,0,0,0
+qwen3b_clips,composition,runtime_normalization,Normalización resuelta por el adaptador,30,6,30
+qwen3b_clips,composition,information_key,Clave o contenido de información diferente,0,0,35
+qwen3b_clips,limits,action_change,"Goals omitidas, añadidas o sustituidas",0,0,0
+qwen3b_clips,limits,goal_order,Cambio de orden de las goals,0,0,0
+qwen3b_clips,limits,relation_change,Relación de colocación distinta,0,0,0
+qwen3b_clips,limits,location_change,Ubicación de navegación distinta,0,0,0
+qwen3b_clips,limits,entity_naming,Nombre o categoría de entidad diferente,0,0,0
+qwen3b_clips,limits,visual_attribute,Atributo visual diferente,20,4,20
+qwen3b_clips,limits,destination_naming,Denominación de destino diferente,0,0,0
+qwen3b_clips,limits,runtime_normalization,Normalización resuelta por el adaptador,0,0,0
+qwen3b_clips,limits,information_key,Clave o contenido de información diferente,0,0,0
+qwen3b_clips,ambiguity,action_change,"Goals omitidas, añadidas o sustituidas",0,0,0
+qwen3b_clips,ambiguity,goal_order,Cambio de orden de las goals,0,0,0
+qwen3b_clips,ambiguity,relation_change,Relación de colocación distinta,0,0,0
+qwen3b_clips,ambiguity,location_change,Ubicación de navegación distinta,0,0,0
+qwen3b_clips,ambiguity,entity_naming,Nombre o categoría de entidad diferente,0,0,0
+qwen3b_clips,ambiguity,visual_attribute,Atributo visual diferente,0,0,0
+qwen3b_clips,ambiguity,destination_naming,Denominación de destino diferente,0,0,0
+qwen3b_clips,ambiguity,runtime_normalization,Normalización resuelta por el adaptador,0,0,0
+qwen3b_clips,ambiguity,information_key,Clave o contenido de información diferente,0,0,0
+qwen7b_clips,all,action_change,"Goals omitidas, añadidas o sustituidas",35,7,35
+qwen7b_clips,all,goal_order,Cambio de orden de las goals,0,0,0
+qwen7b_clips,all,relation_change,Relación de colocación distinta,15,3,15
+qwen7b_clips,all,location_change,Ubicación de navegación distinta,50,10,50
+qwen7b_clips,all,entity_naming,Nombre o categoría de entidad diferente,0,0,0
+qwen7b_clips,all,visual_attribute,Atributo visual diferente,65,13,65
+qwen7b_clips,all,destination_naming,Denominación de destino diferente,0,0,0
+qwen7b_clips,all,runtime_normalization,Normalización resuelta por el adaptador,70,14,70
+qwen7b_clips,all,information_key,Clave o contenido de información diferente,5,1,80
+qwen7b_clips,principal,action_change,"Goals omitidas, añadidas o sustituidas",10,2,10
+qwen7b_clips,principal,goal_order,Cambio de orden de las goals,0,0,0
+qwen7b_clips,principal,relation_change,Relación de colocación distinta,10,2,10
+qwen7b_clips,principal,location_change,Ubicación de navegación distinta,45,9,45
+qwen7b_clips,principal,entity_naming,Nombre o categoría de entidad diferente,0,0,0
+qwen7b_clips,principal,visual_attribute,Atributo visual diferente,50,10,50
+qwen7b_clips,principal,destination_naming,Denominación de destino diferente,0,0,0
+qwen7b_clips,principal,runtime_normalization,Normalización resuelta por el adaptador,45,9,45
+qwen7b_clips,principal,information_key,Clave o contenido de información diferente,0,0,50
+qwen7b_clips,composition,action_change,"Goals omitidas, añadidas o sustituidas",25,5,25
+qwen7b_clips,composition,goal_order,Cambio de orden de las goals,0,0,0
+qwen7b_clips,composition,relation_change,Relación de colocación distinta,5,1,5
+qwen7b_clips,composition,location_change,Ubicación de navegación distinta,5,1,5
+qwen7b_clips,composition,entity_naming,Nombre o categoría de entidad diferente,0,0,0
+qwen7b_clips,composition,visual_attribute,Atributo visual diferente,0,0,0
+qwen7b_clips,composition,destination_naming,Denominación de destino diferente,0,0,0
+qwen7b_clips,composition,runtime_normalization,Normalización resuelta por el adaptador,25,5,25
+qwen7b_clips,composition,information_key,Clave o contenido de información diferente,5,1,30
+qwen7b_clips,limits,action_change,"Goals omitidas, añadidas o sustituidas",0,0,0
+qwen7b_clips,limits,goal_order,Cambio de orden de las goals,0,0,0
+qwen7b_clips,limits,relation_change,Relación de colocación distinta,0,0,0
+qwen7b_clips,limits,location_change,Ubicación de navegación distinta,0,0,0
+qwen7b_clips,limits,entity_naming,Nombre o categoría de entidad diferente,0,0,0
+qwen7b_clips,limits,visual_attribute,Atributo visual diferente,15,3,15
+qwen7b_clips,limits,destination_naming,Denominación de destino diferente,0,0,0
+qwen7b_clips,limits,runtime_normalization,Normalización resuelta por el adaptador,0,0,0
+qwen7b_clips,limits,information_key,Clave o contenido de información diferente,0,0,0
+qwen7b_clips,ambiguity,action_change,"Goals omitidas, añadidas o sustituidas",0,0,0
+qwen7b_clips,ambiguity,goal_order,Cambio de orden de las goals,0,0,0
+qwen7b_clips,ambiguity,relation_change,Relación de colocación distinta,0,0,0
+qwen7b_clips,ambiguity,location_change,Ubicación de navegación distinta,0,0,0
+qwen7b_clips,ambiguity,entity_naming,Nombre o categoría de entidad diferente,0,0,0
+qwen7b_clips,ambiguity,visual_attribute,Atributo visual diferente,0,0,0
+qwen7b_clips,ambiguity,destination_naming,Denominación de destino diferente,0,0,0
+qwen7b_clips,ambiguity,runtime_normalization,Normalización resuelta por el adaptador,0,0,0
+qwen7b_clips,ambiguity,information_key,Clave o contenido de información diferente,0,0,0
+gpt_direct,all,action_change,"Goals omitidas, añadidas o sustituidas",0,0,0
+gpt_direct,all,goal_order,Cambio de orden de las goals,0,0,0
+gpt_direct,all,relation_change,Relación de colocación distinta,0,0,0
+gpt_direct,all,location_change,Ubicación de navegación distinta,0,0,0
+gpt_direct,all,entity_naming,Nombre o categoría de entidad diferente,3,2,3
+gpt_direct,all,visual_attribute,Atributo visual diferente,126,31,129
+gpt_direct,all,destination_naming,Denominación de destino diferente,0,0,0
+gpt_direct,all,runtime_normalization,Normalización resuelta por el adaptador,0,0,0
+gpt_direct,all,information_key,Clave o contenido de información diferente,0,0,0
+gpt_direct,principal,action_change,"Goals omitidas, añadidas o sustituidas",0,0,0
+gpt_direct,principal,goal_order,Cambio de orden de las goals,0,0,0
+gpt_direct,principal,relation_change,Relación de colocación distinta,0,0,0
+gpt_direct,principal,location_change,Ubicación de navegación distinta,0,0,0
+gpt_direct,principal,entity_naming,Nombre o categoría de entidad diferente,0,0,0
+gpt_direct,principal,visual_attribute,Atributo visual diferente,84,22,84
+gpt_direct,principal,destination_naming,Denominación de destino diferente,0,0,0
+gpt_direct,principal,runtime_normalization,Normalización resuelta por el adaptador,0,0,0
+gpt_direct,principal,information_key,Clave o contenido de información diferente,0,0,0
+gpt_direct,composition,action_change,"Goals omitidas, añadidas o sustituidas",0,0,0
+gpt_direct,composition,goal_order,Cambio de orden de las goals,0,0,0
+gpt_direct,composition,relation_change,Relación de colocación distinta,0,0,0
+gpt_direct,composition,location_change,Ubicación de navegación distinta,0,0,0
+gpt_direct,composition,entity_naming,Nombre o categoría de entidad diferente,0,0,0
+gpt_direct,composition,visual_attribute,Atributo visual diferente,0,0,0
+gpt_direct,composition,destination_naming,Denominación de destino diferente,0,0,0
+gpt_direct,composition,runtime_normalization,Normalización resuelta por el adaptador,0,0,0
+gpt_direct,composition,information_key,Clave o contenido de información diferente,0,0,0
+gpt_direct,limits,action_change,"Goals omitidas, añadidas o sustituidas",0,0,0
+gpt_direct,limits,goal_order,Cambio de orden de las goals,0,0,0
+gpt_direct,limits,relation_change,Relación de colocación distinta,0,0,0
+gpt_direct,limits,location_change,Ubicación de navegación distinta,0,0,0
+gpt_direct,limits,entity_naming,Nombre o categoría de entidad diferente,3,2,3
+gpt_direct,limits,visual_attribute,Atributo visual diferente,42,9,45
+gpt_direct,limits,destination_naming,Denominación de destino diferente,0,0,0
+gpt_direct,limits,runtime_normalization,Normalización resuelta por el adaptador,0,0,0
+gpt_direct,limits,information_key,Clave o contenido de información diferente,0,0,0
+gpt_direct,ambiguity,action_change,"Goals omitidas, añadidas o sustituidas",0,0,0
+gpt_direct,ambiguity,goal_order,Cambio de orden de las goals,0,0,0
+gpt_direct,ambiguity,relation_change,Relación de colocación distinta,0,0,0
+gpt_direct,ambiguity,location_change,Ubicación de navegación distinta,0,0,0
+gpt_direct,ambiguity,entity_naming,Nombre o categoría de entidad diferente,0,0,0
+gpt_direct,ambiguity,visual_attribute,Atributo visual diferente,0,0,0
+gpt_direct,ambiguity,destination_naming,Denominación de destino diferente,0,0,0
+gpt_direct,ambiguity,runtime_normalization,Normalización resuelta por el adaptador,0,0,0
+gpt_direct,ambiguity,information_key,Clave o contenido de información diferente,0,0,0

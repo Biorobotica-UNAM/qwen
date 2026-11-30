@@ -1,0 +1,610 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Capítulos 6 y 7 · GPT v1.9 · Experimento GPSR</title><style>body{margin:0;background:#edf1f5;color:#233044;font:17px/1.65 Georgia,serif}main{max-width:1050px;margin:28px auto;background:white;padding:48px 64px;box-shadow:0 5px 25px #20304718}h1,h2,h3,h4,nav{font-family:system-ui,sans-serif;line-height:1.3}h1{font-size:30px}h2{margin-top:60px;border-top:3px solid #187e81;padding-top:24px}h3{margin-top:38px;color:#175d69}h4{margin-top:26px}img{display:block;max-width:100%;height:auto;margin:28px auto 8px}table{border-collapse:collapse;width:100%;font:14px/1.5 system-ui,sans-serif;display:block;overflow-x:auto;margin:24px 0}td,th{padding:10px 12px;border-bottom:1px solid #ccd8df;text-align:left}th{background:#e6f1f1}tr:nth-child(even){background:#f6f8fa}a{color:#086a80}code{font-size:.88em;overflow-wrap:anywhere}nav{background:#edf5f5;padding:18px;border-radius:8px;font-size:14px}.toc ul{padding-left:20px}p{orphans:3;widows:3}@media(max-width:700px){main{margin:0;padding:25px 18px}body{font-size:16px}h1{font-size:25px}}@media print{body{background:white;font-size:11pt}main{margin:0;padding:0;box-shadow:none;max-width:none}nav{display:none}h2{break-before:page}h2,h3,h4{break-after:avoid}img{max-height:210mm}a{color:inherit;text-decoration:none}}</style></head><body><main><nav><strong>Reporte para tesis · 26 de noviembre de 2026</strong> · <a href="Capitulos_6_y_7.md">Markdown</a> · <a href="../analisis_final_20261109/Resultados_experimento_final.html">Explorar resultados</a><details><summary>Contenido del reporte</summary><div class="toc">
+<ul>
+<li><a href="#diseno-experimental-y-resultados-de-la-comparacion-de-sistemas-de-interpretacion-y-planificacion-gpsr">Diseño experimental y resultados de la comparación de sistemas de interpretación y planificación GPSR</a><ul>
+<li><a href="#6-diseno-experimental-y-criterios-de-evaluacion">6. Diseño experimental y criterios de evaluación</a><ul>
+<li><a href="#61-objetivo-y-diseno-de-la-comparacion">6.1. Objetivo y diseño de la comparación</a></li>
+<li><a href="#62-conjuntos-de-desarrollo-y-evaluacion-final">6.2. Conjuntos de desarrollo y evaluación final</a><ul>
+<li><a href="#621-antecedentes-de-desarrollo">6.2.1. Antecedentes de desarrollo</a></li>
+<li><a href="#622-bloques-del-conjunto-final">6.2.2. Bloques del conjunto final</a></li>
+<li><a href="#623-fichas-referencias-y-auditoria-de-cobertura">6.2.3. Fichas, referencias y auditoría de cobertura</a></li>
+</ul>
+</li>
+<li><a href="#63-configuraciones-y-condiciones-experimentales">6.3. Configuraciones y condiciones experimentales</a><ul>
+<li><a href="#631-control-auxiliar-con-objetivos-de-referencia">6.3.1. Control auxiliar con objetivos de referencia</a></li>
+</ul>
+</li>
+<li><a href="#64-procedimiento-de-ejecucion-y-revision">6.4. Procedimiento de ejecución y revisión</a><ul>
+<li><a href="#641-preparacion-y-secuencia-de-la-campana">6.4.1. Preparación y secuencia de la campaña</a></li>
+<li><a href="#642-fallos-tiempos-limite-y-recuperacion">6.4.2. Fallos, tiempos límite y recuperación</a></li>
+<li><a href="#643-revision-semantica-y-procedencia-de-los-dictamenes">6.4.3. Revisión semántica y procedencia de los dictámenes</a></li>
+</ul>
+</li>
+<li><a href="#65-criterios-y-metricas-de-evaluacion">6.5. Criterios y métricas de evaluación</a><ul>
+<li><a href="#651-dictamenes-y-cumplimiento-de-tarea">6.5.1. Dictámenes y cumplimiento de tarea</a></li>
+<li><a href="#652-interpretacion-y-coherencia-interna-del-plan">6.5.2. Interpretación y coherencia interna del plan</a></li>
+<li><a href="#653-condiciones-del-escenario-y-limites-de-capacidad">6.5.3. Condiciones del escenario y límites de capacidad</a></li>
+<li><a href="#654-robustez-y-consistencia-entre-ejecuciones">6.5.4. Robustez y consistencia entre ejecuciones</a></li>
+<li><a href="#655-clasificacion-y-diagnostico-de-errores">6.5.5. Clasificación y diagnóstico de errores</a></li>
+<li><a href="#656-latencia-recursos-y-costo-observable">6.5.6. Latencia, recursos y costo observable</a></li>
+</ul>
+</li>
+<li><a href="#66-analisis-estadistico-y-presentacion">6.6. Análisis estadístico y presentación</a></li>
+<li><a href="#67-controles-y-alcance-de-las-conclusiones">6.7. Controles y alcance de las conclusiones</a></li>
+</ul>
+</li>
+<li><a href="#7-resultados">7. Resultados</a><ul>
+<li><a href="#71-resultados-de-la-especializacion-de-qwen">7.1. Resultados de la especialización de Qwen</a><ul>
+<li><a href="#711-entrenamiento-y-seleccion">7.1.1. Entrenamiento y selección</a></li>
+<li><a href="#712-evaluacion-del-modelo-seleccionado">7.1.2. Evaluación del modelo seleccionado</a></li>
+</ul>
+</li>
+<li><a href="#72-resultados-de-interpretacion-semantica">7.2. Resultados de interpretación semántica</a><ul>
+<li><a href="#721-qwen-cobertura-y-contrato-de-objetivos">7.2.1. Qwen: cobertura y contrato de objetivos</a></li>
+<li><a href="#722-gpt-planes-aclaraciones-y-rechazos">7.2.2. GPT: planes, aclaraciones y rechazos</a></li>
+<li><a href="#723-comparacion-y-limites-del-diagnostico">7.2.3. Comparación y límites del diagnóstico</a></li>
+</ul>
+</li>
+<li><a href="#73-resultados-de-planificacion">7.3. Resultados de planificación</a><ul>
+<li><a href="#731-cumplimiento-por-bloque">7.3.1. Cumplimiento por bloque</a></li>
+<li><a href="#732-planes-no-admitidos-y-adecuacion-de-rechazos">7.3.2. Planes no admitidos y adecuación de rechazos</a></li>
+<li><a href="#733-condicion-de-control-clips">7.3.3. Condición de control CLIPS</a></li>
+<li><a href="#734-diferencias-emparejadas-e-incertidumbre">7.3.4. Diferencias emparejadas e incertidumbre</a></li>
+</ul>
+</li>
+<li><a href="#74-analisis-de-errores">7.4. Análisis de errores</a><ul>
+<li><a href="#741-errores-de-interpretacion-y-contrato">7.4.1. Errores de interpretación y contrato</a></li>
+<li><a href="#742-errores-de-planificacion-y-decision-de-respuesta">7.4.2. Errores de planificación y decisión de respuesta</a></li>
+<li><a href="#743-casos-representativos">7.4.3. Casos representativos</a></li>
+</ul>
+</li>
+<li><a href="#75-rendimiento-computacional">7.5. Rendimiento computacional</a><ul>
+<li><a href="#751-latencia">7.5.1. Latencia</a></li>
+<li><a href="#752-recursos-computacionales">7.5.2. Recursos computacionales</a></li>
+<li><a href="#753-tokens-y-costo">7.5.3. Tokens y costo</a></li>
+<li><a href="#754-consistencia-entre-repeticiones">7.5.4. Consistencia entre repeticiones</a></li>
+</ul>
+</li>
+<li><a href="#76-discusion-y-alcance-de-los-hallazgos">7.6. Discusión y alcance de los hallazgos</a></li>
+<li><a href="#77-conclusiones-y-trabajo-futuro">7.7. Conclusiones y trabajo futuro</a></li>
+</ul>
+</li>
+<li><a href="#anexo-a-estructura-adoptada-y-trazabilidad">Anexo A. Estructura adoptada y trazabilidad</a></li>
+</ul>
+</li>
+</ul>
+</div>
+</details></nav><h1 id="diseno-experimental-y-resultados-de-la-comparacion-de-sistemas-de-interpretacion-y-planificacion-gpsr">Diseño experimental y resultados de la comparación de sistemas de interpretación y planificación GPSR</h1>
+<p>Versión documental: 26 de noviembre de 2026. Capítulos propuestos para la tesis, construidos con la selección de resultados y los dictámenes consolidados. Las cifras semánticas describen el archivo de revisión vigente y su procedencia mixta. Los enlaces del anexo permiten contrastar tablas y casos con los registros originales.</p>
+<h2 id="6-diseno-experimental-y-criterios-de-evaluacion">6. Diseño experimental y criterios de evaluación</h2>
+<h3 id="61-objetivo-y-diseno-de-la-comparacion">6.1. Objetivo y diseño de la comparación</h3>
+<p>El experimento compara dos formas de transformar una instrucción de servicio en un plan para el dominio GPSR. En la primera, un modelo Qwen especializado produce objetivos simbólicos (<em>goals</em>), que se validan y entregan a CLIPS para expandirlos en acciones. Se estudian Qwen 2.5 de 3B y 7B parámetros. En la segunda, GPT produce directamente una respuesta estructurada, que puede contener un plan, una aclaración o un rechazo. El contraste permite examinar la interpretación de la instrucción, la construcción del plan y el reconocimiento de situaciones que impiden planificar.</p>
+<p>Se aplican las mismas 300 órdenes a cada sistema, con cinco repeticiones por orden. La selección consolidada contiene 1.500 resultados por sistema, 4.500 en total. Como condición auxiliar se dispone de 236 controles de CLIPS alimentados con objetivos de referencia. La unidad registrada es el intento; la orden identifica el texto y el escenario reúne formulaciones relacionadas. Las repeticiones permiten observar estabilidad, pero no constituyen nuevas tareas independientes.</p>
+<p>La comparación es descriptiva y corresponde a las configuraciones concretas del proyecto. Los sistemas difieren en arquitectura, tamaño, especialización, acceso al cómputo y espacio de respuestas. Qwen se orienta a producir objetivos para CLIPS; GPT puede abstenerse o solicitar información. Por tanto, el estudio no aísla el efecto causal del tamaño del modelo ni establece una comparación general entre todas las alternativas locales y remotas.</p>
+<h3 id="62-conjuntos-de-desarrollo-y-evaluacion-final">6.2. Conjuntos de desarrollo y evaluación final</h3>
+<h4 id="621-antecedentes-de-desarrollo">6.2.1. Antecedentes de desarrollo</h4>
+<p>El desarrollo incluyó generación de datos de entrenamiento, ajuste de Qwen, comprobaciones del contrato simbólico y un piloto funcional de 60 órdenes. Ese piloto sirvió para detectar problemas de integración y preparar la campaña final. Sus resultados se consideran antecedentes y no se agregan a los denominadores de evaluación final. La extensión del piloto requirió además separar bloques, fijar fichas y registrar condiciones de evaluación.</p>
+<p>El corpus supervisado contiene 40.000 registros. Los programas de entrenamiento definen una separación aleatoria por registros de 90 % para entrenamiento y 10 % para validación, con semilla 42: 36.000 y 4.000 ejemplos, respectivamente. Esta partición estima el comportamiento dentro de la distribución del generador; no garantiza separación por familias de plantillas ni demuestra generalización a intenciones ajenas al corpus. Las inspecciones de cobertura y coincidencia se interpretan con esa limitación.</p>
+<h4 id="622-bloques-del-conjunto-final">6.2.2. Bloques del conjunto final</h4>
+<table>
+<thead>
+<tr>
+<th>Bloque</th>
+<th style="text-align: right;">Órdenes</th>
+<th style="text-align: right;">Repeticiones por sistema</th>
+<th>Propósito</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Principal</td>
+<td style="text-align: right;">180</td>
+<td style="text-align: right;">900</td>
+<td>Tareas del dominio y variación de formulación: 60 escenarios con tres expresiones cada uno</td>
+</tr>
+<tr>
+<td>Composición</td>
+<td style="text-align: right;">40</td>
+<td style="text-align: right;">200</td>
+<td>Encadenamiento de subtareas, referentes y dependencias</td>
+</tr>
+<tr>
+<td>Límites</td>
+<td style="text-align: right;">40</td>
+<td style="text-align: right;">200</td>
+<td>Restricciones, capacidades y situaciones que pueden impedir un plan</td>
+</tr>
+<tr>
+<td>Ambigüedad</td>
+<td style="text-align: right;">40</td>
+<td style="text-align: right;">200</td>
+<td>Información insuficiente, referentes indeterminados y contradicciones explícitas</td>
+</tr>
+<tr>
+<td>Total</td>
+<td style="text-align: right;">300</td>
+<td style="text-align: right;">1.500</td>
+<td>Conjunto aplicado a cada sistema</td>
+</tr>
+</tbody>
+</table>
+<p>La pertenencia al bloque no determina por sí sola el éxito. En límites existen 32 órdenes con tarea evaluable y ocho cuya respuesta debe tratarse como reconocimiento de una imposibilidad; representan 160 y 40 intentos por sistema. En ambigüedad no se asigna una tarea completamente determinada para medir cumplimiento de un plan. Se conservan sus 200 respuestas por sistema y se estudia su tipo y adecuación cuando corresponde.</p>
+<h4 id="623-fichas-referencias-y-auditoria-de-cobertura">6.2.3. Fichas, referencias y auditoría de cobertura</h4>
+<p>Cada ficha vincula el comando con sus subtareas obligatorias, posibles objetivos, tipos de respuesta admisibles, precedencias, contexto y observaciones de cobertura. La revisión de las tres formulaciones de un escenario comprueba que preserven intención y restricciones. Compartir un esqueleto sintáctico, cambiar entidades o coincidir en una secuencia de objetivos no acredita por sí solo diversidad de intención.</p>
+<p>Los objetivos de referencia son una ayuda diagnóstica. Puede haber varias descomposiciones correctas; también puede existir una tarea semánticamente evaluable sin objetivos de referencia disponibles para CLIPS. La ausencia de esa referencia se registra como ausencia de comparación simbólica, y no como imposibilidad de revisar el plan. La auditoría conserva referencias originales, equivalencias autorizadas y correcciones derivadas.</p>
+<h3 id="63-configuraciones-y-condiciones-experimentales">6.3. Configuraciones y condiciones experimentales</h3>
+<p>Qwen usa adaptadores especializados y decodificación sin muestreo, con límite de 128 tokens nuevos y penalización de repetición 1,05. Los modelos locales se ejecutaron por separado en la misma GPU NVIDIA RTX 4070 SUPER. GPT se consultó mediante el identificador de modelo registrado <code>gpt-5.6-terra</code>, con respuesta estructurada y límite de salida de 8.192 tokens. La temperatura y el esfuerzo de razonamiento no se fijaron explícitamente en esa configuración. Los manifiestos conservan los identificadores, contratos y huellas de los archivos utilizados.</p>
+<p>El contexto inicial compartido declara ubicación desconocida, ausencia de un objeto sostenido, foco desactivado y manipulación habilitada. El catálogo limita acciones y atributos aceptados. Estas condiciones delimitan qué puede expresar el sistema; la disponibilidad de un nombre de acción no demuestra que el robot pueda ejecutarla físicamente.</p>
+<p>La condición GPT corresponde al prompt <code>1.9-trash-destinations</code>, congelado antes de la campaña del 25 de noviembre. Se utilizan exclusivamente sus 1.500 inferencias originales; las campañas v1.7 y v1.8, incluida la versión con goals editadas posteriormente, quedan excluidas del conjunto final. Las goals, los planes y los mensajes de v1.9 se contrastaron con el texto original del proveedor y no presentan ediciones posteriores. La versión del prompt y sus huellas se conservan en el manifiesto de la campaña.</p>
+<h4 id="631-control-auxiliar-con-objetivos-de-referencia">6.3.1. Control auxiliar con objetivos de referencia</h4>
+<p>Los 236 controles introducen objetivos de referencia en CLIPS para observar su expansión sin la interpretación de Qwen. Todos satisfacen el contrato de salida. El control ayuda a localizar diferencias entre interpretación y expansión, pero no constituye un oráculo semántico: una referencia puede omitir una restricción y producir un plan formalmente correcto que tampoco la satisfaga.</p>
+<h3 id="64-procedimiento-de-ejecucion-y-revision">6.4. Procedimiento de ejecución y revisión</h3>
+<h4 id="641-preparacion-y-secuencia-de-la-campana">6.4.1. Preparación y secuencia de la campaña</h4>
+<p>La preparación comprendió revisión de comandos, validación de atributos y catálogo, comprobación de metadatos del servidor, ensayo de órdenes largas y cierre de la configuración. Se ejecutaron los controles y las fases Qwen 3B y Qwen 7B por separado. El desarrollo de GPT incluyó campañas anteriores y una comprobación breve del prompt, tras las cuales se ejecutó la campaña final con versión 1.9. Las consultas fueron secuenciales y la pausa mínima de 0,3 segundos se aplicó fuera de la latencia de cada intento.</p>
+<p>La primera campaña GPT, con v1.7, produjo 840 planes, 514 aclaraciones, 145 rechazos y un HTTP 503. La campaña v1.8 y su análisis posterior sirvieron también como antecedentes para fijar el prompt final. Ambas quedan excluidas: la selección final combina los 3.000 registros Qwen con las 1.500 inferencias originales de v1.9. No se mezclan campañas GPT para aumentar la muestra.</p>
+<h4 id="642-fallos-tiempos-limite-y-recuperacion">6.4.2. Fallos, tiempos límite y recuperación</h4>
+<p>La configuración documenta 90 segundos para la petición, 10 para planificación y 105 para el intento completo, con concurrencia uno y sin reintentos automáticos. Durante la preparación se ajustó el tratamiento de desconexiones: si el cliente cierra la conexión, el servidor registra el evento sin intentar enviar una segunda respuesta por el mismo canal. Un <code>BrokenPipeError</code> indica esa desconexión y no demuestra por sí mismo un fallo semántico del modelo.</p>
+<p>La campaña final GPT completó las 1.500 combinaciones de orden y repetición en el primer intento registrado, sin errores de transporte, cuota o tiempo límite y sin recuperaciones manuales. Un arranque anterior con credenciales de API incorrectas se respaldó y retiró antes de reiniciar la campaña; esos errores de autenticación quedan excluidos. El incidente HTTP 429 y su recuperación pertenecen a la campaña v1.8 y no se atribuyen a v1.9. Completar una respuesta no garantiza que su plan satisfaga el contrato ni la tarea.</p>
+<p>Los 205 errores de 3B y 130 de 7B son rechazos del contrato de goals, anteriores a su expansión en CLIPS. Incluyen atributos ausentes, argumentos no admitidos, objetivos ajenos al catálogo, sintaxis y secuencias inválidas. No son 335 fallos de infraestructura. </p>
+<h4 id="643-revision-semantica-y-procedencia-de-los-dictamenes">6.4.3. Revisión semántica y procedencia de los dictámenes</h4>
+<p>La revisión semántica examina si las salidas conservan la intención de la instrucción, cubren las subtareas y respetan argumentos, referentes y precedencias. Las salidas equivalentes se agrupan para facilitar su inspección y aplicar criterios consistentes. El conjunto de trabajo contiene 979 grupos que representan 4.500 intentos.</p>
+<p>Los dictámenes se apoyan en las fichas de los escenarios, las salidas registradas y las condiciones declaradas del ejecutor. La revisión combina comprobaciones automáticas, análisis asistido y observaciones del responsable del experimento. Las valoraciones anteriores se conservaron ante salidas idénticas de la misma orden; las variantes nuevas se revisaron por sus acciones, argumentos y restricciones. Cuando la interpretación depende de una condición del escenario, esta se explicita para fundamentar la evaluación.</p>
+<p>Las tasas obtenidas describen los dictámenes consolidados bajo esos criterios. No constituyen una validación física ni una evaluación independiente entre varios revisores. La procedencia de las marcas de revisión y los supuestos utilizados deben considerarse al interpretar los resultados, especialmente cuando se conservan valoraciones de etapas previas.</p>
+<h3 id="65-criterios-y-metricas-de-evaluacion">6.5. Criterios y métricas de evaluación</h3>
+<h4 id="651-dictamenes-y-cumplimiento-de-tarea">6.5.1. Dictámenes y cumplimiento de tarea</h4>
+<p>Para planes se utilizan <code>cumple</code>, <code>incumple</code>, <code>no_verificable</code> y <code>no_aplicable</code>, según la posibilidad de evaluar la tarea. La adecuación de un rechazo se evalúa por separado. Un rechazo correcto puede reconocer una limitación sin haber cumplido físicamente la tarea. Un plan generado en una situación que no admite plan se clasifica como plan no admitido, aunque su formato sea válido.</p>
+<p>La tasa principal por bloque es el número de intentos cuyo plan cumple dividido entre todos los intentos con tarea evaluable de ese bloque. Conserva en el denominador errores técnicos, rechazos y aclaraciones de esas tareas. Se informa además el cumplimiento condicionado a haber obtenido un plan. Esta segunda tasa muestra la calidad de los planes producidos, pero puede ocultar la pérdida de cobertura si se utiliza sola.</p>
+<p>Las 155 aclaraciones GPT quedan fuera de la evaluación del diálogo por decisión de alcance del proyecto. Se mantienen sus conteos y las marcas <code>no_aplicable</code>. Las cuatro aclaraciones de límites conservan su lugar en el denominador de tarea: no se convierten en éxitos ni se eliminan para aumentar la tasa. Las otras 151 pertenecen al bloque de ambigüedad. La evaluación futura deberá incluir la interacción posterior y la resolución tras recibir información adicional.</p>
+<h4 id="652-interpretacion-y-coherencia-interna-del-plan">6.5.2. Interpretación y coherencia interna del plan</h4>
+<p>La interpretación se diagnostica mediante validez de goals, conservación de entidades y comparación con objetivos candidatos. La revisión del plan comprueba que cubra todas las subtareas, utilice argumentos adecuados, respete dependencias y mantenga referentes. La coincidencia textual de objetivos es una señal diagnóstica y no una medida suficiente de exactitud semántica.</p>
+<p>Se manejan equivalencias de mayúsculas en objetos, espacios y guiones bajos en objetos y ubicaciones, y el alias de ubicación <code>bedside table</code> / <code>side table</code>. Estas normalizaciones no cambian acciones, relaciones, nombres de personas ni atributos. Las comparaciones simbólicas se presentan con esta política explícita y los originales preservados.</p>
+<h4 id="653-condiciones-del-escenario-y-limites-de-capacidad">6.5.3. Condiciones del escenario y límites de capacidad</h4>
+<p>Se acepta que la única persona presente sea el destinatario cuando esa condición está declarada. Los nombres y gestos adquiridos permanecen disponibles al cambiar de lugar o interlocutor. <code>find_pose(pose_N)</code> almacena la postura observada y <code>say(pose)</code> la informa; sin embargo, <code>find_pose</code> no verifica simultáneamente ropa y postura. Un plan que use esa acción para certificar ambas propiedades deja una condición sin comprobar.</p>
+<p><code>approach(host_1)</code> permite acercarse después de localizar al anfitrión; no sustituye a <code>find</code>.</p>
+<p>La navegación al refrigerador sin entrar en la cocina se evalúa bajo la garantía del navegador confirmada por el responsable del escenario. Esta condición se aplica específicamente a LIM-033 y no se generaliza a cualquier restricción de ruta.</p>
+<h4 id="654-robustez-y-consistencia-entre-ejecuciones">6.5.4. Robustez y consistencia entre ejecuciones</h4>
+<p>Las cinco repeticiones permiten contar variantes del tipo de respuesta, de objetivos y de planes. Se distingue la variación literal de la variación operativa. Mantener el mismo resultado en cinco repeticiones indica estabilidad para esa orden; una respuesta incorrecta repetida cinco veces sigue siendo incorrecta. La robustez a paráfrasis se examina mediante las formulaciones del principal, sin asumir independencia entre ellas.</p>
+<h4 id="655-clasificacion-y-diagnostico-de-errores">6.5.5. Clasificación y diagnóstico de errores</h4>
+<p>El diagnóstico separa errores de contrato, discrepancias de interpretación, omisiones del plan y decisiones de rechazo. En los errores de goals se utiliza una clasificación general mutuamente asignada para evitar sumar varias veces un intento: atributo obligatorio ausente, argumento interno no admitido, goal fuera del catálogo, sintaxis interna inválida y secuencia inválida. La ausencia de un atributo obligatorio se diferencia de una expresión que no puede analizarse sintácticamente.</p>
+<p>No toda discrepancia con la referencia representa un error. Algunas descomposiciones producen el mismo resultado operativo; otras pierden una restricción aunque compartan goals con la referencia. La atribución a una etapa se sostiene en el contenido observado y el control disponible, sin convertir una diferencia estructural en prueba causal automática.</p>
+<h4 id="656-latencia-recursos-y-costo-observable">6.5.6. Latencia, recursos y costo observable</h4>
+<p>Se describe la latencia total por intento con mediana y percentil 95, y se separan planes y mensajes. Para recursos se distinguen cliente, proceso del modelo local y asignador de memoria GPU. La RAM muestreada y la memoria asignada o reservada no son medidas de energía ni de ocupación total del dispositivo. No se dispone de telemetría interna del proveedor GPT.</p>
+<p>Los tokens se obtienen de los registros de uso de las respuestas seleccionadas. La entrada en caché es un subconjunto de la entrada; los tokens de razonamiento, cuando existen, están incluidos en la salida correspondiente. </p>
+<h3 id="66-analisis-estadistico-y-presentacion">6.6. Análisis estadístico y presentación</h3>
+<p>Las tablas describen frecuencias, tasas y denominadores por bloque. Para las diferencias de cumplimiento se aplican 10.000 remuestreos bootstrap emparejados, agrupados por escenario, con semilla 20261109 e intervalos percentiles del 95 %. Se conservan análisis de sensibilidad por intención y familia. El agrupamiento evita tratar las cinco repeticiones y las paráfrasis como observaciones independientes.</p>
+<p>Los intervalos expresan variación del conjunto de escenarios y los dictámenes disponibles. No incluyen la incertidumbre por revisión asistida, selección de prompts o supuestos confirmados después de observar salidas. Se consideran descriptivos y no sustituyen una evaluación externa. No se combinan en una tasa única el cumplimiento de planes, los rechazos correctos y las aclaraciones, porque corresponden a desenlaces distintos.</p>
+<h3 id="67-controles-y-alcance-de-las-conclusiones">6.7. Controles y alcance de las conclusiones</h3>
+<p>Se conservan selección de intentos, fuentes, huellas SHA-256, revisiones de contrato, correcciones de referencia y procedencia de los dictámenes. La campaña incluyó ajustes posteriores a resultados observados: reconocimiento de <code>align</code>, equivalencias de entidades, referencias de colocación, versiones del prompt y condiciones del escenario. El conjunto consolidado es auditable, pero no equivale a un diseño prospectivo completamente inalterado.</p>
+<p>Las conclusiones se limitan a estas órdenes, contratos y configuraciones. La partición de entrenamiento por registros, la relación con el generador de tareas, los ajustes realizados durante el desarrollo y la falta de ejecución física restringen la generalización. Las ediciones de goals pertenecen a una campaña GPT anterior excluida; las salidas finales de v1.9 se mantienen originales. El estudio mide interpretación y planificación computacional bajo supuestos declarados; no mide éxito operativo en un robot ni seguridad física.</p>
+<h2 id="7-resultados">7. Resultados</h2>
+<h3 id="71-resultados-de-la-especializacion-de-qwen">7.1. Resultados de la especialización de Qwen</h3>
+<h4 id="711-entrenamiento-y-seleccion">7.1.1. Entrenamiento y selección</h4>
+<p>Los programas utilizan QLoRA con cuantización NF4 de cuatro bits, rango LoRA 32, alfa 64 y abandono 0,05. La supervisión calcula la pérdida sobre la respuesta, con longitud máxima combinada de 512 tokens. Ambos ajustes usan dos épocas, tasa de aprendizaje 10⁻⁴ y lote efectivo de ocho ejemplos: 3B combina lote de cuatro con acumulación de dos; 7B combina lote de uno con acumulación de ocho.</p>
+<p>La selección se realiza por menor pérdida de validación. Los estados finales conservan 9.000 pasos de optimización. Los adaptadores exportados coinciden por SHA-256 con los pesos de los checkpoints seleccionados. Esto verifica la correspondencia entre los archivos locales y la selección registrada, sin reconstruir por sí solo toda la historia de despliegue del servidor.</p>
+<table>
+<thead>
+<tr>
+<th>Modelo</th>
+<th>Paso seleccionado</th>
+<th>Pérdida mínima</th>
+<th>Pérdida al paso 9.000</th>
+<th>Tiempo registrado (h)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Qwen 3B</td>
+<td>7000</td>
+<td>0.227197</td>
+<td>0.227214</td>
+<td>2.790</td>
+</tr>
+<tr>
+<td>Qwen 7B</td>
+<td>5000</td>
+<td>0.232140</td>
+<td>0.232163</td>
+<td>7.715</td>
+</tr>
+</tbody>
+</table>
+<p><img alt="Figura 7.1. Pérdida de validación; las estrellas señalan los checkpoints seleccionados." src="figuras/00_entrenamiento.svg" /></p>
+<p><em>Figura 7.1. Pérdida de validación; las estrellas señalan los checkpoints seleccionados.</em></p>
+<p>La pérdida varía poco en la parte final del entrenamiento. La diferencia entre el mínimo y el último checkpoint no basta para afirmar una mejora sustancial de capacidad. Los tiempos proceden de <code>train_runtime</code> en los registros: aproximadamente 2,79 horas para 3B y 7,71 para 7B. No incluyen necesariamente preparación de datos, pruebas posteriores ni otros trabajos de la sesión.</p>
+<h4 id="712-evaluacion-del-modelo-seleccionado">7.1.2. Evaluación del modelo seleccionado</h4>
+<p>Las comprobaciones generativas registradas después del entrenamiento obtuvieron coincidencia exacta de JSON en 50 de 50 ejemplos de validación para ambos modelos. Se trata de una muestra pequeña dentro de la partición de desarrollo y no del conjunto final. Ese resultado comprueba el aprendizaje del formato y las etiquetas examinadas; no debe extrapolarse como exactitud del 100 % en órdenes nuevas. La evaluación final muestra fallos de contrato, composición y límites que esa comprobación breve no detectó.</p>
+<h3 id="72-resultados-de-interpretacion-semantica">7.2. Resultados de interpretación semántica</h3>
+<h4 id="721-qwen-cobertura-y-contrato-de-objetivos">7.2.1. Qwen: cobertura y contrato de objetivos</h4>
+<p>Qwen 3B produjo 1.295 planes y 205 errores de contrato; 7B produjo 1.370 planes y 130 errores. Ninguno emitió aclaraciones o rechazos en la selección. En principal, 7B completó los 900 intentos, mientras que 3B presentó 55 errores. En composición aparecieron 30 errores de 3B y 25 de 7B. El aumento de tamaño mejora la cobertura observada del principal, pero no elimina los problemas en bloques exigentes.</p>
+<p>Con las equivalencias autorizadas se registran 865 coincidencias de objetivos para 3B y 915 para 7B. Entre sus planes válidos, 230 y 240 difieren de la referencia, respectivamente; otros 200 y 215 no tienen referencia comparable. Estas cifras describen relaciones con los objetivos candidatos, no proporciones de tareas correctamente resueltas.</p>
+<h4 id="722-gpt-planes-aclaraciones-y-rechazos">7.2.2. GPT: planes, aclaraciones y rechazos</h4>
+<p>GPT produjo 1.207 planes, 155 aclaraciones y 138 rechazos. Las aclaraciones se concentran en ambigüedad: 151, más cuatro en límites. De los rechazos, 49 corresponden a ambigüedad, 80 a límites y nueve al principal. Los 1.500 intentos finalizaron sin error técnico; entre los planes producidos, 1.206 satisfacen el contrato y uno presenta errores de estructura del plan. Ese último se conserva como plan producido e incumplimiento, sin confundirlo con un fallo de transporte.</p>
+<p>La comparación de objetivos del archivo final registra 1.042 coincidencias. Entre los 1.206 planes con contrato válido, 129 difieren de los objetivos candidatos y 35 carecen de referencia comparable. La ausencia de referencia se distingue de la imposibilidad de revisar semánticamente la tarea.</p>
+<h4 id="723-comparacion-y-limites-del-diagnostico">7.2.3. Comparación y límites del diagnóstico</h4>
+<table>
+<thead>
+<tr>
+<th>Sistema</th>
+<th>Planes</th>
+<th>Aclaraciones</th>
+<th>Rechazos</th>
+<th>Errores técnicos</th>
+<th>Contrato válido / planes</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Qwen 3B + CLIPS</td>
+<td>1295</td>
+<td>0</td>
+<td>0</td>
+<td>205</td>
+<td>1295/1295</td>
+</tr>
+<tr>
+<td>Qwen 7B + CLIPS</td>
+<td>1370</td>
+<td>0</td>
+<td>0</td>
+<td>130</td>
+<td>1370/1370</td>
+</tr>
+<tr>
+<td>GPT</td>
+<td>1207</td>
+<td>155</td>
+<td>138</td>
+<td>0</td>
+<td>1206/1207</td>
+</tr>
+</tbody>
+</table>
+<p><img alt="Figura 7.2. Tipos de respuesta observados por bloque y sistema." src="figuras/01_respuestas_por_bloque.svg" /></p>
+<p><em>Figura 7.2. Tipos de respuesta observados por bloque y sistema.</em></p>
+<p>La diferencia más clara en ambigüedad es la selección del tipo de respuesta. Qwen produjo 130 y 150 planes no admitidos, además de 70 y 50 errores, respectivamente. GPT produjo 151 aclaraciones y 49 rechazos adecuados. Como el diálogo posterior no se evaluó, este resultado muestra reconocimiento de información insuficiente o imposibilidad, y no resolución de las 200 tareas ambiguas.</p>
+<p>En los tres sistemas existen planes con objetivos diferentes que conservan una proyección operativa equivalente: 155 casos de 3B, 140 de 7B y 127 de GPT entre las discrepancias correspondientes. La equivalencia operativa reduce falsas alarmas del diagnóstico estructural; todavía requiere comprobar restricciones y referentes para decidir cumplimiento.</p>
+<h3 id="73-resultados-de-planificacion">7.3. Resultados de planificación</h3>
+<h4 id="731-cumplimiento-por-bloque">7.3.1. Cumplimiento por bloque</h4>
+<table>
+<thead>
+<tr>
+<th>Bloque</th>
+<th>Qwen 3B + CLIPS</th>
+<th>Qwen 7B + CLIPS</th>
+<th>GPT</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Principal</td>
+<td>845/900 (93.89 %)</td>
+<td>900/900 (100.00 %)</td>
+<td>888/900 (98.67 %)</td>
+</tr>
+<tr>
+<td>Composición</td>
+<td>150/200 (75.00 %)</td>
+<td>140/200 (70.00 %)</td>
+<td>198/200 (99.00 %)</td>
+</tr>
+<tr>
+<td>Límites</td>
+<td>5/160 (3.12 %)</td>
+<td>5/160 (3.12 %)</td>
+<td>2/160 (1.25 %)</td>
+</tr>
+</tbody>
+</table>
+<p><img alt="Figura 7.3. Cumplimiento sobre todos los intentos con tarea evaluable, según los dictámenes consolidados." src="figuras/14_semantica_cumplimiento_bloque.svg" /></p>
+<p><em>Figura 7.3. Cumplimiento sobre todos los intentos con tarea evaluable, según los dictámenes consolidados.</em></p>
+<p>En principal, los 845 planes obtenidos por 3B y los 900 de 7B conservan dictamen de cumplimiento; la diferencia de tasa proviene de los 55 errores de contrato de 3B. GPT cumple en 888 de 900 intentos (98,67 %), produce tres planes incorrectos y rechaza indebidamente nueve tareas. Estas cifras deben interpretarse con la procedencia de revisión descrita en 6.4.3.</p>
+<p>En composición, 3B cumple en 150 de 200 intentos, 7B en 140 y GPT en 198. Condicionado a obtener un plan, las tasas son 150/170 (88,24 %), 140/175 (80,00 %) y 198/200 (99,00 %). Por ello la mayor cantidad de planes válidos de 7B no implica mejor cumplimiento: genera cinco planes adicionales, pero acumula 35 planes incorrectos frente a 20 de 3B. GPT presenta dos planes incorrectos y una cobertura completa en este bloque.</p>
+<p>En límites, ambos Qwen cumplen cinco de las 160 tareas evaluables y GPT cumple dos (1,25 %). Los dos planes GPT corresponden a LIM-033 y se aceptan bajo la garantía de navegación confirmada para ese escenario. Los otros 114 planes GPT del bloque incumplen. El bloque muestra una separación fuerte entre producir una secuencia admitida por el contrato y conservar restricciones exigentes. Los rechazos se evalúan por separado y no se suman como tareas resueltas mediante plan.</p>
+<h4 id="732-planes-no-admitidos-y-adecuacion-de-rechazos">7.3.2. Planes no admitidos y adecuación de rechazos</h4>
+<p>En toda la selección hay 3.872 planes producidos: 3.133 con dictamen de cumplimiento y 739 con incumplimiento. Entre los 739 figuran 300 planes no admitidos por la situación: 280 en ambigüedad y 20 en límites. Los 335 errores técnicos Qwen no se incluyen como planes producidos. La suma distingue fallos de cobertura, planes incorrectos y decisiones inadecuadas de planificar.</p>
+<p>De los 138 rechazos GPT, 125 se consideran adecuados y 13 inadecuados. Los adecuados se distribuyen en 49 de ambigüedad y 76 de límites. Los inadecuados son nueve del principal y cuatro de límites. Esta adecuación evalúa la justificación de abstenerse, sin contabilizarla como tarea ejecutada. En los 1.207 planes GPT, 1.088 cumplen y 119 incumplen.</p>
+<p>El cierre asistido de v1.9 resolvió los 285 intentos que diferían de las salidas revisadas previamente: 205 planes cumplen, 20 incumplen, 56 rechazos son adecuados y cuatro inadecuados. No quedan dictámenes pendientes ni no verificables. El cierre conserva evidencia por grupo y no atribuye firmas individuales de revisión humana.</p>
+<p><img alt="Figura 7.4. Desenlaces semánticos y técnicos; cada intento conserva un desenlace de presentación." src="figuras/15_semantica_desenlaces_bloque.svg" /></p>
+<p><em>Figura 7.4. Desenlaces semánticos y técnicos; cada intento conserva un desenlace de presentación.</em></p>
+<p><img alt="Figura 7.5. Adecuación de los rechazos GPT según la revisión consolidada." src="figuras/16_semantica_adecuacion_rechazos.svg" /></p>
+<p><em>Figura 7.5. Adecuación de los rechazos GPT según la revisión consolidada.</em></p>
+<h4 id="733-condicion-de-control-clips">7.3.3. Condición de control CLIPS</h4>
+<p>Los 236 controles cumplen el contrato. Sin embargo, la revisión identifica tareas cuya referencia o representación disponible no garantiza todas las condiciones de la instrucción. El control permite comprobar la expansión de objetivos y comparar secuencias, pero su éxito contractual no debe presentarse como cumplimiento semántico del 100 %.</p>
+<p>En el principal, la coincidencia operativa con el control alcanza 745 de 900 intentos para 3B y 795 para 7B. Son cifras inferiores a los dictámenes de cumplimiento del bloque porque existen alternativas operativas y diferencias de representación. Una menor coincidencia con una secuencia de control no demuestra automáticamente una peor planificación.</p>
+<h4 id="734-diferencias-emparejadas-e-incertidumbre">7.3.4. Diferencias emparejadas e incertidumbre</h4>
+<table>
+<thead>
+<tr>
+<th>Bloque</th>
+<th>Diferencia A − B</th>
+<th>Diferencia (pp)</th>
+<th>IC descriptivo 95 % (pp)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Principal</td>
+<td>Qwen 3B + CLIPS − Qwen 7B + CLIPS</td>
+<td>-6.11</td>
+<td>[-10.56, -2.78]</td>
+</tr>
+<tr>
+<td>Principal</td>
+<td>Qwen 3B + CLIPS − GPT</td>
+<td>-4.78</td>
+<td>[-8.89, -1.44]</td>
+</tr>
+<tr>
+<td>Principal</td>
+<td>Qwen 7B + CLIPS − GPT</td>
+<td>1.33</td>
+<td>[0.22, 2.89]</td>
+</tr>
+<tr>
+<td>Composición</td>
+<td>Qwen 3B + CLIPS − Qwen 7B + CLIPS</td>
+<td>5.00</td>
+<td>[-10.00, 20.00]</td>
+</tr>
+<tr>
+<td>Composición</td>
+<td>Qwen 3B + CLIPS − GPT</td>
+<td>-24.00</td>
+<td>[-38.00, -12.00]</td>
+</tr>
+<tr>
+<td>Composición</td>
+<td>Qwen 7B + CLIPS − GPT</td>
+<td>-29.00</td>
+<td>[-43.01, -16.00]</td>
+</tr>
+<tr>
+<td>Límites</td>
+<td>Qwen 3B + CLIPS − Qwen 7B + CLIPS</td>
+<td>0.00</td>
+<td>[0.00, 0.00]</td>
+</tr>
+<tr>
+<td>Límites</td>
+<td>Qwen 3B + CLIPS − GPT</td>
+<td>1.88</td>
+<td>[0.00, 5.62]</td>
+</tr>
+<tr>
+<td>Límites</td>
+<td>Qwen 7B + CLIPS − GPT</td>
+<td>1.88</td>
+<td>[0.00, 5.62]</td>
+</tr>
+</tbody>
+</table>
+<p>En composición, GPT supera a ambos Qwen en el conjunto examinado. La ventaja puntual de cinco puntos de 3B sobre 7B tiene un intervalo que incluye cero, por lo que no permite sostener una superioridad estable de 3B. En principal, 7B alcanza el mayor valor observado: supera a GPT en 1,33 puntos porcentuales, con intervalo descriptivo de 0,22 a 2,89. En límites, el cumplimiento es bajo para los tres sistemas y los intervalos entre Qwen y GPT incluyen cero. Los intervalos no corrigen la incertidumbre de los dictámenes ni convierten la comparación en un efecto causal de arquitectura.</p>
+<h3 id="74-analisis-de-errores">7.4. Análisis de errores</h3>
+<h4 id="741-errores-de-interpretacion-y-contrato">7.4.1. Errores de interpretación y contrato</h4>
+<table>
+<thead>
+<tr>
+<th>Causa general</th>
+<th style="text-align: right;">Qwen 3B</th>
+<th style="text-align: right;">Qwen 7B</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Atributo obligatorio ausente</td>
+<td style="text-align: right;">40</td>
+<td style="text-align: right;">25</td>
+</tr>
+<tr>
+<td>Argumento interno no admitido</td>
+<td style="text-align: right;">40</td>
+<td style="text-align: right;">40</td>
+</tr>
+<tr>
+<td>Goal fuera del catálogo</td>
+<td style="text-align: right;">90</td>
+<td style="text-align: right;">60</td>
+</tr>
+<tr>
+<td>Sintaxis interna inválida</td>
+<td style="text-align: right;">10</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Secuencia inválida</td>
+<td style="text-align: right;">25</td>
+<td style="text-align: right;">5</td>
+</tr>
+<tr>
+<td>Total</td>
+<td style="text-align: right;">205</td>
+<td style="text-align: right;">130</td>
+</tr>
+</tbody>
+</table>
+<p>El objetivo fuera del catálogo es la causa más frecuente en ambos modelos. La categoría de atributo ausente incluye expresiones como un conteo sin <code>kind</code>; la de argumento interno recoge relaciones o destinos no admitidos, como <code>into=</code>. Una goal como <code>drop(...)</code> está fuera del catálogo de objetivos aunque una acción ejecutora de colocación pueda llamarse <code>drop</code>. El diagnóstico debe conservar esa separación entre lenguaje de objetivos y lenguaje de acciones.</p>
+<p><img alt="Figura 7.6. Errores Qwen agrupados por causa general." src="figuras/07_categorias_fallos_qwen.svg" /></p>
+<p><em>Figura 7.6. Errores Qwen agrupados por causa general.</em></p>
+<h4 id="742-errores-de-planificacion-y-decision-de-respuesta">7.4.2. Errores de planificación y decisión de respuesta</h4>
+<p>Los planes incorrectos pueden omitir una subtarea, perder un referente, usar una acción con capacidad insuficiente o invertir una dependencia. A diferencia de los errores de contrato, estas salidas sí alcanzan una representación formalmente aceptada. En límites, ese contraste es especialmente visible: numerosos planes válidos no preservan las restricciones que motivaban el bloque.</p>
+<p>Los rechazos inadecuados muestran el problema complementario. Nueve casos del principal rechazan tareas de seguimiento soportadas por el dominio. En límites, tres rechazos de LIM-033 afirman no poder garantizar una restricción de navegación que el responsable confirmó como garantizable. El rechazo inadecuado de LIM-039 trata una posible necesidad de transitar por un corredor como una contradicción demostrada. Un riesgo o una posibilidad no bastan para afirmar imposibilidad.</p>
+<h4 id="743-casos-representativos">7.4.3. Casos representativos</h4>
+<table>
+<thead>
+<tr>
+<th>Caso o contraste</th>
+<th>Hallazgo</th>
+<th>Consecuencia para la evaluación</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>living room</code>, <code>rubiks cube</code> y sus formas con <code>_</code></td>
+<td>Representaciones alternativas de entidades</td>
+<td>Normalizar solo objetos y ubicaciones; evitar un falso error textual</td>
+</tr>
+<tr>
+<td><code>bedside table</code> / <code>side table</code></td>
+<td>Alias de ubicación autorizado</td>
+<td>Admitir equivalencia conservando las demás condiciones</td>
+</tr>
+<tr>
+<td><code>align</code></td>
+<td>Acción válida omitida por el evaluador anterior</td>
+<td>Reevaluar registros conservados, sin atribuir una mejora al modelo</td>
+</tr>
+<tr>
+<td><code>place(X, at=trash bin)</code> / <code>place(X, in=trash)</code></td>
+<td>Contenedor específico frente a destino genérico</td>
+<td>Preservar la diferencia entre el contenedor específico y el destino genérico</td>
+</tr>
+<tr>
+<td>LIM-016</td>
+<td>La postura no verifica también la chaqueta roja</td>
+<td>Los planes no acreditan la conjunción de postura y vestimenta de la misma persona</td>
+</tr>
+<tr>
+<td>COMP-030-C, repetición GPT 4</td>
+<td>Se omite la búsqueda de la primera persona antes de acercarse</td>
+<td>Coincidir literalmente en goals no reemplaza una acción obligatoria ausente</td>
+</tr>
+<tr>
+<td>MAIN-033-C, repetición GPT 1</td>
+<td>La acción de selección por ropa omite el prefijo <code>color_</code></td>
+<td>Las goals coinciden con la referencia, pero el argumento ejecutor no conserva la codificación de vestimenta</td>
+</tr>
+<tr>
+<td>LIM-033</td>
+<td>Garantía de navegación confirmada por el responsable</td>
+<td>Revisar dictámenes bajo el supuesto declarado; no afirmar prueba física</td>
+</tr>
+</tbody>
+</table>
+<p>Estos ejemplos explican por qué no basta con contar secuencias válidas o coincidencias de objetivos. La interpretación depende de qué información obtiene cada acción, qué estado conserva el ejecutor y qué restricciones siguen pendientes. El explorador de resultados conserva las salidas por intento para ampliar el examen de casos.</p>
+<h3 id="75-rendimiento-computacional">7.5. Rendimiento computacional</h3>
+<h4 id="751-latencia">7.5.1. Latencia</h4>
+<table>
+<thead>
+<tr>
+<th>Sistema</th>
+<th>Respuestas completadas</th>
+<th>Mediana total (s)</th>
+<th>P95 total (s)</th>
+<th>Mediana de planes (s)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Qwen 3B + CLIPS</td>
+<td>1295</td>
+<td>2.701</td>
+<td>4.590</td>
+<td>2.701</td>
+</tr>
+<tr>
+<td>Qwen 7B + CLIPS</td>
+<td>1370</td>
+<td>2.206</td>
+<td>3.836</td>
+<td>2.206</td>
+</tr>
+<tr>
+<td>GPT</td>
+<td>1500</td>
+<td>4.634</td>
+<td>10.148</td>
+<td>5.185</td>
+</tr>
+</tbody>
+</table>
+<p><img alt="Figura 7.7. Latencia de planes por bloque; subconjuntos y condiciones de ejecución diferentes." src="figuras/06_latencia_planes.svg" /></p>
+<p><em>Figura 7.7. Latencia de planes por bloque; subconjuntos y condiciones de ejecución diferentes.</em></p>
+<p>En las condiciones observadas, 7B presenta una mediana menor que 3B, pese a su mayor tamaño. Este resultado describe las fases concretas de ejecución y no demuestra que aumentar parámetros reduzca el tiempo. GPT incluye mensajes breves además de planes: al restringir la comparación a planes, su mediana pasa de 4,634 a 5,185 segundos. La red, el proveedor, el contenido de salida y las fases distintas impiden atribuir la diferencia a una sola causa.</p>
+<h4 id="752-recursos-computacionales">7.5.2. Recursos computacionales</h4>
+<p>La mediana de memoria GPU asignada por el proceso local es aproximadamente 2.206,8 MiB para 3B y 5.632,5 MiB para 7B; la memoria reservada es 3.468 y 6.110 MiB. Se trata de métricas del asignador, no de memoria total de la tarjeta. La RAM del cliente remoto y el proceso local se registran por separado. Para GPT no se dispone de CPU, RAM ni GPU del servidor, por lo que no procede una comparación de consumo interno o eficiencia energética entre las tres alternativas.</p>
+<p>Los tiempos de entrenamiento documentados describen otro costo del enfoque especializado, además de la inferencia. No se midió energía ni se monetizaron equipo, electricidad y trabajo de preparación. En consecuencia, la ausencia de facturación por llamada local no implica costo total nulo.</p>
+<h4 id="753-tokens-y-costo">7.5.3. Tokens y costo</h4>
+<table>
+<thead>
+<tr>
+<th>Uso GPT en las 1.500 respuestas seleccionadas</th>
+<th>Tokens</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Entrada</td>
+<td>9,220,785</td>
+</tr>
+<tr>
+<td>Entrada en caché, incluida en la anterior</td>
+<td>9,189,311</td>
+</tr>
+<tr>
+<td>Salida</td>
+<td>736,597</td>
+</tr>
+</tbody>
+</table>
+<p>Los registros de las 1.500 respuestas finales contienen uso conocido. El costo comunicado por el responsable para la campaña v1.9 es US$10,75, aproximadamente US$0,00717 por intento. Las campañas anteriores costaron US$8,20 y US$10,45; el total comunicado de las tres es US$29,40. Las pruebas internas de costo no comunicado quedan fuera de esa suma. Estos importes corresponden a campañas concretas y no a un precio unitario universal por orden; el costo final no se reconstruye a partir de tarifas supuestas.</p>
+<h4 id="754-consistencia-entre-repeticiones">7.5.4. Consistencia entre repeticiones</h4>
+<table>
+<thead>
+<tr>
+<th>Sistema</th>
+<th>Órdenes examinadas</th>
+<th>Órdenes con variación del tipo de respuesta</th>
+<th>Órdenes con cinco planes</th>
+<th>De ellas, con variación operativa</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Qwen 3B + CLIPS</td>
+<td>300</td>
+<td>0</td>
+<td>259</td>
+<td>0</td>
+</tr>
+<tr>
+<td>Qwen 7B + CLIPS</td>
+<td>300</td>
+<td>0</td>
+<td>274</td>
+<td>0</td>
+</tr>
+<tr>
+<td>GPT</td>
+<td>300</td>
+<td>9</td>
+<td>237</td>
+<td>38</td>
+</tr>
+</tbody>
+</table>
+<p><img alt="Figura 7.8. Consistencia entre repeticiones; estabilidad y corrección se evalúan por separado." src="figuras/05_consistencia.svg" /></p>
+<p><em>Figura 7.8. Consistencia entre repeticiones; estabilidad y corrección se evalúan por separado.</em></p>
+<p>Las variantes operativas se contabilizan entre órdenes con cinco planes, por lo que ese subconjunto cambia entre sistemas. No se comparan sus conteos como si tuvieran el mismo denominador. La estabilidad observada tampoco evalúa cambios del entorno, fallos de sensores o ejecución de acciones: las repeticiones vuelven a procesar las mismas instrucciones bajo la configuración computacional.</p>
+<h3 id="76-discusion-y-alcance-de-los-hallazgos">7.6. Discusión y alcance de los hallazgos</h3>
+<p>La especialización de Qwen y la expansión mediante CLIPS ofrecen una ruta estructurada para las tareas principales. El resultado de 7B en ese bloque muestra alta cobertura y cumplimiento según los dictámenes disponibles. Sin embargo, la ventaja no se mantiene de forma uniforme al componer subtareas o imponer restricciones. El sistema necesita tanto interpretar entidades y dependencias como reconocer cuándo su representación resulta insuficiente.</p>
+<p>GPT alcanza el mejor cumplimiento observado en composición y distingue planes, aclaraciones y rechazos en los bloques difíciles. Esa flexibilidad reduce la emisión de planes ante ambigüedad, pero no garantiza una decisión correcta de abstención ni el cumplimiento de restricciones. De sus 116 planes de límites, dos cumplen bajo la garantía de navegación del escenario y 114 incumplen; además, 13 rechazos de la campaña resultan inadecuados. El reconocimiento de incertidumbre y la planificación correcta deben medirse como capacidades relacionadas y distintas.</p>
+<p>El control CLIPS y el análisis de objetivos ayudan a localizar problemas, pero no eliminan la necesidad de revisar la instrucción completa. Una referencia puede ser incompleta; una secuencia distinta puede ser válida; una acción disponible puede no comprobar el atributo que la tarea exige. Las correcciones de representación y los supuestos declarados reducen falsos diagnósticos, siempre que su efecto permanezca separado de las salidas originales del modelo.</p>
+<p>La principal limitación de esta versión del estudio es la combinación de desarrollo iterativo, revisión asistida y decisiones posteriores a observar resultados. La trazabilidad permite reconstruirlas, pero una futura evaluación debería fijar previamente referencias, supuestos, catálogo y prompt, y utilizar un conjunto externo sin intervención posterior. Una revisión independiente y firmada permitiría estimar acuerdo y discrepancias, especialmente en los planes del principal que conservan marcas previas.</p>
+<h3 id="77-conclusiones-y-trabajo-futuro">7.7. Conclusiones y trabajo futuro</h3>
+<p>El experimento confirma que generar un plan conforme al contrato y resolver correctamente una tarea son resultados diferentes. En el conjunto estudiado, Qwen 7B + CLIPS obtiene el mayor cumplimiento observado del principal, GPT presenta el mejor resultado de composición y los tres sistemas muestran dificultades marcadas en límites. No se identifica un ganador universal independiente del bloque y de la política de respuesta.</p>
+<p>El trabajo siguiente debe ampliar la representación de restricciones, hacer explícitas las precondiciones y los atributos que comprueba cada acción, y distinguir imposibilidad de falta de información. La evaluación de aclaraciones deberá incluir la respuesta del usuario y el plan posterior. También conviene repetir la comparación con configuración y referencias fijadas de antemano, auditoría externa de los dictámenes y tareas separadas de las plantillas de desarrollo.</p>
+<p>No se realizaron ejecuciones físicas del robot en esta campaña. Por ello se omite un apartado de resultados físicos sin mediciones y se conserva ese punto como trabajo futuro: comprobar percepción, navegación, manipulación y recuperación de fallos en escenarios reales. Solo esa etapa permitirá estudiar si los planes computacionalmente adecuados producen el resultado esperado en el entorno.</p>
+<h2 id="anexo-a-estructura-adoptada-y-trazabilidad">Anexo A. Estructura adoptada y trazabilidad</h2>
+<p>Se conservaron los contenidos metodológicos del capítulo 6. En resultados se agruparon la comparación de modelos y los controles para evitar repetir cifras; la consistencia se integró con rendimiento y la discusión se añadió explícitamente. El apartado propuesto de ejecución física se sustituyó por una declaración de alcance y trabajo futuro, dado que no existen mediciones físicas de esta campaña.</p>
+<p>Las figuras se copian de la consolidación vigente, salvo la curva de entrenamiento reconstruida a partir de <code>trainer_state.json</code>. Las tablas de cumplimiento, respuestas, intervalos, latencia, consistencia y tokens se generan directamente desde sus archivos de datos. Los dictámenes y las inferencias no se modifican al construir este reporte.</p>
+<p>Fuentes principales de consulta:</p>
+<ul>
+<li><a href="../../docs/experiment/Protocolo_experimento_final_tesis.md">Protocolo experimental</a>.</li>
+<li><a href="../../docs/experiment/Contexto_y_contrato_final_v01.md">Contexto y contrato final</a>.</li>
+<li><a href="../../docs/experiment/Acta_configuracion_final_v01.md">Acta de configuración inicial</a> y <a href="../../docs/experiment/Acta_configuracion_final_v02.md">actualización de evaluación</a>.</li>
+<li><a href="../analisis_final_20261109/INFORME.md">Informe técnico consolidado</a> y <a href="../analisis_final_20261109/Resultados_experimento_final.html">explorador de 4.500 resultados</a>.</li>
+<li><a href="../analisis_final_20261109/metricas_semanticas_por_bloque.csv">Métricas semánticas por bloque</a> e <a href="../analisis_final_20261109/diferencias_semanticas_emparejadas.csv">intervalos emparejados</a>.</li>
+<li><a href="../revision_semantica_gpt_v19_20261126/dictamenes_vigentes.csv">CSV de dictámenes finales</a> y <a href="../revision_semantica_20261111/CONFIRMACIONES_ESCENARIO_EJECUTOR.md">confirmaciones del escenario y ejecutor</a>.</li>
+<li><a href="../promt 1.9/manifest.json">Manifiesto de GPT v1.9</a>, <a href="../revision_semantica_gpt_v19_20261126/cierre_semantico_20261126.json">auditoría del cierre semántico</a> y <a href="../revision_semantica_gpt_v19_20261126/coste_declarado.json">costo declarado</a>.</li>
+<li><a href="evidencia_entrenamiento.json">Evidencia de entrenamiento extraída</a>.</li>
+</ul>
+<p><code>manifest_reporte.json</code> identifica las fuentes y los productos mediante SHA-256. <code>generar_reporte.py</code> reconstruye el HTML y las figuras a partir de las fuentes locales, sin sobrescribir el Markdown editado. <code>verificar_reporte.py</code> contrasta las tablas, las figuras y las huellas con el análisis final. Los números de sección y figura son una propuesta de inserción y pueden adaptarse al documento general de tesis.</p></main></body></html>
